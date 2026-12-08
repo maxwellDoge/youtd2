@@ -46,7 +46,7 @@ var _gravity: float
 var _explode_on_hit: bool = true
 var _expire_when_homing_ends: bool = true
 var _explode_on_expiration: bool = true
-var _initial_scale: Vector2
+var _initial_scale: Vector3
 var _tower_crit_count: int = 0
 var _tower_crit_ratio: float = 0.0
 var _tower_bounce_visited_list: Array[Unit] = []
@@ -82,7 +82,7 @@ var user_real3: float = 0.0
 
 
 @export var _lifetime_timer: ManualTimer
-@export var _visual_node: Node2D
+@export var _visual_node: Node3D
 
 
 #########################
@@ -106,8 +106,12 @@ func _ready():
 		_visual_path = FALLBACK_PROJECTILE_VISUAL
 
 	var visual_scene: PackedScene = load(_visual_path)
-	var visual: Node2D = visual_scene.instantiate()
+	var visual: Node3D = visual_scene.instantiate()
 	_visual_node.add_child(visual)
+
+#	NOTE: color may have been set before visual was loaded
+	if modulate != Color.WHITE:
+		Tint3D.apply(_visual_node, modulate)
 
 
 #########################
@@ -126,7 +130,7 @@ func update(delta: float):
 func set_position_wc3(value: Vector3):
 	super(value)
 
-	_visual_node.position.y = -value.z
+	_visual_node.position.y = VectorUtils.wc3_distance_to_world(value.z)
 
 
 func avert_destruction():
@@ -604,7 +608,7 @@ func get_target() -> Unit:
 
 # NOTE: projectile.setScale() in JASS
 func set_projectile_scale(value: float):
-	_visual_node.scale = Vector2.ONE * value
+	_visual_node.scale = Vector3.ONE * value
 
 
 func get_tower_crit_count() -> int:

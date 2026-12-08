@@ -4,8 +4,6 @@ extends Node
 # Functions to create "effects" which are used to add visual
 # indicators of buffs and abilities.
 
-# NOTE: effect scene args must be AnimatedSprite2D
-
 
 const Z_INDEX_BELOW_CREEPS: int = 9
 const Z_INDEX_BELOW_TOWERS: int = 19
@@ -105,7 +103,7 @@ func create_colored(effect_path: String, effect_pos: Vector3, facing: float, sca
 
 # NOTE: effect.setScale() in JASS()
 func set_scale(effect_id: int, scale: float):
-	var effect: Node2D = _get_effect(effect_id)
+	var effect: Node3D = _get_effect(effect_id)
 	if effect == null:
 		return
 	
@@ -116,24 +114,27 @@ func set_scale(effect_id: int, scale: float):
 
 		return
 
-	var original_scale: Vector2 = effects_container.get_effect_original_scale(effect_id)
+	var original_scale: Vector3 = effects_container.get_effect_original_scale(effect_id)
 	
 	effect.scale = original_scale * scale
 
 
 func set_color(effect_id: int, color: Color):
-	var effect: Node2D = _get_effect(effect_id)
+	var effect: Node3D = _get_effect(effect_id)
 	if effect == null:
 		return
 
-	effect.modulate = color
+	if "modulate" in effect:
+		effect.set("modulate", color)
+	else:
+		Tint3D.apply(effect, color)
 
 
 # This makes the effect be automatically destroyed after
 # given lifetime period.
 # NOTE: effect.setLifetime() in JASS()
 func set_lifetime(effect_id: int, lifetime: float):
-	var effect: Node2D = _get_effect(effect_id)
+	var effect: Node3D = _get_effect(effect_id)
 	if effect == null:
 		return
 
@@ -145,12 +146,12 @@ func set_lifetime(effect_id: int, lifetime: float):
 
 # NOTE: effect.setAnimationSpeed() in JASS()
 func set_animation_speed(effect_id: int, speed: float):
-	var effect: Node2D = _get_effect(effect_id)
+	var effect: Node3D = _get_effect(effect_id)
 	if effect == null:
 		return
 
-	var effect_sprite: AnimatedSprite2D = effect as AnimatedSprite2D
-	effect_sprite.speed_scale = speed
+	if "speed_scale" in effect:
+		effect.set("speed_scale", speed)
 
 
 # NOTE: this f-n works differently than in original youtd.
@@ -162,7 +163,7 @@ func set_animation_speed(effect_id: int, speed: float):
 # 
 # NOTE: Effect.destroy() and DestroyEffect() in JASS()
 func destroy_effect(effect_id: int):
-	var effect: Node2D = _get_effect(effect_id)
+	var effect: Node3D = _get_effect(effect_id)
 	if effect == null:
 		return
 
@@ -172,45 +173,41 @@ func destroy_effect(effect_id: int):
 # Changes whether effect should be automatically destroyed
 # once it's animation ends. This is enabled by default.
 func set_auto_destroy_enabled(effect_id: int, enabled: bool):
-	var effect: Node2D = _get_effect(effect_id)
+	var effect: Node3D = _get_effect(effect_id)
 	if effect == null:
 		return
 
 	if enabled:
-		if !effect.animation_finished.is_connected(_on_effect_animation_finished):
+		if effect.has_signal("animation_finished") && !effect.animation_finished.is_connected(_on_effect_animation_finished):
 			effect.animation_finished.connect(_on_effect_animation_finished.bind(effect_id))
-		if !effect.animation_looped.is_connected(_on_effect_animation_finished):
+		if effect.has_signal("animation_looped") && !effect.animation_looped.is_connected(_on_effect_animation_finished):
 			effect.animation_looped.connect(_on_effect_animation_finished.bind(effect_id))
 	else:
-		if effect.animation_finished.is_connected(_on_effect_animation_finished):
+		if effect.has_signal("animation_finished") && effect.animation_finished.is_connected(_on_effect_animation_finished):
 			effect.animation_finished.disconnect(_on_effect_animation_finished)
-		if effect.animation_looped.is_connected(_on_effect_animation_finished):
+		if effect.has_signal("animation_looped") && effect.animation_looped.is_connected(_on_effect_animation_finished):
 			effect.animation_looped.disconnect(_on_effect_animation_finished)
 
 
 func set_position(effect_id: int, pos_wc3: Vector2):
-	var effect: Node2D = _get_effect(effect_id)
+	var effect: Node3D = _get_effect(effect_id)
 	if effect == null:
 		return
 
-	var pos_wc3_3d: Vector3 = Vector3(pos_wc3.x, pos_wc3.y, 0)
-	var pos_canvas: Vector2 = VectorUtils.wc3_to_canvas(pos_wc3_3d)
-	effect.position = pos_canvas
+	effect.position = VectorUtils.wc3_to_world(Vector3(pos_wc3.x, pos_wc3.y, 0))
 
 
-func set_z_index(effect_id: int, z_index):
-	var effect: Node2D = _get_effect(effect_id)
+func set_z_index(effect_id: int, _z_index):
+	var effect: Node3D = _get_effect(effect_id)
 	if effect == null:
 		return
-
-	effect.z_index = z_index
 
 
 #########################
 ###      Private      ###
 #########################
 
-func _get_effect(effect_id: int) -> Node2D:
+func _get_effect(effect_id: int) -> Node3D:
 	var effects_container: Node = get_tree().get_root().get_node_or_null("GameScene/World/EffectsContainer")
 	
 	if effects_container == null:
@@ -218,7 +215,7 @@ func _get_effect(effect_id: int) -> Node2D:
 
 		return null
 
-	var effect: Node2D = effects_container.get_effect(effect_id)
+	var effect: Node3D = effects_container.get_effect(effect_id)
 
 	return effect
 

@@ -2,12 +2,17 @@
 
 [ext_resource type="Script" path="res://src/ui/hud/floating_text.gd" id="2"]
 
-[node name="FloatingText" type="Node2D" node_paths=PackedStringArray("label")]
+[node name="FloatingText" type="Node3D" node_paths=PackedStringArray("label")]
 script = ExtResource("2")
 label = NodePath("Label")
 
-[node name="Label" type="Label" parent="."]
-offset_right = 40.0
-offset_bottom = 14.0
-theme_override_font_sizes/font_size = 40
+[node name="Label" type="Label3D" parent="."]
+pixel_size = 0.006
+billboard = 1
+no_depth_test = true
+render_priority = 20
+outline_render_priority = 19
 text = "TEST"
+font_size = 40
+outline_size = 10
+horizontal_alignment = 0

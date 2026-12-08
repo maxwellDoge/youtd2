@@ -1,5 +1,5 @@
 class_name BuffRangeArea
-extends Node2D
+extends Node
 
 # BuffRangeArea emits a signal when a unit that matches the
 # defined target type comes in range. Used by buffs to

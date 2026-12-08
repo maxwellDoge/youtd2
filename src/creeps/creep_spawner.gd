@@ -113,7 +113,7 @@ func _spawn_next_creep():
 		print_verbose("Started creep spawn timer with delay [%f]." % delay_before_next_creep)
 
 
-func _get_creep_path(creep_size: CreepSize.enm) -> Path2D:
+func _get_creep_path(creep_size: CreepSize.enm) -> Path3D:
 	if creep_size == CreepSize.enm.AIR:
 		return _air_path
 	else:

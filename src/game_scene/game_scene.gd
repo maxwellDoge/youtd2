@@ -4,7 +4,7 @@ class_name GameScene extends Node
 @export var _game_menu: Control
 @export var _hud: HUD
 @export var _map_small: Map
-@export var _camera: Camera2D
+@export var _camera: Camera3D
 @export var _camera_controller: CameraController
 @export var _team_container: TeamContainer
 @export var _game_start_timer: ManualTimer
@@ -19,7 +19,7 @@ class_name GameScene extends Node
 @export var _pause_shadow_rect: ColorRect
 @export var _shadow_below_builder_menu: ColorRect
 @export var _shadow_above_builder_menu: ColorRect
-@export var _object_container: Node2D
+@export var _object_container: Node3D
 @export var _build_space: BuildSpace
 @export var _tutorial_menu: TutorialMenu
 @export var _tutorial_controller: TutorialController
@@ -59,8 +59,8 @@ func _ready():
 	
 	Globals._map = _map
 	
-	var camera_limits_polygon: Polygon2D = _map.get_camera_limits()
-	_camera_controller.set_camera_limits(camera_limits_polygon)
+	var camera_limits: Rect2 = _map.get_camera_limits()
+	_camera_controller.set_camera_limits(camera_limits)
 
 	var default_update_ticks_per_physics_tick: int = Config.update_ticks_per_physics_tick()
 	Globals.set_update_ticks_per_physics_tick(default_update_ticks_per_physics_tick)
@@ -138,7 +138,7 @@ func _ready():
 
 	_check_nodes_mapped_to_players()
 
-	_camera.position = _get_camera_origin_pos()
+	_camera_controller.set_focus_pos(_get_camera_origin_pos())
 	
 #	NOTE: when game initially starts, we need to wait a bit for client-host connection to be established. Until that point, show shadows to block input and indicate that input is not possible.
 	_builder_menu.show()
@@ -413,7 +413,7 @@ func _check_nodes_mapped_to_players():
 			push_error("Buildable area is not setup for player %d!" % player_id)
 
 
-func _get_camera_origin_pos() -> Vector2:
+func _get_camera_origin_pos() -> Vector3:
 	var local_player: Player = PlayerManager.get_local_player()
 	var local_player_id: int = local_player.get_id()
 	
@@ -439,9 +439,9 @@ func _get_camera_origin_pos() -> Vector2:
 	if local_camera_origin == null:
 		push_error("Failed to find local camera origin")
 		
-		return Vector2.ZERO
+		return Vector3.ZERO
 	
-	var camera_origin_pos: Vector2 = local_camera_origin.position
+	var camera_origin_pos: Vector3 = local_camera_origin.global_position
 
 	return camera_origin_pos
 	
@@ -656,9 +656,9 @@ func _on_player_requested_to_upgrade_tower(preceding_tower: Tower):
 	if !verify_ok:
 		return
 
-	var mouse_pos: Vector2 = _map.get_global_mouse_position()
+	var sfx_pos: Vector3 = preceding_tower.get_visual_position()
 	var random_pitch: float = Globals.local_rng.randf_range(1.0, 1.1)
-	SFX.sfx_at_pos(SfxPaths.BUILD_TOWER, mouse_pos, 0.0, random_pitch)
+	SFX.sfx_at_pos(SfxPaths.BUILD_TOWER, sfx_pos, 0.0, random_pitch)
 
 	var preceding_tower_uid: int = preceding_tower.get_uid()
 	var action: Action = ActionUpgradeTower.make(preceding_tower_uid)

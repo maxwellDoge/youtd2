@@ -1,8 +1,16 @@
-class_name DummyUnit extends Node2D
+class_name DummyUnit extends Node3D
 
 # Base class for Projectiles and SpellDummy. A simpler
 # version of Unit that can't be buffed, has less events,
 # etc.
+
+
+# Emulates CanvasItem.modulate from 2D version. Tints all
+# models inside this node.
+var modulate: Color = Color.WHITE:
+	set(value):
+		modulate = value
+		Tint3D.apply(self, value)
 
 
 var _caster: Unit = null
@@ -30,8 +38,9 @@ func _ready():
 
 func set_position_wc3(value: Vector3):
 	_position_wc3 = value
-	position.x = Utils.to_pixels(_position_wc3.x)
-	position.y = Utils.to_pixels(_position_wc3.y / 2)
+#	NOTE: node itself stays on the ground, subclasses apply
+#	height to their visual nodes
+	position = VectorUtils.wc3_to_world(Vector3(_position_wc3.x, _position_wc3.y, 0))
 
 
 func set_position_wc3_2d(value: Vector2):
@@ -41,10 +50,6 @@ func set_position_wc3_2d(value: Vector2):
 func set_z(z: float):
 	var new_position_wc3: Vector3 = Vector3(_position_wc3.x, _position_wc3.y, z)
 	set_position_wc3(new_position_wc3)
-
-
-func get_position_canvas() -> Vector2:
-	return position
 
 
 func get_position_wc3_2d() -> Vector2:

@@ -46,9 +46,10 @@ static func generate_height_map() -> Dictionary:
 	var tower_list: Array = TowerProperties.get_tower_id_list()
 
 	for tower in tower_list:
-		var tower_sprite: Sprite2D = TowerSprites.get_sprite(tower)
-		var sprite_dimensions: Vector2 = Utils.get_sprite_dimensions(tower_sprite)
-		var height: float = sprite_dimensions.y
+		var tower_model: Node3D = TowerSprites.get_sprite(tower)
+		var model_dimensions: Vector2 = Utils.get_model_dimensions(tower_model)
+		var height: float = model_dimensions.y
+		tower_model.queue_free()
 
 		result[tower] = height
 	

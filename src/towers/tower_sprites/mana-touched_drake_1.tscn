@@ -1,12 +1,13 @@
 [gd_scene load_steps=3 format=3 uid="uid://lw67ldfmlusw"]
 
-[ext_resource type="Texture2D" uid="uid://biqwx15sdng3w" path="res://assets/tower_sprites/astral_rare.png" id="1_qgsow"]
+[sub_resource type="SphereMesh" id="SphereMesh_main"]
+radius = 0.28
+height = 0.56
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_avq1f"]
-atlas = ExtResource("1_qgsow")
-region = Rect2(39, 25, 212, 196)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+albedo_color = Color(0.75, 0.45, 1, 1)
 
-[node name="Sprite2D" type="Sprite2D"]
-scale = Vector2(0.65, 0.65)
-texture = SubResource("AtlasTexture_avq1f")
-offset = Vector2(15, -70)
+[node name="TowerModel" type="MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28, 0)
+mesh = SubResource("SphereMesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

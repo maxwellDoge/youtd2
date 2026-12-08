@@ -1,0 +1,114 @@
+{
+	"res://src/creeps/instances/challenge/challenge_boss_creep.tscn": {
+		"frame_size": [
+			121,
+			126
+		],
+		"is_air": false,
+		"name": "challenge_boss_creep",
+		"sprite_position": [
+			0,
+			-120
+		],
+		"sprite_scale": [
+			2.5,
+			2.5
+		]
+	},
+	"res://src/creeps/instances/challenge/challenge_mass_creep.tscn": {
+		"frame_size": [
+			105,
+			93
+		],
+		"is_air": false,
+		"name": "challenge_mass_creep",
+		"sprite_position": [
+			0,
+			-60
+		],
+		"sprite_scale": [
+			1,
+			1
+		]
+	},
+	"res://src/creeps/instances/orc/orc_air_creep.tscn": {
+		"frame_size": [
+			104,
+			70
+		],
+		"is_air": true,
+		"name": "orc_air_creep",
+		"sprite_position": [
+			0,
+			-20
+		],
+		"sprite_scale": [
+			1.60000002384186,
+			1.60000002384186
+		]
+	},
+	"res://src/creeps/instances/orc/orc_boss_creep.tscn": {
+		"frame_size": [
+			121,
+			126
+		],
+		"is_air": false,
+		"name": "orc_boss_creep",
+		"sprite_position": [
+			0,
+			-120
+		],
+		"sprite_scale": [
+			2.5,
+			2.5
+		]
+	},
+	"res://src/creeps/instances/orc/orc_champion_creep.tscn": {
+		"frame_size": [
+			78,
+			97
+		],
+		"is_air": false,
+		"name": "orc_champion_creep",
+		"sprite_position": [
+			0,
+			-90
+		],
+		"sprite_scale": [
+			1.79999995231628,
+			1.79999995231628
+		]
+	},
+	"res://src/creeps/instances/orc/orc_mass_creep.tscn": {
+		"frame_size": [
+			105,
+			93
+		],
+		"is_air": false,
+		"name": "orc_mass_creep",
+		"sprite_position": [
+			0,
+			-60
+		],
+		"sprite_scale": [
+			1,
+			1
+		]
+	},
+	"res://src/creeps/instances/orc/orc_normal_creep.tscn": {
+		"frame_size": [
+			92,
+			112
+		],
+		"is_air": false,
+		"name": "orc_normal_creep",
+		"sprite_position": [
+			0,
+			-85
+		],
+		"sprite_scale": [
+			1.39999997615814,
+			1.39999997615814
+		]
+	}
+}

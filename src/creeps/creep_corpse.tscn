@@ -1,17 +1,29 @@
-[gd_scene load_steps=3 format=3 uid="uid://dsfo2v7m21tqm"]
+[gd_scene load_steps=5 format=3 uid="uid://dsfo2v7m21tqm"]
 
 [ext_resource type="Script" path="res://src/creeps/creep_corpse.gd" id="1_mvyph"]
 [ext_resource type="Script" path="res://src/game_scene/manual_timer.gd" id="2_7a4st"]
 
-[node name="CreepCorpse" type="Node2D" node_paths=PackedStringArray("_sprite", "_visual", "_expire_timer")]
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_corpse"]
+radius = 0.28
+height = 0.9
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_corpse"]
+albedo_color = Color(0.25, 0.35, 0.2, 1)
+
+[node name="CreepCorpse" type="Node3D" node_paths=PackedStringArray("_sprite", "_visual", "_expire_timer")]
 script = ExtResource("1_mvyph")
-_sprite = NodePath("Visual/Sprite2D")
+_sprite = NodePath("Visual/Sprite")
 _visual = NodePath("Visual")
 _expire_timer = NodePath("ExpireTimer")
 
-[node name="Visual" type="Node2D" parent="."]
+[node name="Visual" type="Node3D" parent="."]
 
-[node name="Sprite2D" type="AnimatedSprite2D" parent="Visual"]
+[node name="Sprite" type="Node3D" parent="Visual"]
+
+[node name="Body" type="MeshInstance3D" parent="Visual/Sprite"]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.15, 0)
+mesh = SubResource("CapsuleMesh_corpse")
+surface_material_override/0 = SubResource("StandardMaterial3D_corpse")
 
 [node name="ExpireTimer" type="Node" parent="."]
 script = ExtResource("2_7a4st")

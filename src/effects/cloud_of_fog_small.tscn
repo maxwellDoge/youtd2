@@ -1,87 +1,24 @@
-[gd_scene load_steps=13 format=3 uid="uid://dip8vxqytpavb"]
+[gd_scene load_steps=4 format=3 uid="uid://dip8vxqytpavb"]
 
-[ext_resource type="Texture2D" uid="uid://m4w03jglmnu1" path="res://assets/effects/bdragon/cloud_of_fog_small_428.png" id="1_j8cn1"]
+[ext_resource type="Script" path="res://src/effects/placeholder_effect_3d.gd" id="1_script"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_bj0ph"]
-atlas = ExtResource("1_j8cn1")
-region = Rect2(0, 320, 64, 64)
+[sub_resource type="TorusMesh" id="Mesh_main"]
+inner_radius = 0.25
+outer_radius = 0.4
+rings = 24
+ring_segments = 12
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_2yppv"]
-atlas = ExtResource("1_j8cn1")
-region = Rect2(64, 320, 64, 64)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+transparency = 1
+albedo_color = Color(0.85, 0.85, 0.9, 0.9)
+emission_enabled = true
+emission = Color(0.85, 0.85, 0.9, 1)
+emission_energy_multiplier = 1.4
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_t5oxt"]
-atlas = ExtResource("1_j8cn1")
-region = Rect2(128, 320, 64, 64)
+[node name="CloudOfFogSmall" type="Node3D"]
+script = ExtResource("1_script")
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_2mora"]
-atlas = ExtResource("1_j8cn1")
-region = Rect2(192, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_01tpa"]
-atlas = ExtResource("1_j8cn1")
-region = Rect2(256, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_7545u"]
-atlas = ExtResource("1_j8cn1")
-region = Rect2(320, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_s0tnu"]
-atlas = ExtResource("1_j8cn1")
-region = Rect2(384, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_huko8"]
-atlas = ExtResource("1_j8cn1")
-region = Rect2(448, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_pm7lp"]
-atlas = ExtResource("1_j8cn1")
-region = Rect2(512, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_mht78"]
-atlas = ExtResource("1_j8cn1")
-region = Rect2(576, 320, 64, 64)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_pm8ay"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_bj0ph")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_2yppv")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_t5oxt")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_2mora")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_01tpa")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_7545u")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_s0tnu")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_huko8")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_pm7lp")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_mht78")
-}],
-"loop": true,
-"name": &"default",
-"speed": 20.0
-}]
-
-[node name="CloudOfFogSmall" type="AnimatedSprite2D"]
-modulate = Color(1, 1, 1, 0.784314)
-scale = Vector2(4, 4)
-sprite_frames = SubResource("SpriteFrames_pm8ay")
-frame_progress = 0.372588
+[node name="Mesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+mesh = SubResource("Mesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

@@ -53,7 +53,7 @@ var _temp_preceding_tower: Tower = null
 var _attack_target_type: TargetType = TargetType.new(TargetType.CREEPS)
 var _range_indicator_list: Array[RangeIndicator] = []
 var _tower_behavior: TowerBehavior = null
-var _sprite: Sprite2D = null
+var _sprite: Node3D = null
 var _hide_attack_projectiles: bool = false
 var _current_crit_count: int = 0
 var _current_crit_damage: float = 0
@@ -61,11 +61,11 @@ var _transform_is_allowed: bool = true
 var _is_in_combat: bool = false
 
 
-@export var _mana_bar: ProgressBar
-@export var _tower_selection_area: Area2D
-@export var _visual: Node2D
-@export var _range_indicator_parent: Node2D
-@export var _sprite_parent: Node2D
+@export var _mana_bar: Bar3D
+@export var _tower_selection_area: Area3D
+@export var _visual: Node3D
+@export var _range_indicator_parent: Node3D
+@export var _sprite_parent: Node3D
 
 
 #########################
@@ -75,21 +75,18 @@ var _is_in_combat: bool = false
 func _ready():
 	super()
 
-# 	NOTE: see explanation of z_index setup in map.gd
-	z_index = 20
-
 	_set_visual_node(_visual)
 	var outline_thickness: float = 6.0
 	_setup_unit_sprite(_sprite, _sprite_parent, outline_thickness)
 
 #	NOTE: set z to this value to position tower on 2nd floor
-	var tower_z: float = Constants.TILE_SIZE_WC3
+	var tower_z: float = Constants.BUILD_FLOOR_HEIGHT_WC3
 	set_z(tower_z)
 #	NOTE: need to adjust y position of selection visual
 # 	because it's placed at ground position in Unit.gd but
 # 	needs to be at visual position for towers (which is 2nd
 # 	floor).
-	_selection_indicator.position.y -= Constants.TILE_SIZE.y
+	_selection_indicator.position.y = VectorUtils.wc3_distance_to_world(tower_z)
 
 	var base_mana: int = TowerProperties.get_mana(_id)
 	set_base_mana(base_mana)
@@ -226,7 +223,7 @@ func _ready():
 
 	_setup_selection_signals(_tower_selection_area)
 
-	var sprite_dimensions: Vector2 = Utils.get_sprite_dimensions(_sprite)
+	var sprite_dimensions: Vector2 = Utils.get_model_dimensions(_sprite)
 	_set_unit_dimensions(sprite_dimensions)
 
 #	NOTE: we want size of selection visual to be the same
@@ -1253,9 +1250,9 @@ static func make(id: int, player: Player, preceding_tower: Tower = null) -> Towe
 	var tower_behavior: TowerBehavior = tower_behavior_script.new()
 	tower._tower_behavior = tower_behavior
 	tower.add_child(tower_behavior)
-	var tower_sprite: Sprite2D = TowerSprites.get_sprite(id)
-	var visual_node: Node2D = tower.get_node("Visual")
-	var sprite_parent_node: Node2D = tower.get_node("Visual/SpriteParent")
+	var tower_sprite: Node3D = TowerSprites.get_sprite(id)
+	var visual_node: Node3D = tower.get_node("Visual")
+	var sprite_parent_node: Node3D = tower.get_node("Visual/SpriteParent")
 	
 	if visual_node == null:
 		push_error("visual node is null")

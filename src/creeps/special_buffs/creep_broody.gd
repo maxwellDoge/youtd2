@@ -39,7 +39,7 @@ func on_autocast(event: Event):
 #	Save properties of caster
 	var caster_scene_path: String = caster.get_scene_file_path()
 	var caster_scene: PackedScene = load(caster_scene_path)
-	var caster_path: Path2D = caster.get_move_path()
+	var caster_path: Path3D = caster.get_move_path()
 	var player: Player = caster.get_player()
 	var caster_armor_type: ArmorType.enm = caster.get_armor_type()
 	var caster_race: CreepCategory.enm = caster.get_category()

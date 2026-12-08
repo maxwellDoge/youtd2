@@ -5,12 +5,11 @@
 [ext_resource type="Script" path="res://src/game_scene/manual_timer.gd" id="4_o28ps"]
 
 [node name="Projectile" node_paths=PackedStringArray("_lifetime_timer", "_visual_node") groups=["projectiles"] instance=ExtResource("1_fkawk")]
-z_index = 100
 script = ExtResource("2_xv7xk")
 _lifetime_timer = NodePath("LifetimeTimer")
 _visual_node = NodePath("Visual")
 
-[node name="Visual" type="Node2D" parent="." index="0"]
+[node name="Visual" type="Node3D" parent="." index="0"]
 
 [node name="LifetimeTimer" type="Node" parent="." index="1"]
 script = ExtResource("4_o28ps")

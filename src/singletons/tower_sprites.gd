@@ -33,12 +33,14 @@ func _ready():
 ###       Public      ###
 #########################
 
-func get_sprite(tower_id: int) -> Sprite2D:
+# NOTE: returns tower model. Name of the function is kept
+# from 2D version.
+func get_sprite(tower_id: int) -> Node3D:
 	if !_sprite_scene_map.has(tower_id):
 		_load_tower_sprite_scene(tower_id)
 
 	var sprite_scene: PackedScene = _sprite_scene_map[tower_id]
-	var sprite: Sprite2D = sprite_scene.instantiate()
+	var sprite: Node3D = sprite_scene.instantiate()
 
 	return sprite
 

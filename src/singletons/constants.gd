@@ -28,6 +28,16 @@ const TILE_SIZE_WC3: float = 128
 # isometric projection, need to unproject vectors first.
 const WC3_DISTANCE_TO_PIXELS: float = TILE_SIZE_PIXELS / TILE_SIZE_WC3
 
+# 3D world uses 1 Godot meter = 1 tile = WORLD_UNIT wc3
+# units. Converting: world = Vector3(wc3.x, wc3.z, wc3.y) / WORLD_UNIT
+const WORLD_UNIT: float = TILE_SIZE_WC3
+# Height of the second floor, where towers are built.
+const BUILD_FLOOR_HEIGHT_WC3: float = TILE_SIZE_WC3
+
+# 3D physics layers (bit values)
+const COLLISION_LAYER_MAP: int = 1
+const COLLISION_LAYER_UNIT_PICK: int = 2
+
 # This extension comes from original youtd2/wc3 engine. It
 # basically changes attack range check to start from tower
 # edge instead of tower center.

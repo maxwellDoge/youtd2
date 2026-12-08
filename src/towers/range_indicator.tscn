@@ -2,5 +2,5 @@
 
 [ext_resource type="Script" path="res://src/towers/range_indicator.gd" id="1"]
 
-[node name="RangeIndicator" type="Node2D"]
+[node name="RangeIndicator" type="Node3D"]
 script = ExtResource("1")

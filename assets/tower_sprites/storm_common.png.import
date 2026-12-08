@@ -2,7 +2,7 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dbjvvdlpstmju"
+uid="uid://c00itxla15s5b"
 path="res://.godot/imported/storm_common.png-465eb6e249ccf8b62d4385d36be25672.ctex"
 metadata={
 "vram_texture": false
@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/storm_common.png-465eb6e249ccf8b62d4385d36be2
 
 [params]
 
-compress/mode=4
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/hdr_compression=1

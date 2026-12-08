@@ -20,7 +20,8 @@ const MANUAL_TOWER_LIST: Array[int] = [391, 115, 120, 360, 135, 149, 162, 269, 1
 const ADD_RANDOM_ITEMS: bool = true
 const TIME_PER_SET: float = 5 * 60
 # NOTE: (2,2) is the tip of the corner of buildable area
-const POSITIONS_ORIGIN: Vector2 = Vector2(500, 200)
+# (buildable quarter-tile grid coordinates).
+const POSITIONS_GRID_ORIGIN: Vector2 = Vector2(2, 2)
 const POSITIONS_X_RANGE: Array = [-10, 10]
 const POSITIONS_Y_RANGE: Array = [-20, 15]
 
@@ -94,9 +95,7 @@ static func _build_random_tower(tower_id: int, unclamped_pos: Vector2) -> Tower:
 	var player: Player = PlayerManager.get_local_player()
 	
 	var tower: Tower = Tower.make(tower_id, player)
-	var build_pos_2nd_floor: Vector2 = VectorUtils.snap_canvas_pos_to_buildable_pos(unclamped_pos)
-	var build_pos_1st_floor_canvas: Vector2 = build_pos_2nd_floor + Vector2(0, Constants.TILE_SIZE.y)
-	var build_pos: Vector2 = VectorUtils.canvas_to_wc3_2d(build_pos_1st_floor_canvas)
+	var build_pos: Vector2 = VectorUtils.snap_wc3_to_buildable_pos(unclamped_pos)
 	tower.set_position_wc3_2d(build_pos)
 	Utils.add_object_to_world(tower)
 
@@ -129,24 +128,26 @@ static func _add_random_items_to_tower(tower: Tower):
 static func _generate_position_list(build_space: BuildSpace, count: int) -> Array[Vector2]:
 	var result: Array[Vector2] = []
 
-	var origin: Vector2 = POSITIONS_ORIGIN
+	var grid_origin: Vector2 = POSITIONS_GRID_ORIGIN
+	var origin_wc3: Vector2 = VectorUtils.buildable_grid_to_wc3_2d(grid_origin)
 
 	var offset_list: Array[Vector2] = [Vector2(0, 0), Vector2(-0.5, -0.5)]
-	
+
 	var local_player: Player = PlayerManager.get_local_player()
 
 	for x in range(POSITIONS_X_RANGE[0], POSITIONS_X_RANGE[1]):
 		for y in range(POSITIONS_Y_RANGE[0], POSITIONS_Y_RANGE[1]):
 			for offset in offset_list:
-				var position: Vector2 = origin + Constants.TILE_SIZE * (Vector2(x, y) + offset)
+				var grid_pos: Vector2 = grid_origin + Vector2(x, y) + offset
+				var position: Vector2 = VectorUtils.buildable_grid_to_wc3_2d(grid_pos)
 				var can_build: bool = build_space.can_build_at_pos(local_player, position)
 
 				if can_build:
 					result.append(position)
 	
 	result.sort_custom(func (a, b) -> bool:
-		var dist_a: float = a.distance_to(origin)
-		var dist_b: float = b.distance_to(origin)
+		var dist_a: float = a.distance_to(origin_wc3)
+		var dist_b: float = b.distance_to(origin_wc3)
 
 		return dist_a < dist_b
 		)

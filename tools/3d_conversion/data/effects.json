@@ -1,0 +1,2597 @@
+{
+	"res://src/effects/ancient_protector_missile.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 9,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "AncientProtectorMissile",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/animated_dead_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 12,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "AnimatedDeadTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/apply_potion.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 13,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "ApplyPotion",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/arcane_tower_attack.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "ArcaneTowerAttack",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/arcane_tower_attack_flat.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "ArcaneTowerAttackFlat",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			4,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			4,
+			2
+		]
+	},
+	"res://src/effects/avatar_caster.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 15,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "AvatarCaster",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/banshee_missile.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 11,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "BansheeMissile",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/barrel.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 5,
+		"frame_count": 1,
+		"frame_size": [
+			100,
+			83
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "barrel",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			1,
+			1
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			1,
+			1
+		]
+	},
+	"res://src/effects/blink_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 20,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "BlinkTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/blood_splatter.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 8,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ff0f0fff",
+		"root_name": "BloodSplatter",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ff0f0fff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/build_tower.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 40,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "BuildTower",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			4,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			4,
+			2
+		]
+	},
+	"res://src/effects/charm_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 22,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "CharmTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/chimaera_acid.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 12,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "ChimaeraAcid",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/cloud_of_fog_cycle.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 10,
+		"frame_count": 8,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffc8",
+		"root_name": "CloudOfFogCycle",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			5,
+			5
+		],
+		"sprite_modulate": "ffffffc8",
+		"sprite_scale": [
+			5,
+			5
+		]
+	},
+	"res://src/effects/cloud_of_fog_small.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 10,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffc8",
+		"root_name": "CloudOfFogSmall",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			4,
+			4
+		],
+		"sprite_modulate": "ffffffc8",
+		"sprite_scale": [
+			4,
+			4
+		]
+	},
+	"res://src/effects/cripple_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 10,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "CrippleTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/crushing_wave.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "CrushingWave",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/crypt_fiend_eggsack.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 13,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "CryptFiendEggsack",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/cyclone_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 8,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "CycloneTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/death_and_decay.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 10,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "DeathAndDecay",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/death_coil.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 23,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "DeathCoil",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/death_explode.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 8,
+		"frame_size": [
+			32,
+			32
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffe940c8",
+		"root_name": "DeathExplode",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			1.33299994468689,
+			1
+		],
+		"sprite_modulate": "ffe940c8",
+		"sprite_scale": [
+			1.33299994468689,
+			1
+		]
+	},
+	"res://src/effects/devour.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 13,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "Devour",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/dispel_magic_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 11,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "DispelMagicTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/doom_death.tscn": {
+		"audio": [
+			{
+				"autoplay": true,
+				"pitch_scale": 1,
+				"stream": "res://assets/sfx/michel_baradari_lava.ogg",
+				"volume_db": 0
+			}
+		],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 12,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "DoomDeath",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			6,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			6,
+			3
+		]
+	},
+	"res://src/effects/faerie_dragon_missile.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 12,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "FaerieDragonMissile",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/firelord_death_explode.tscn": {
+		"audio": [
+			{
+				"autoplay": true,
+				"pitch_scale": 1,
+				"stream": "res://assets/sfx/442827__qubodup__fireball.ogg",
+				"volume_db": 0
+			}
+		],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 12,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "FirelordDeathExplode",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/flame_strike_embers.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 17,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "FlameStrikeEmbers",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/flower_aura.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 11,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": false,
+		"modulate": "ffffffc8",
+		"root_name": "FlowerAura",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			4,
+			2
+		],
+		"sprite_modulate": "ffffffc8",
+		"sprite_scale": [
+			4,
+			2
+		]
+	},
+	"res://src/effects/frag_boom_spawn.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 10,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "FragBoomSpawn",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/freezing_breath.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 12,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "FreezingBreath",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/freezing_breath_purple.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 12,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "FreezingBreathPurple",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/frost_armor_damage.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 11,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "FrostArmorDamage",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/frost_armor_damage_purple.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 11,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "FrostArmorDamagePurple",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/frost_bolt_missile.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 7,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "FrostBoltMissile",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/glaive.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 18,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffc8",
+		"root_name": "Glaive",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			4,
+			2
+		],
+		"sprite_modulate": "ffffffc8",
+		"sprite_scale": [
+			4,
+			2
+		]
+	},
+	"res://src/effects/gold_credit.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 12,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffdf3dff",
+		"root_name": "GoldCredit",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffdf3dff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/healing_wave_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 11,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "HealingWaveTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/holy_bolt.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 8,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "HolyBolt",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			4,
+			4
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			4,
+			4
+		]
+	},
+	"res://src/effects/holy_bolt_green.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 8,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "HolyBoltGreen",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			4,
+			4
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			4,
+			4
+		]
+	},
+	"res://src/effects/howl_caster.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 15,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffc8",
+		"root_name": "HowlCaster",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			10,
+			5
+		],
+		"sprite_modulate": "ffffffc8",
+		"sprite_scale": [
+			10,
+			5
+		]
+	},
+	"res://src/effects/immolation_damage.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 12,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "ImmolationDamage",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/impale_hit_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 13,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "ImpaleHitTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/impale_target_dust.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "ImpaleTargetDust",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/incinerate.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 11,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "Incinerate",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/keeper_grove_missile.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 7,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffc8",
+		"root_name": "KeeperGroveMissile",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffc8",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/level_up.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 12,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "LevelUp",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			1.5,
+			1.5
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			1.5,
+			1.5
+		]
+	},
+	"res://src/effects/mana_burn_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 9,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "ManaBurnTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/mana_shield_cycle.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 10,
+		"frame_count": 8,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "c8ffffda",
+		"root_name": "ManaShieldCycle",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "c8ffffda",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/mass_teleport_caster.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 9,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "MassTeleportCaster",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/mass_teleport_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 7,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "MassTeleportTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/monsoon_bolt.tscn": {
+		"audio": [
+			{
+				"autoplay": true,
+				"pitch_scale": 1,
+				"stream": "res://assets/sfx/745156__tigreplayz__blast-explosion.ogg",
+				"volume_db": 0
+			}
+		],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 8,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "MonsoonBolt",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			4,
+			4
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			4,
+			4
+		]
+	},
+	"res://src/effects/moonwell_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "MoonwellTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/mortar_missile.tscn": {
+		"audio": [
+			{
+				"autoplay": true,
+				"pitch_scale": 1,
+				"stream": "res://assets/sfx/p0ss_explode2.ogg",
+				"volume_db": 0
+			}
+		],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "MortarMissile",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/naga_death.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 15,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "NagaDeath",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/ne_cancel_death.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "NeCancelDeath",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/ne_death.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 15,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "NeDeath",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/placeholder.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 12,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "Placeholder",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/polymorph_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 24,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "PolymorphTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/projectile_explosion_astral.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 7,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffc8",
+		"root_name": "ProjectileExplodeAstral",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffc8",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/projectile_explosion_darkness.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 7,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "ProjectileExplosionShadow",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/projectile_explosion_fire.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 7,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffc8",
+		"root_name": "ProjectileExplodeFire",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffc8",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/projectile_explosion_ice.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 7,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffc8",
+		"root_name": "GenericProjectileExplode2",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffc8",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/projectile_explosion_iron.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 7,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffc8",
+		"root_name": "ProjectileExplosionIron",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffc8",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/projectile_explosion_nature.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 7,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "d2ece3c8",
+		"root_name": "ProjectileExplosionNature",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "d2ece3c8",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/projectile_explosion_storm.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 7,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffc8",
+		"root_name": "ProjectileExplosionStorm",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffc8",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/purge_buff_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "PurgeBuffTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/quillspray.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 21,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "Quillspray",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/raise_skeleton.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "RaiseSkeleton",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/replenish_mana.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 9,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "ReplenishMana",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/revive_human.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 13,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "ReviveHuman",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/roar.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 11,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "Roar",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			5,
+			5
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			5,
+			5
+		]
+	},
+	"res://src/effects/roots.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 7,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": false,
+		"modulate": "9fe800c9",
+		"root_name": "Roots",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "9fe800c9",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/shackle.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 10,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "Shackle",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/shockwave_missile.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 10,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "ShockwaveMissile",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/silence_area.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "SilenceArea",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			4,
+			4
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			4,
+			4
+		]
+	},
+	"res://src/effects/small_flame_spawn.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 10,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffc8",
+		"root_name": "SmallFlameSpawn",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffc8",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/spell_aiil.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 11,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "SpellAlil",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/spell_ailb.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 40,
+		"frame_count": 23,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "SpellAilb",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/spell_aima.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 11,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "SpellAlma",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/spell_aire.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 9,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "SpellAlre",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/spell_aire_flat.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 10,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "SpellAlreFlat",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			1.5
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			1.5
+		]
+	},
+	"res://src/effects/spell_aiso.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 9,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "SpellAlso",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/spell_alim.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 12,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "SpellAlim",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/spell_breaker_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 15,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "SpellBreakerTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/spirit_link_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 10,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "SpiritLinkTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/stampede_missile_death.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 7,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "StampedeMissileDeath",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			1,
+			1
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			1,
+			1
+		]
+	},
+	"res://src/effects/starfall_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 6,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "StarfallTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/stun_visual.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 5,
+		"frame_count": 8,
+		"frame_size": [
+			32,
+			32
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "60d4ebff",
+		"root_name": "StunVisual",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			2
+		],
+		"sprite_modulate": "60d4ebff",
+		"sprite_scale": [
+			3,
+			2
+		]
+	},
+	"res://src/effects/target_arrow.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 5,
+		"frame_count": 1,
+		"frame_size": [
+			128,
+			128
+		],
+		"has_script": true,
+		"loop": true,
+		"modulate": "ffffffc8",
+		"root_name": "TargetArrow",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			1,
+			1
+		],
+		"sprite_modulate": "ffffffc8",
+		"sprite_scale": [
+			1,
+			1
+		]
+	},
+	"res://src/effects/thunder_clap.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 11,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "ThunderClap",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			5,
+			5
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			5,
+			5
+		]
+	},
+	"res://src/effects/undead_dissipate.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 15,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "UndeadDissipate",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/upgrade_tower.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 30,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "UpgradeTower",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			4,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			4,
+			2
+		]
+	},
+	"res://src/effects/vampiric_aura.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "VampiricAura",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			4,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			4,
+			2
+		]
+	},
+	"res://src/effects/voodoo_aura.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 12,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffc8",
+		"root_name": "VoodooAura",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			4,
+			2
+		],
+		"sprite_modulate": "ffffffc8",
+		"sprite_scale": [
+			4,
+			2
+		]
+	},
+	"res://src/effects/warstomp_caster.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 13,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "WarstompCaster",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			4,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			4,
+			2
+		]
+	},
+	"res://src/effects/wind_shear.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "WindShear",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/wisp_explode.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 13,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "WispExplode",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/effects/witch_doctor_ward.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 5,
+		"frame_count": 1,
+		"frame_size": [
+			256,
+			256
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "WitchDoctorWard",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			1,
+			1
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			1,
+			1
+		]
+	},
+	"res://src/effects/ziggurat_frost_missile.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 8,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "ZigguratFrostMissile",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			3,
+			3
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			3,
+			3
+		]
+	},
+	"res://src/effects/zombify_target.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 15,
+		"frame_count": 8,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "ZombifyTarget",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			2,
+			2
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			2,
+			2
+		]
+	},
+	"res://src/projectiles/projectile_visuals/ball_lightning_projectile.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 20,
+		"frame_count": 14,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": true,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "BallLightningProjectile",
+		"root_type": "Node2D",
+		"scale": [
+			1,
+			1
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			1,
+			1
+		]
+	},
+	"res://src/projectiles/projectile_visuals/default_projectile.tscn": {
+		"audio": [],
+		"has_script": true,
+		"modulate": "ffffffff",
+		"root_name": "DefaultProjectile",
+		"root_type": "Node2D",
+		"scale": [
+			1.5,
+			1.5
+		],
+		"sprite_size": [
+			32,
+			32
+		]
+	},
+	"res://src/projectiles/projectile_visuals/energy_ball.tscn": {
+		"audio": [],
+		"autoplay": "",
+		"fps": 10,
+		"frame_count": 5,
+		"frame_size": [
+			64,
+			64
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "EnergyBall",
+		"root_type": "Node2D",
+		"scale": [
+			1,
+			1
+		],
+		"sprite_modulate": "7cffffff",
+		"sprite_scale": [
+			1,
+			1
+		]
+	},
+	"res://src/projectiles/projectile_visuals/flying_pork.tscn": {
+		"audio": [],
+		"has_script": false,
+		"modulate": "ffffffff",
+		"root_name": "flying_pork",
+		"root_type": "Node2D",
+		"scale": [
+			1,
+			1
+		],
+		"sprite_size": [
+			76.8000030517578,
+			76.8000030517578
+		]
+	},
+	"res://src/projectiles/projectile_visuals/omnislasher_mirror_image.tscn": {
+		"audio": [],
+		"has_script": false,
+		"modulate": "ffffffff",
+		"root_name": "OmnislasherMirrorImage",
+		"root_type": "Node2D",
+		"scale": [
+			1,
+			1
+		]
+	},
+	"res://src/projectiles/projectile_visuals/quillspray_projectile.tscn": {
+		"audio": [],
+		"has_script": true,
+		"modulate": "ffffffff",
+		"root_name": "DefaultProjectile",
+		"root_type": "Node2D",
+		"scale": [
+			1.5,
+			1.5
+		],
+		"sprite_size": [
+			64,
+			64
+		]
+	},
+	"res://src/sprites/lightning_animation.tscn": {
+		"audio": [],
+		"autoplay": "default",
+		"fps": 15,
+		"frame_count": 4,
+		"frame_size": [
+			128,
+			32
+		],
+		"has_script": false,
+		"loop": true,
+		"modulate": "ffffffff",
+		"root_name": "LightningAnimation",
+		"root_type": "AnimatedSprite2D",
+		"scale": [
+			1,
+			1
+		],
+		"sprite_modulate": "ffffffff",
+		"sprite_scale": [
+			1,
+			1
+		]
+	},
+	"res://src/sprites/pulsing_dot.tscn": {
+		"audio": [],
+		"has_script": false,
+		"modulate": "ffffffff",
+		"root_name": "AnimatedSprite2D",
+		"root_type": "Sprite2D",
+		"scale": [
+			1,
+			1
+		],
+		"sprite_size": [
+			512,
+			512
+		]
+	}
+}

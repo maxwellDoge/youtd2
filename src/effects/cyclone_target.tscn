@@ -1,71 +1,21 @@
-[gd_scene load_steps=11 format=3 uid="uid://bgdjeu5jssgol"]
+[gd_scene load_steps=4 format=3 uid="uid://bgdjeu5jssgol"]
 
-[ext_resource type="Texture2D" uid="uid://d4e4pstgsefwc" path="res://assets/effects/bdragon/cyclone_target_269.png" id="1_7d2tp"]
+[ext_resource type="Script" path="res://src/effects/placeholder_effect_3d.gd" id="1_script"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_0mw5a"]
-atlas = ExtResource("1_7d2tp")
-region = Rect2(0, 320, 64, 64)
+[sub_resource type="BoxMesh" id="Mesh_main"]
+size = Vector3(0.25, 0.25, 0.25)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_ki783"]
-atlas = ExtResource("1_7d2tp")
-region = Rect2(64, 320, 64, 64)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+transparency = 1
+albedo_color = Color(0.85, 0.85, 0.9, 0.9)
+emission_enabled = true
+emission = Color(0.85, 0.85, 0.9, 1)
+emission_energy_multiplier = 1.4
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_cit7g"]
-atlas = ExtResource("1_7d2tp")
-region = Rect2(128, 320, 64, 64)
+[node name="CycloneTarget" type="Node3D"]
+script = ExtResource("1_script")
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_fibwm"]
-atlas = ExtResource("1_7d2tp")
-region = Rect2(192, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_j35mx"]
-atlas = ExtResource("1_7d2tp")
-region = Rect2(256, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_pg7nk"]
-atlas = ExtResource("1_7d2tp")
-region = Rect2(320, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_d1vvc"]
-atlas = ExtResource("1_7d2tp")
-region = Rect2(384, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_7tak5"]
-atlas = ExtResource("1_7d2tp")
-region = Rect2(448, 320, 64, 64)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_dwxxm"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_0mw5a")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ki783")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_cit7g")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_fibwm")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_j35mx")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_pg7nk")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_d1vvc")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_7tak5")
-}],
-"loop": true,
-"name": &"default",
-"speed": 20.0
-}]
-
-[node name="CycloneTarget" type="AnimatedSprite2D"]
-scale = Vector2(3, 3)
-sprite_frames = SubResource("SpriteFrames_dwxxm")
+[node name="Mesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.125, 0)
+mesh = SubResource("Mesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

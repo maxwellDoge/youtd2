@@ -1,12 +1,13 @@
 [gd_scene load_steps=3 format=3 uid="uid://d3iiv0urhfoac"]
 
-[ext_resource type="Texture2D" uid="uid://cylhbe3f41e1a" path="res://assets/tower_sprites/fire_rare.png" id="1_5s4q7"]
+[sub_resource type="SphereMesh" id="SphereMesh_main"]
+radius = 0.33
+height = 0.66
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_btv8m"]
-atlas = ExtResource("1_5s4q7")
-region = Rect2(577, 307, 125, 153)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+albedo_color = Color(1, 0.35, 0.15, 1)
 
-[node name="portal_to_swine_purgatory_2" type="Sprite2D"]
-scale = Vector2(0.9, 0.9)
-texture = SubResource("AtlasTexture_btv8m")
-offset = Vector2(-10, -30)
+[node name="TowerModel" type="MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.33, 0)
+mesh = SubResource("SphereMesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

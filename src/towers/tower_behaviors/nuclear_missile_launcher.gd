@@ -3,13 +3,13 @@ extends TowerBehavior
 
 # NOTE: [ORIGINAL_GAME_DEVIATION] original script
 # implemented progress bar as text with bars like
-# "|||||...". Implemented it as an actual ProgressBar
+# "|||||...". Implemented it as an actual progress bar
 # instead. Also changed how current cooldown ratio is
 # calculated to be more straightforward.
 
 
 var targeted_pt: BuffType
-var _progress_bar: ProgressBar
+var _progress_bar: Bar3D
 
 
 func load_triggers(triggers: BuffType):
@@ -27,12 +27,10 @@ func tower_init():
 
 
 func on_create(_preceding_tower: Tower):
-	_progress_bar = ProgressBar.new()
-	_progress_bar.size = Vector2(150, 20)
-	_progress_bar.position.y = -Constants.TILE_SIZE_PIXELS / 2
-	_progress_bar.position.x = -75
-	_progress_bar.show_percentage = false
-	_progress_bar.modulate = Color.RED
+	_progress_bar = Bar3D.new()
+	_progress_bar.bar_size = Vector2(0.75, 0.08)
+	_progress_bar.position.y = 1.25
+	_progress_bar.fill_color = Color.RED
 	tower._visual.add_child(_progress_bar)
 
 

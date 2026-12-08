@@ -1,5 +1,5 @@
 class_name Unit
-extends Node2D
+extends Node3D
 
 # Unit is a base class for Towers and Creeps. Keeps track of
 # buffs and modifications. Emits signals for events which are used by buffs.
@@ -50,11 +50,14 @@ const REGEN_PERIOD: float = 1.0
 
 # NOTE: need to have "_unit_" prefix in names to avoid
 # conflicts with variables in subclasses
-var _visual_node: Node2D = null
-var _unit_sprite: Node2D = null
-var _unit_sprite_parent: Node2D = null
-var _unit_selection_outline_parent: Node2D = null
+var _visual_node: Node3D = null
+var _unit_sprite: Node3D = null
+var _unit_sprite_parent: Node3D = null
+# NOTE: dimensions of unit model in wc3 units. x = width, y
+# = height.
 var _sprite_dimensions: Vector2 = Vector2(100, 100)
+var _sprite_base_color: Color = Color.WHITE
+var _sprite_color: Color = Color.WHITE
 
 # NOTE: userInt/userInt2/... in JASS
 var user_int: int = 0
@@ -121,8 +124,8 @@ var _uid: int = 0
 var _position_wc3: Vector3
 var _total_stun_duration: float = 0.0
 
-var _selection_indicator: Node = null
-var _unit_selection_outline: Node = null
+var _selection_indicator: SelectionIndicator = null
+var _unit_selection_outline: SelectionOutline3D = null
 
 
 # NOTE: logic for default values is the following. If
@@ -232,7 +235,6 @@ func _ready():
 
 	_selection_indicator = SelectionIndicator.new()
 	_selection_indicator.hide()
-	_selection_indicator.z_index = -1
 	add_child(_selection_indicator)
 	
 	var regen_timer: ManualTimer = ManualTimer.new()
@@ -245,20 +247,19 @@ func _ready():
 	var builder: Builder = get_player().get_builder()
 	builder.apply_effects(self)
 
-#	NOTE: add dummy sprite and selection outline, in case
+#	NOTE: add dummy model and selection outline, in case
 #	some Unit subclass doesn't set them up. This prevents
 #	null access.
-	_unit_sprite = Sprite2D.new()
-	_unit_sprite_parent = Node2D.new()
-	_unit_sprite_parent.add_child(_unit_sprite)
-	add_child(_unit_sprite_parent)
+	if _unit_sprite == null:
+		_unit_sprite = Node3D.new()
+		_unit_sprite_parent = Node3D.new()
+		_unit_sprite_parent.add_child(_unit_sprite)
+		add_child(_unit_sprite_parent)
 
-	_unit_selection_outline = Sprite2D.new()
-	var selection_shader: ShaderMaterial = Preloads.outline_shader.duplicate()
-	_unit_selection_outline.set_material(selection_shader)
-	_unit_selection_outline_parent = Node2D.new()
-	_unit_selection_outline_parent.add_child(_unit_selection_outline)
-	add_child(_unit_selection_outline_parent)
+	if _unit_selection_outline == null:
+		_unit_selection_outline = SelectionOutline3D.new()
+		_unit_selection_outline.hide()
+		add_child(_unit_selection_outline)
 
 
 #########################
@@ -275,8 +276,7 @@ func update(delta: float):
 
 
 func set_unit_scale(value: float):
-	_unit_sprite_parent.scale = value * Vector2.ONE
-	_unit_selection_outline_parent.scale = value * Vector2.ONE
+	_unit_sprite_parent.scale = value * Vector3.ONE
 
 
 func get_unit_scale() -> float:
@@ -684,7 +684,7 @@ func subtract_mana(amount: float, subtract_if_not_enough: bool) -> float:
 	return 0
 
 
-func get_selection_outline() -> Node2D:
+func get_selection_outline() -> SelectionOutline3D:
 	return _unit_selection_outline
 
 
@@ -692,7 +692,16 @@ func get_selection_outline() -> Node2D:
 ###      Private      ###
 #########################
 
-func _setup_selection_signals(selection_area: Area2D):
+# Sets up area which is used to detect when mouse hovers
+# over the unit. Area3D mouse_entered/exited work when
+# input_ray_pickable is enabled.
+func _setup_selection_signals(selection_area: Area3D):
+	selection_area.collision_layer = Constants.COLLISION_LAYER_UNIT_PICK
+	selection_area.collision_mask = 0
+	selection_area.monitoring = false
+	selection_area.monitorable = true
+	selection_area.input_ray_pickable = true
+	selection_area.set_meta("unit", self)
 	selection_area.mouse_entered.connect(_on_selection_area_mouse_entered)
 	selection_area.mouse_exited.connect(_on_selection_area_mouse_exited)
 
@@ -774,7 +783,7 @@ func _change_experience(amount: float) -> float:
 
 	if level_increased:
 		var effect_id: int = Effect.create_simple_at_unit("res://src/effects/level_up.tscn", self)
-		var effect_scale: float = max(_sprite_dimensions.x, _sprite_dimensions.y) / Constants.LEVEL_UP_EFFECT_SIZE
+		var effect_scale: float = max(_sprite_dimensions.x, _sprite_dimensions.y) * Constants.WC3_DISTANCE_TO_PIXELS / Constants.LEVEL_UP_EFFECT_SIZE
 		Effect.set_scale(effect_id, effect_scale)
 		var stomp_effect: int = Effect.create_simple_at_unit("res://src/effects/warstomp_caster.tscn", self, Unit.BodyPart.ORIGIN)
 		Effect.set_z_index(stomp_effect, Effect.Z_INDEX_BELOW_TOWERS)
@@ -1110,50 +1119,30 @@ func _remove_buff_internal(buff: Buff):
 
 # Set node which will be used to determine the visual
 # position of the unit.
-func _set_visual_node(visual_node: Node2D):
+func _set_visual_node(visual_node: Node3D):
 	_visual_node = visual_node
-	_visual_node.position.y = -_position_wc3.z
+	_visual_node.position.y = VectorUtils.wc3_distance_to_world(_position_wc3.z)
 
 
-# Save the sprite node. Also create a duplicate outline
-# sprite base on the original sprite.
-# NOTE: sprite is Sprite2D in case of tower and
-# AnimatedSprite2D in case of Creeps. The operations we do
-# here are valid for both types.
-# NOTE: sprite parent node is used to chance scale and color of the sprite without affecting default values.
-func _setup_unit_sprite(sprite_node: Node2D, sprite_parent_node: Node2D, outline_thickness: float):
-#	NOTE: delete existing sprite node and selection outline
-	if _unit_sprite_parent != null:
+# Save the model node and setup selection outline for it.
+# Outline is implemented as an overlay material which draws
+# an inverted hull around the model.
+# NOTE: model parent node is used to change scale and color
+# of the model without affecting default values.
+func _setup_unit_sprite(sprite_node: Node3D, sprite_parent_node: Node3D, outline_thickness: float):
+#	NOTE: delete existing dummy model
+	if _unit_sprite_parent != null && _unit_sprite_parent != sprite_parent_node:
 		_unit_sprite_parent.queue_free()
-	if _unit_selection_outline_parent != null:
-		_unit_selection_outline_parent.queue_free()
-	
+
 	_unit_sprite = sprite_node
 	_unit_sprite_parent = sprite_parent_node
 
-#	NOTE: create a duplicate sprite to use it as selection
-#	outline. Outline is implemented by using a shader which
-#	draws an outline around the sprite and erases the
-#	original sprite.
-# 	NOTE: also duplicate the shader so that shader
-# 	parameters are individual to scenes.
-	var sprite_for_outline = sprite_node.duplicate()
-	var selection_shader: ShaderMaterial = Preloads.outline_shader.duplicate()
-	sprite_for_outline.set_material(selection_shader)
-	sprite_for_outline.get_material().set_shader_parameter("line_thickness", outline_thickness)
+	if _unit_selection_outline == null:
+		_unit_selection_outline = SelectionOutline3D.new()
+		add_child(_unit_selection_outline)
 
-#	NOTE: set z_index of outline so that it's drawn above
-#	all other units
-	sprite_for_outline.z_index = 1
-
-#	NOTE: need to keep sprite and outline under separate
-#	parents because outline should not be affected by
-#	changes to sprite color, which is done via sprite parent
-	_unit_selection_outline_parent = Node2D.new()
-	_unit_sprite_parent.add_sibling(_unit_selection_outline_parent)
-
-	_unit_selection_outline_parent.add_child(sprite_for_outline)
-	_unit_selection_outline = sprite_for_outline
+	_unit_selection_outline.set_line_thickness(outline_thickness)
+	_unit_selection_outline.set_target(_unit_sprite)
 
 #	NOTE: initially hide the outline, it will get shown when
 #	unit is hovered or selected.
@@ -1161,10 +1150,10 @@ func _setup_unit_sprite(sprite_node: Node2D, sprite_parent_node: Node2D, outline
 
 
 # Call this in subclass to set dimensions of unit. Use
-# Utils.get_sprite_dimensions() or
-# Utils.get_animated_sprite_dimensions() to get the
-# dimensions of the sprite in subclass. This will be used to
-# calculate positions of different body parts of the unit.
+# Utils.get_model_dimensions() to get the dimensions of the
+# model in subclass. Dimensions are in wc3 units. This will
+# be used to calculate positions of different body parts of
+# the unit.
 func _set_unit_dimensions(sprite_dimensions: Vector2):
 	_sprite_dimensions = sprite_dimensions
 
@@ -1284,7 +1273,8 @@ func set_animation_by_index(_unit: Unit, _index: int):
 # when creeps are created to apply color based on wave
 # specials.
 func set_sprite_base_color(color: Color):
-	_unit_sprite.modulate = color
+	_sprite_base_color = color
+	_apply_sprite_tint()
 
 
 # Changes color of sprite. Note that this color will be
@@ -1293,7 +1283,15 @@ func set_sprite_base_color(color: Color):
 # NOTE: not modifying color of selection outline here because outline should not be affected by sprite color
 # NOTE: SetUnitVertexColor() in JASS
 func set_sprite_color(value: Color):
-	_unit_sprite_parent.modulate = value
+	_sprite_color = value
+	_apply_sprite_tint()
+
+
+func _apply_sprite_tint():
+	if _unit_sprite == null:
+		return
+
+	Tint3D.apply(_unit_sprite, _sprite_base_color * _sprite_color)
 
 
 # NOTE: overriden in Tower to return non-null value
@@ -1319,15 +1317,14 @@ func set_level(new_level: int):
 		change_modifier_level(modifier, old_level, new_level)
 
 
-# NOTE: Node2D.position and Node2D.get_position() return
-# position of node on the canvas, which is not the same as
-# the 3d position! Use get_position_canvas() instead of
-# get_position() to make the difference explicity.
-func get_position_canvas() -> Vector2:
-	return position
+# Returns position of unit visual in 3D world coordinates.
+# NOTE: Node3D.position is in world coordinates, which are
+# not the same as wc3 coordinates! Use get_position_wc3()
+# for game logic.
+func get_visual_position() -> Vector3:
+	if _visual_node == null || !_visual_node.is_inside_tree():
+		return VectorUtils.wc3_to_world(_position_wc3)
 
-
-func get_visual_position() -> Vector2:
 	return _visual_node.global_position
 
 
@@ -1344,15 +1341,13 @@ func get_position_wc3() -> Vector3:
 func set_position_wc3(value: Vector3):
 	_position_wc3 = value
 
-	position.x = Utils.to_pixels(_position_wc3.x)
-	position.y = Utils.to_pixels(_position_wc3.y / 2)
+#	NOTE: unit node itself stays on the ground, height is
+#	applied to visual node. This way selection indicator
+#	stays on the ground.
+	position = VectorUtils.wc3_to_world(Vector3(_position_wc3.x, _position_wc3.y, 0))
 
-#	NOTE: it would be more correct to convert z to pixels
-#	and then multiply by some constant based on isometric
-#	perspective. By luck, it works by using z without
-#	conversion.
 	if _visual_node != null:
-		_visual_node.position.y = -_position_wc3.z
+		_visual_node.position.y = VectorUtils.wc3_distance_to_world(_position_wc3.z)
 
 
 func set_position_wc3_2d(value: Vector2):
@@ -1364,18 +1359,14 @@ func set_z(z: float):
 	set_position_wc3(new_position_wc3)
 
 
-# Returns approximate position of the body part of unit on
-# the canvas coordinate space (not 3d wc3).
+# Returns approximate wc3 position of the body part of unit.
 # NOTE: body parts were used in original API based on
 # coordinates of body parts of 3D models. Approximate this
-# feature for 2d tiles by defining body part positions as:
-# ORIGIN = bottom of sprite
-# CHEST = middle of sprite
-# HEAD = top of sprite
-# Note that "sprite" here means the occupied part of the
-# texture. Some sprites occupy only a small portion of the
-# total texture so using texture center/dimensions would
-# cause incorrect results.
+# feature by defining body part positions based on model
+# bounding box:
+# ORIGIN = bottom of model
+# CHEST = middle of model
+# HEAD = top of model
 func get_body_part_position(body_part: Unit.BodyPart) -> Vector3:
 	var origin_pos: Vector3 = get_position_wc3()
 	
@@ -1384,24 +1375,32 @@ func get_body_part_position(body_part: Unit.BodyPart) -> Vector3:
 
 		return origin_pos
 
-	var body_part_offset_canvas: Vector2 = get_body_part_offset(body_part)
-	var body_part_offset_z: float = -body_part_offset_canvas.y
+	var body_part_offset_z: float = _get_body_part_height(body_part)
 	var body_part_position: Vector3 = origin_pos + Vector3(0, 0, body_part_offset_z)
 
 	return body_part_position
 
 
-# NOTE: returns position in canvas coords
-func get_body_part_offset(body_part: Unit.BodyPart) -> Vector2:
-	var sprite_height: float = float(_sprite_dimensions.y)
+# NOTE: returns offset in world coords, relative to visual
+# node
+func get_body_part_offset(body_part: Unit.BodyPart) -> Vector3:
+	var height_wc3: float = _get_body_part_height(body_part)
+	var offset: Vector3 = Vector3(0, VectorUtils.wc3_distance_to_world(height_wc3), 0)
+
+	return offset
+
+
+# Returns height of body part above unit origin, in wc3 units
+func _get_body_part_height(body_part: Unit.BodyPart) -> float:
+	var model_height: float = float(_sprite_dimensions.y)
 
 	match body_part:
-		BodyPart.OVERHEAD: return Vector2(0, -sprite_height * 1.0)
-		BodyPart.HEAD: return Vector2(0, -sprite_height * 0.75)
-		BodyPart.CHEST: return Vector2(0, -sprite_height * 0.5)
-		BodyPart.ORIGIN: return Vector2.ZERO
+		BodyPart.OVERHEAD: return model_height * 1.0
+		BodyPart.HEAD: return model_height * 0.75
+		BodyPart.CHEST: return model_height * 0.5
+		BodyPart.ORIGIN: return 0.0
 	
-	return Vector2.ZERO
+	return 0.0
 
 
 # NOTE: unit.getX() in JASS
@@ -1419,7 +1418,7 @@ func get_z() -> float:
 	return _position_wc3.z
 
 
-func get_visual_node() -> Node2D:
+func get_visual_node() -> Node3D:
 	return _visual_node
 
 
@@ -1745,8 +1744,8 @@ func set_hovered(hovered: bool):
 	else:
 		indicator_color = Color.YELLOW
 
-	_selection_indicator.modulate = indicator_color
-	_unit_selection_outline.material.set_shader_parameter("line_color", indicator_color)
+	_selection_indicator.set_color(indicator_color)
+	_unit_selection_outline.set_line_color(indicator_color)
 	_selection_indicator.set_visible(hovered)
 	_unit_selection_outline.set_visible(hovered)
 	_hovered = hovered
@@ -1774,9 +1773,9 @@ func set_selected(selected_arg: bool):
 		else:
 			selection_color = Color.ORANGE
 
-	_selection_indicator.modulate = selection_color
+	_selection_indicator.set_color(selection_color)
 	_selection_indicator.set_visible(selected_arg)
-	_unit_selection_outline.material.set_shader_parameter("line_color", selection_color)
+	_unit_selection_outline.set_line_color(selection_color)
 	_unit_selection_outline.set_visible(selected_arg)
 	_selected = selected_arg
 	selected_changed.emit()

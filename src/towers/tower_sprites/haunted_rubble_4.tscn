@@ -1,12 +1,13 @@
 [gd_scene load_steps=3 format=3 uid="uid://c7o1vhxbnjmsn"]
 
-[ext_resource type="Texture2D" uid="uid://cqetvcfdjje3s" path="res://assets/tower_sprites/darkness_common.png" id="1_vdwxa"]
+[sub_resource type="SphereMesh" id="SphereMesh_main"]
+radius = 0.43
+height = 0.86
 
-[sub_resource type="AtlasTexture" id="2"]
-atlas = ExtResource("1_vdwxa")
-region = Rect2(39, 275, 196, 230)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+albedo_color = Color(0.35, 0.2, 0.5, 1)
 
-[node name="Sprite2D" type="Sprite2D"]
-scale = Vector2(0.7, 0.7)
-texture = SubResource("2")
-offset = Vector2(0, -60)
+[node name="TowerModel" type="MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0)
+mesh = SubResource("SphereMesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

@@ -1,5 +1,5 @@
 class_name Buff
-extends Node2D
+extends Node
 
 
 # Buff stores buff parameters and applies them to target

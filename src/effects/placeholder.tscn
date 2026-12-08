@@ -1,99 +1,21 @@
-[gd_scene load_steps=15 format=3 uid="uid://djmwggj8te8j0"]
+[gd_scene load_steps=4 format=3 uid="uid://djmwggj8te8j0"]
 
-[ext_resource type="Texture2D" uid="uid://8aycp6wxnpve" path="res://assets/effects/bdragon/placeholder_481.png" id="1_1cwr2"]
+[ext_resource type="Script" path="res://src/effects/placeholder_effect_3d.gd" id="1_script"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_qjyg1"]
-atlas = ExtResource("1_1cwr2")
-region = Rect2(0, 320, 64, 64)
+[sub_resource type="BoxMesh" id="Mesh_main"]
+size = Vector3(0.25, 0.25, 0.25)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_k385l"]
-atlas = ExtResource("1_1cwr2")
-region = Rect2(64, 320, 64, 64)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+transparency = 1
+albedo_color = Color(0.85, 0.85, 0.9, 0.9)
+emission_enabled = true
+emission = Color(0.85, 0.85, 0.9, 1)
+emission_energy_multiplier = 1.4
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_73nos"]
-atlas = ExtResource("1_1cwr2")
-region = Rect2(128, 320, 64, 64)
+[node name="Placeholder" type="Node3D"]
+script = ExtResource("1_script")
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_dumt7"]
-atlas = ExtResource("1_1cwr2")
-region = Rect2(192, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_p462m"]
-atlas = ExtResource("1_1cwr2")
-region = Rect2(256, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_to7m5"]
-atlas = ExtResource("1_1cwr2")
-region = Rect2(320, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_qylrt"]
-atlas = ExtResource("1_1cwr2")
-region = Rect2(384, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_xw752"]
-atlas = ExtResource("1_1cwr2")
-region = Rect2(448, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ecle4"]
-atlas = ExtResource("1_1cwr2")
-region = Rect2(512, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_c5kmy"]
-atlas = ExtResource("1_1cwr2")
-region = Rect2(576, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_o8i8f"]
-atlas = ExtResource("1_1cwr2")
-region = Rect2(640, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_lgmlt"]
-atlas = ExtResource("1_1cwr2")
-region = Rect2(704, 320, 64, 64)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_g0s8x"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_qjyg1")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_k385l")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_73nos")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_dumt7")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_p462m")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_to7m5")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_qylrt")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_xw752")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ecle4")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_c5kmy")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_o8i8f")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_lgmlt")
-}],
-"loop": true,
-"name": &"default",
-"speed": 20.0
-}]
-
-[node name="Placeholder" type="AnimatedSprite2D"]
-scale = Vector2(3, 3)
-sprite_frames = SubResource("SpriteFrames_g0s8x")
+[node name="Mesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.125, 0)
+mesh = SubResource("Mesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

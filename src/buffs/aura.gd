@@ -1,5 +1,5 @@
 class_name Aura
-extends Node2D
+extends Node
 
 # Aura applies an aura effect(buff) to targets in range of
 # caster.

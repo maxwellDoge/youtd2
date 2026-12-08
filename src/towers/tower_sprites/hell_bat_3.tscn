@@ -1,4 +1,13 @@
-[gd_scene format=3 uid="uid://bb8a7l12lrqbg"]
+[gd_scene load_steps=3 format=3 uid="uid://bb8a7l12lrqbg"]
 
-[node name="Sprite2D" type="Sprite2D"]
-scale = Vector2(0.8, 0.8)
+[sub_resource type="SphereMesh" id="SphereMesh_main"]
+radius = 0.38
+height = 0.76
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+albedo_color = Color(0.8, 0.8, 0.8, 1)
+
+[node name="TowerModel" type="MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0)
+mesh = SubResource("SphereMesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

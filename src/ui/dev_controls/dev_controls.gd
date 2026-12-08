@@ -23,8 +23,11 @@ func _ready():
 func _process(_delta: float):
 	position_info_label.position = get_global_mouse_position()
 	var accumulated_info = {}
-	accumulated_info["global_mouse_position"] = get_global_mouse_position()
-	accumulated_info["snap_canvas_pos_to_buildable_pos"] = VectorUtils.snap_canvas_pos_to_buildable_pos(position_info_label.position)
+	accumulated_info["viewport_mouse"] = get_viewport().get_mouse_position()
+	accumulated_info["mouse_wc3_2d"] = VectorUtils.get_mouse_pos_wc3_2d()
+	accumulated_info["mouse_wc3"] = VectorUtils.get_mouse_pos_wc3()
+	accumulated_info["mouse_build_wc3_2d"] = VectorUtils.get_mouse_build_pos_wc3_2d()
+	accumulated_info["snap_wc3_to_buildable_pos"] = VectorUtils.snap_wc3_to_buildable_pos(VectorUtils.get_mouse_build_pos_wc3_2d())
 	position_info_label.text = _dict_join(accumulated_info)
 
 
@@ -85,11 +88,8 @@ func _on_DevControlButton_button_up(button: Button):
 
 func _on_PositionalControl_id_pressed(id):
 	if oil_ids.has(id) or item_ids.has(id):
-		var clicked_pos: Vector2 = positional_control.position
-		var hud_to_world: Transform2D = get_viewport().get_canvas_transform().affine_inverse()
-		var clicked_pos_in_world: Vector2 = hud_to_world * clicked_pos
 		var local_player: Player = PlayerManager.get_local_player()
-		var item_pos_wc3_2d: Vector2 = VectorUtils.canvas_to_wc3_2d(clicked_pos_in_world)
+		var item_pos_wc3_2d: Vector2 = VectorUtils.get_mouse_pos_wc3_2d()
 		var item_pos_wc3: Vector3 = Vector3(item_pos_wc3_2d.x, item_pos_wc3_2d.y, 0)
 		var item: Item = Item.create(local_player, id, item_pos_wc3)
 		item.fly_to_stash(0.0)

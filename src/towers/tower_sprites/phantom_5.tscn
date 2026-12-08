@@ -1,12 +1,13 @@
 [gd_scene load_steps=3 format=3 uid="uid://durmdxvobu142"]
 
-[ext_resource type="Texture2D" uid="uid://c7hu3aovppxyi" path="res://assets/tower_sprites/storm_uncommon.png" id="1_kvs36"]
+[sub_resource type="SphereMesh" id="SphereMesh_main"]
+radius = 0.48
+height = 0.96
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_lndfb"]
-atlas = ExtResource("1_kvs36")
-region = Rect2(555, 29, 170, 200)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+albedo_color = Color(0.95, 0.9, 0.3, 1)
 
-[node name="Sprite2D" type="Sprite2D"]
-scale = Vector2(0.7, 0.7)
-texture = SubResource("AtlasTexture_lndfb")
-offset = Vector2(-10, -50)
+[node name="TowerModel" type="MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, 0)
+mesh = SubResource("SphereMesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

@@ -26,9 +26,11 @@ const RANDOM_OFFSET: float = 5
 var _creep_uid: int = 0
 var _creep_unit_scale: float = 1.0
 
-@export var _sprite: AnimatedSprite2D
-@export var _visual: Node2D
+@export var _sprite: Node3D
+@export var _visual: Node3D
 @export var _expire_timer: ManualTimer
+
+var _corpse_tint: Color = Color.WHITE
 
 
 #########################
@@ -41,13 +43,10 @@ func _ready():
 	add_to_group("corpses")
 
 	_set_visual_node(_visual)
-	
-#	NOTE: see explanation of z_index setup in map.gd
-	z_index = 10
 
 #	NOTE: need to inherit creep unit scale in case creep's
 #	scale is altered
-	_visual.scale = Vector2.ONE * _creep_unit_scale
+	_visual.scale = Vector3.ONE * _creep_unit_scale
 	
 	_expire_timer.start(DURATION)
 
@@ -61,16 +60,16 @@ func _ready():
 	var random_offset_top_down: Vector2 = Vector2(
 		RANDOM_OFFSET * Globals.local_rng.randf_range(-1, 1),
 		RANDOM_OFFSET * Globals.local_rng.randf_range(-1, -1))
-	var random_offset_canvas: Vector2 = VectorUtils.top_down_to_canvas(random_offset_top_down)
-	var final_pos: Vector2 = _sprite.position + random_offset_canvas
+	var random_offset_world: Vector3 = VectorUtils.wc3_2d_to_world(random_offset_top_down)
+	var final_pos: Vector3 = _sprite.position + random_offset_world
 	position_tween.tween_property(_sprite, "position",
 		final_pos,
 		0.2 * DURATION).set_trans(Tween.TRANS_LINEAR)
 
 	var fade_tween = create_tween()
 	fade_tween.set_speed_scale(game_speed)
-	fade_tween.tween_property(_sprite, "modulate",
-		Color(_sprite.modulate.r, _sprite.modulate.g, _sprite.modulate.b, 0),
+	fade_tween.tween_method(_set_corpse_tint,
+		_corpse_tint, Color(_corpse_tint.r, _corpse_tint.g, _corpse_tint.b, 0),
 		0.2 * DURATION).set_delay(0.8 * DURATION).set_trans(Tween.TRANS_LINEAR)
 
 
@@ -88,22 +87,31 @@ func get_creep_uid() -> int:
 ###      Private      ###
 #########################
 
-# Copies sprite from creep and starts the death animation.
-# NOTE: need to copy original sprite's position and scale to
-# correctly display the same thing.
-func _setup_sprite(creep_sprite: CreepSprite, death_animation: String):
-	_sprite.sprite_frames = creep_sprite.sprite_frames.duplicate()
-	_sprite.scale = creep_sprite.scale
-#	NOTE: need to copy position of sprite because creep
-#	sprites are centered via position
-	_sprite.position = creep_sprite.position
-	_sprite.sprite_frames.set_animation_loop(death_animation, false)
+func _set_corpse_tint(color: Color):
+	_corpse_tint = color
+	Tint3D.apply(_sprite, color)
+
+
+# Copies model from creep and starts the death animation.
+func _setup_sprite(creep_sprite: CreepModel3D, death_animation: String):
+	var model: CreepModel3D = creep_sprite.duplicate() as CreepModel3D
+
+#	NOTE: remove selection outline which may have been
+#	copied from creep
+	SelectionOutline3D._apply_overlay(model, null)
+
+	var placeholder: Node3D = _sprite
+	_sprite = model
+	_visual.add_child(model)
+
+	if placeholder != null:
+		_visual.remove_child(placeholder)
+		placeholder.queue_free()
+
 #	NOTE: play death animation with random speed to make
 #	them look more diverse
-	_sprite.set_speed_scale(Globals.synced_rng.randf_range(1.0, 1.6))
-	var animation_offset: Vector2 = creep_sprite.get_offset_for_animation(death_animation)
-	_sprite.set_offset(animation_offset)
-	_sprite.play(death_animation)
+	model.set_speed_scale(Globals.synced_rng.randf_range(1.0, 1.6))
+	model.play(death_animation)
 
 
 #########################
@@ -118,8 +126,8 @@ func _on_expire_timer_timeout():
 ###       Static      ###
 #########################
 
-static func make(creep: Creep, sprite: AnimatedSprite2D, death_animation: String) -> CreepCorpse:
-	var corpse: Node2D = Preloads.corpse_scene.instantiate()
+static func make(creep: Creep, sprite: CreepModel3D, death_animation: String) -> CreepCorpse:
+	var corpse: CreepCorpse = Preloads.corpse_scene.instantiate()
 	var player: Player = creep.get_player()
 	corpse.set_player(player)
 	corpse._setup_sprite(sprite, death_animation)

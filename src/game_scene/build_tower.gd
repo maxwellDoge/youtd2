@@ -43,10 +43,10 @@ func start(tower_id: int, player: Player):
 # logic.
 func try_to_finish(player: Player):
 	var tower_id: int = _tower_preview.get_tower_id()
-	var mouse_pos: Vector2 = _tower_preview.get_global_mouse_position()
+	var mouse_pos: Vector2 = _tower_preview.get_mouse_pos_wc3_2d()
 	var local_player: Player = PlayerManager.get_local_player()
 	var can_build: bool = _build_space.can_build_at_pos(local_player, mouse_pos)
-	var tower_under_mouse: Tower = Utils.get_tower_at_canvas_pos(mouse_pos)
+	var tower_under_mouse: Tower = Utils.get_tower_at_wc3_pos(mouse_pos)
 	var attempting_to_transform: bool = tower_under_mouse != null
 	var transform_is_allowed: bool = Globals.game_mode_allows_transform()
 	var can_transform: bool = attempting_to_transform && transform_is_allowed
@@ -141,10 +141,11 @@ static func add_error_about_building_tower(tower_id: int, player: Player, preced
 #########################
 
 func _build_tower(tower_id: int):
-	var mouse_pos: Vector2 = _tower_preview.get_global_mouse_position()
-	
+	var mouse_pos: Vector2 = _tower_preview.get_mouse_pos_wc3_2d()
+	var sfx_pos: Vector3 = VectorUtils.wc3_2d_to_world(mouse_pos, Constants.BUILD_FLOOR_HEIGHT_WC3)
+
 	var random_pitch: float = Globals.local_rng.randf_range(1.0, 1.1)
-	SFX.sfx_at_pos(SfxPaths.BUILD_TOWER, mouse_pos, 0.0, random_pitch)
+	SFX.sfx_at_pos(SfxPaths.BUILD_TOWER, sfx_pos, 0.0, random_pitch)
 	
 	var action: Action = ActionBuildTower.make(tower_id, mouse_pos)
 	_game_client.add_action(action)
@@ -156,9 +157,10 @@ func _transform_tower(prev_tower: Tower, new_tower_id: int):
 	if !verify_ok:
 		return
 
-	var global_pos: Vector2 = _tower_preview.get_global_mouse_position()
+	var mouse_pos: Vector2 = _tower_preview.get_mouse_pos_wc3_2d()
+	var sfx_pos: Vector3 = VectorUtils.wc3_2d_to_world(mouse_pos, Constants.BUILD_FLOOR_HEIGHT_WC3)
 	var random_pitch: float = Globals.local_rng.randf_range(1.0, 1.1)
-	SFX.sfx_at_pos(SfxPaths.BUILD_TOWER, global_pos, 0.0, random_pitch)
+	SFX.sfx_at_pos(SfxPaths.BUILD_TOWER, sfx_pos, 0.0, random_pitch)
 	
 	var prev_tower_uid: int = prev_tower.get_uid()
 	var action: Action = ActionTransformTower.make(prev_tower_uid, new_tower_id)
