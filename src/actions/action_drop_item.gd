@@ -13,7 +13,7 @@ static func make(item_uid_arg: int, position_arg: Vector2, src_item_container_ui
 
 
 static func execute(action: Dictionary, player: Player):
-	var position_canvas: Vector2 = action[Action.Field.POSITION]
+	var position_wc3_2d: Vector2 = action[Action.Field.POSITION]
 	var item_uid: int = action[Action.Field.UID]
 	var src_item_container_uid: int = action[Action.Field.SRC_ITEM_CONTAINER_UID]
 
@@ -25,8 +25,6 @@ static func execute(action: Dictionary, player: Player):
 		return
 
 	src_item_container.remove_item(item)
-
-	var position_wc3_2d: Vector2 = VectorUtils.canvas_to_wc3_2d(position_canvas)
 	var position_wc3: Vector3 = Vector3(position_wc3_2d.x, position_wc3_2d.y, 0)
 	var item_drop: ItemDrop = ItemDrop.make(item, position_wc3)
 	Utils.add_object_to_world(item_drop)

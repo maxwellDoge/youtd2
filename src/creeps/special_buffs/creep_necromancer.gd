@@ -45,7 +45,7 @@ func necromancer_aura_bt_on_death(event: Event):
 	var creep_uid: int = original_creep.get_uid()
 	var creep_pos: Vector2 = original_creep.get_position_wc3_2d()
 	var creep_scene_path: String = original_creep.get_scene_file_path()
-	var creep_path: Path2D = original_creep.get_move_path()
+	var creep_path: Path3D = original_creep.get_move_path()
 	var player: Player = original_creep.get_player()
 	var creep_armor_type: ArmorType.enm = original_creep.get_armor_type()
 	var creep_race: CreepCategory.enm = original_creep.get_category()

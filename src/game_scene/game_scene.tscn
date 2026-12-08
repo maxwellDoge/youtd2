@@ -1,4 +1,4 @@
-[gd_scene load_steps=49 format=3 uid="uid://ccr6p41srpf4p"]
+[gd_scene load_steps=50 format=3 uid="uid://ccr6p41srpf4p"]
 
 [ext_resource type="Script" path="res://src/game_scene/game_scene.gd" id="1_0wd1b"]
 [ext_resource type="Script" path="res://src/game_scene/manual_timer.gd" id="2_gestc"]
@@ -31,101 +31,125 @@
 [ext_resource type="PackedScene" uid="uid://hiex318b5cvk" path="res://src/ui/game_menu/game_menu.tscn" id="26_xukvx"]
 [ext_resource type="PackedScene" uid="uid://u1yl8rbswhtp" path="res://src/ui/hud/tutorial_menu.tscn" id="27_vroom"]
 
-[sub_resource type="Curve2D" id="1"]
+[sub_resource type="Curve3D" id="Curve3D_ground0"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 2555, -2374, 0, 0, 0, 0, -376, -882, 3.76354, -42.3398, -3.76354, 42.3398, -426, -827, 0, 0, 0, 0, -386, -759, 0, 0, 0, 0, 384, -373, -36.6945, -0.470442, 36.6945, 0.470442, 500, -341, 0, 0, 0, 0, 643, -372, 0, 0, 0, 0, 2050, -1077, -45.8031, 3.23768, 45.8031, -3.23768, 2174, -1124, 0, 0, 0, 0, 2309, -1077, 0, 0, 0, 0, 3071, -689, 1.40535, -33.4014, -1.40535, 33.4014, 3131, -625, 0, 0, 0, 0, 3075, -562, 0, 0, 0, 0, 642, 647, 40.458, 0.470442, -40.458, -0.470442, 515, 695, 0, 0, 0, 0, 388, 648, 0, 0, 0, 0, -897, 9, 45.1023, 0.136732, -45.1023, -0.136732, -1022, -33, 0, 0, 0, 0, -1152, 8, 0, 0, 0, 0, -1920, 394, -0.840896, -31.3902, 0.840896, 31.3902, -1961, 459, 0, 0, 0, 0, -1919, 521, 0, 0, 0, 0, -640, 1163, 0.379654, -32.8072, -0.379654, 32.8072, -603, 1228, 0, 0, 0, 0, -641, 1290, 0, 0, 0, 0, -3200, 2558)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 14.114514, 0, -26.229242, 0, 0, 0, 0, 0, 0, -2.077126, 0, -9.744816, 0, 0, 0, 0, 0, 0, -2.35334, 0, -9.137146, 0, 0, 0, 0, 0, 0, -2.132369, 0, -8.385844, 0, 0, 0, 0, 0, 0, 2.12132, 0, -4.121107, 0, 0, 0, 0, 0, 0, 2.762136, 0, -3.767553, 0, 0, 0, 0, 0, 0, 3.552107, 0, -4.110058, 0, 0, 0, 0, 0, 0, 11.324758, 0, -11.899282, 0, 0, 0, 0, 0, 0, 12.009767, 0, -12.418563, 0, 0, 0, 0, 0, 0, 12.755544, 0, -11.899282, 0, 0, 0, 0, 0, 0, 16.965038, 0, -7.612447, 0, 0, 0, 0, 0, 0, 17.296495, 0, -6.90534, 0, 0, 0, 0, 0, 0, 16.987135, 0, -6.209281, 0, 0, 0, 0, 0, 0, 3.546582, 0, 7.148408, 0, 0, 0, 0, 0, 0, 2.845, 0, 7.678738, 0, 0, 0, 0, 0, 0, 2.143417, 0, 7.159456, 0, 0, 0, 0, 0, 0, -4.955272, 0, 0.099437, 0, 0, 0, 0, 0, 0, -5.645806, 0, -0.364602, 0, 0, 0, 0, 0, 0, -6.363961, 0, 0.088388, 0, 0, 0, 0, 0, 0, -10.606602, 0, 4.353126, 0, 0, 0, 0, 0, 0, -10.833097, 0, 5.071281, 0, 0, 0, 0, 0, 0, -10.601078, 0, 5.756291, 0, 0, 0, 0, 0, 0, -3.535534, 0, 12.849456, 0, 0, 0, 0, 0, 0, -3.331136, 0, 13.567612, 0, 0, 0, 0, 0, 0, -3.541058, 0, 14.252622, 0, 0, 0, 0, 0, 0, -17.67767, 0, 28.262175),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 }
 point_count = 26
 
-[sub_resource type="Curve2D" id="Curve2D_72x3r"]
+[sub_resource type="Curve3D" id="Curve3D_air0"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 2558, -2376, 0, 0, 0, 0, 1540, -1845, 0, 0, 0, 0, 1537, 206, 0, 0, 0, 0, -1536, 188, 0, 0, 0, 0, -1149, 1536, 0, 0, 0, 0, -3198, 2557)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 14.131087, 0, -26.251339, 0, 0, 0, 0, 0, 0, 8.507379, 0, -20.384563, 0, 0, 0, 0, 0, 0, 8.490806, 0, 2.276, 0, 0, 0, 0, 0, 0, -8.485282, 0, 2.077126, 0, 0, 0, 0, 0, 0, -6.347388, 0, 16.970564, 0, 0, 0, 0, 0, 0, -17.666622, 0, 28.251125),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0)
 }
 point_count = 6
 
-[sub_resource type="Curve2D" id="Curve2D_u40fb"]
+[sub_resource type="Curve3D" id="Curve3D_ground1"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 6655, -324, 0, 0, 0, 0, 3712, 1167, 67.4238, 0.374577, -67.4238, -0.374577, 3585, 1199, 0, 0, 0, 0, 3457, 1165, 0, 0, 0, 0, 2689, 780, 0.471937, 35.3953, -0.471937, -35.3953, 2652, 717, 0, 0, 0, 0, 2689, 654, 0, 0, 0, 0, 4097, -50, 0, 39.1708, 0, -39.1708, 4130, -114, 0, 0, 0, 0, 4097, -177, 0, 0, 0, 0, 3330, -563, 41.0585, -1.41581, -41.0585, 1.41581, 3199, -597, 0, 0, 0, 0, 3075, -559, 0, 0, 0, 0, 641, 650, 1.5, -34.5, -1.5, 34.5, 607, 711, 0, 0, 0, 0, 638, 776, 0, 0, 0, 0, 1922, 1420, 1, -39.5, -1, 39.5, 1958, 1483, 0, 0, 0, 0, 1916, 1546, 0, 0, 0, 0, 1151, 1927, 54.5, -1.5, -54.5, 1.5, 1020, 1952, 0, 0, 0, 0, 897, 1929, 0, 0, 0, 0, -387, 1288, 54.5, 1, -54.5, -1, -517, 1253, 0, 0, 0, 0, -639, 1287, 0, 0, 0, 0, -3200, 2559)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 36.76403, 0, -3.579728, 0, 0, 0, 0, 0, 0, 20.506098, 0, 12.89365, 0, 0, 0, 0, 0, 0, 19.804514, 0, 13.247204, 0, 0, 0, 0, 0, 0, 19.097408, 0, 12.871553, 0, 0, 0, 0, 0, 0, 14.854767, 0, 8.617864, 0, 0, 0, 0, 0, 0, 14.650369, 0, 7.921806, 0, 0, 0, 0, 0, 0, 14.854767, 0, 7.225748, 0, 0, 0, 0, 0, 0, 22.632942, 0, -0.552427, 0, 0, 0, 0, 0, 0, 22.815243, 0, -1.259534, 0, 0, 0, 0, 0, 0, 22.632942, 0, -1.955592, 0, 0, 0, 0, 0, 0, 18.395824, 0, -6.22033, 0, 0, 0, 0, 0, 0, 17.672146, 0, -6.595981, 0, 0, 0, 0, 0, 0, 16.987135, 0, -6.176136, 0, 0, 0, 0, 0, 0, 3.541058, 0, 7.181553, 0, 0, 0, 0, 0, 0, 3.353233, 0, 7.855515, 0, 0, 0, 0, 0, 0, 3.524485, 0, 8.573669, 0, 0, 0, 0, 0, 0, 10.61765, 0, 15.688932, 0, 0, 0, 0, 0, 0, 10.816525, 0, 16.384991, 0, 0, 0, 0, 0, 0, 10.584505, 0, 17.081049, 0, 0, 0, 0, 0, 0, 6.358437, 0, 21.290545, 0, 0, 0, 0, 0, 0, 5.634757, 0, 21.566757, 0, 0, 0, 0, 0, 0, 4.955272, 0, 21.312641, 0, 0, 0, 0, 0, 0, -2.137893, 0, 14.230524, 0, 0, 0, 0, 0, 0, -2.856049, 0, 13.843825, 0, 0, 0, 0, 0, 0, -3.53001, 0, 14.219476, 0, 0, 0, 0, 0, 0, -17.67767, 0, 28.273224),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 }
 point_count = 26
 
-[sub_resource type="Curve2D" id="Curve2D_gtbgo"]
+[sub_resource type="Curve3D" id="Curve3D_air1"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 6658, -328, 0, 0, 0, 0, 5637, 189, 0, 0, 0, 0, 1535, 202, 0, 0, 0, 0, 1540, 1729, 0, 0, 0, 0, -1149, 1537, 0, 0, 0, 0, -3203, 2561)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 36.780602, 0, -3.623922, 0, 0, 0, 0, 0, 0, 31.14032, 0, 2.088175, 0, 0, 0, 0, 0, 0, 8.479757, 0, 2.231806, 0, 0, 0, 0, 0, 0, 8.507379, 0, 19.102932, 0, 0, 0, 0, 0, 0, -6.347388, 0, 16.981611, 0, 0, 0, 0, 0, 0, -17.694242, 0, 28.295321),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0)
 }
 point_count = 6
 
-[sub_resource type="Curve2D" id="Curve2D_cq3y7"]
+[sub_resource type="Curve3D" id="Curve3D_ground2"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 6656, 5447, 0, 0, 0, 0, 3709, 3975, 127.961, -62.2966, -127.961, 62.2966, 3457, 3976, 0, 0, 0, 0, 2688, 4357, -127.356, -61.4306, 127.356, 61.4306, 2689, 4489, 0, 0, 0, 0, 3966, 5131, 122.053, -63.6993, -122.053, 63.6993, 3969, 5257, 0, 0, 0, 0, 3199, 5642, 125.865, 63.6396, -125.865, -63.6396, 2946, 5640, 0, 0, 0, 0, 639, 4490, -123.648, 66.0712, 123.648, -66.0712, 640, 4360, 0, 0, 0, 0, 1918, 3720, 130.767, 63.4191, -130.767, -63.4191, 1916, 3593, 0, 0, 0, 0, 1153, 3208, 127.423, -62.7676, -127.423, 62.7676, 897, 3209, 0, 0, 0, 0, -384, 3850, 128.195, 66.7462, -128.195, -66.7462, -640, 3848, 0, 0, 0, 0, -3201, 2563)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 36.769554, 0, 60.181416, 0, 0, 0, 0, 0, 0, 20.489525, 0, 43.917961, 0, 0, 0, 0, 0, 0, 19.097408, 0, 43.929008, 0, 0, 0, 0, 0, 0, 14.849242, 0, 48.138504, 0, 0, 0, 0, 0, 0, 14.854767, 0, 49.596912, 0, 0, 0, 0, 0, 0, 21.909262, 0, 56.690079, 0, 0, 0, 0, 0, 0, 21.925835, 0, 58.082195, 0, 0, 0, 0, 0, 0, 17.672146, 0, 62.335884, 0, 0, 0, 0, 0, 0, 16.274506, 0, 62.313786, 0, 0, 0, 0, 0, 0, 3.53001, 0, 49.60796, 0, 0, 0, 0, 0, 0, 3.535534, 0, 48.17165, 0, 0, 0, 0, 0, 0, 10.595553, 0, 41.100582, 0, 0, 0, 0, 0, 0, 10.584505, 0, 39.697418, 0, 0, 0, 0, 0, 0, 6.369485, 0, 35.443729, 0, 0, 0, 0, 0, 0, 4.955272, 0, 35.454777, 0, 0, 0, 0, 0, 0, -2.12132, 0, 42.536892, 0, 0, 0, 0, 0, 0, -3.535534, 0, 42.514797, 0, 0, 0, 0, 0, 0, -17.683193, 0, 28.317417),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 }
 point_count = 18
 
-[sub_resource type="Curve2D" id="Curve2D_46yp1"]
+[sub_resource type="Curve3D" id="Curve3D_air2"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 6656, 5451, 0, 0, 0, 0, 5631, 4937, 0, 0, 0, 0, 1536, 4937, 0, 0, 0, 0, 1539, 3403, 0, 0, 0, 0, -1152, 3592, 0, 0, 0, 0, -3202, 2563)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 36.769554, 0, 60.225613, 0, 0, 0, 0, 0, 0, 31.107174, 0, 54.546661, 0, 0, 0, 0, 0, 0, 8.485282, 0, 54.546661, 0, 0, 0, 0, 0, 0, 8.501854, 0, 37.598194, 0, 0, 0, 0, 0, 0, -6.363961, 0, 39.686367, 0, 0, 0, 0, 0, 0, -17.688719, 0, 28.317417),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0)
 }
 point_count = 6
 
-[sub_resource type="Curve2D" id="Curve2D_pp4lg"]
+[sub_resource type="Curve3D" id="Curve3D_ground3"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 2562, 7498, 0, 0, 0, 0, -383, 6026, -131.328, 67.909, 131.328, -67.909, -380, 5895, 0, 0, 0, 0, 379, 5511, -125.155, -62.8579, 125.155, 62.8579, 636, 5513, 0, 0, 0, 0, 1921, 6154, -130.5, 64, 130.5, -64, 2178, 6154, 0, 0, 0, 0, 2941, 5770, 124.487, 63.5678, -124.487, -63.5678, 2945, 5641, 0, 0, 0, 0, 639, 4492, 128.812, -66.742, -128.812, 66.742, 381, 4492, 0, 0, 0, 0, -897, 5130, 126.5, 66, -126.5, -66, -1152, 5129, 0, 0, 0, 0, -1922, 4745, -126.81, 65.4072, 126.81, -65.4072, -1921, 4618, 0, 0, 0, 0, -639, 3977, 123.5, 66, -123.5, -66, -638, 3848, 0, 0, 0, 0, -3200, 2563)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 14.153184, 0, 82.84198, 0, 0, 0, 0, 0, 0, -2.115796, 0, 66.578522, 0, 0, 0, 0, 0, 0, -2.099223, 0, 65.131165, 0, 0, 0, 0, 0, 0, 2.093699, 0, 60.888523, 0, 0, 0, 0, 0, 0, 3.513437, 0, 60.910622, 0, 0, 0, 0, 0, 0, 10.612126, 0, 67.992737, 0, 0, 0, 0, 0, 0, 12.031864, 0, 67.992737, 0, 0, 0, 0, 0, 0, 16.246883, 0, 63.750095, 0, 0, 0, 0, 0, 0, 16.26898, 0, 62.324833, 0, 0, 0, 0, 0, 0, 3.53001, 0, 49.630058, 0, 0, 0, 0, 0, 0, 2.104748, 0, 49.630058, 0, 0, 0, 0, 0, 0, -4.955272, 0, 56.679028, 0, 0, 0, 0, 0, 0, -6.363961, 0, 56.66798, 0, 0, 0, 0, 0, 0, -10.61765, 0, 52.425339, 0, 0, 0, 0, 0, 0, -10.612126, 0, 51.022175, 0, 0, 0, 0, 0, 0, -3.53001, 0, 43.94006, 0, 0, 0, 0, 0, 0, -3.524485, 0, 42.514797, 0, 0, 0, 0, 0, 0, -17.67767, 0, 28.317417),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 }
 point_count = 18
 
-[sub_resource type="Curve2D" id="Curve2D_rkhsb"]
+[sub_resource type="Curve3D" id="Curve3D_air3"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 2562, 7497, 0, 0, 0, 0, 1532, 6986, 0, 0, 0, 0, 1535, 4938, 0, 0, 0, 0, -1537, 4938, 0, 0, 0, 0, -1152, 3593, 0, 0, 0, 0, -3201, 2562)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 14.153184, 0, 82.830933, 0, 0, 0, 0, 0, 0, 8.463184, 0, 77.185127, 0, 0, 0, 0, 0, 0, 8.479757, 0, 54.557709, 0, 0, 0, 0, 0, 0, -8.490806, 0, 54.557709, 0, 0, 0, 0, 0, 0, -6.363961, 0, 39.697418, 0, 0, 0, 0, 0, 0, -17.683193, 0, 28.306368),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0)
 }
 point_count = 6
 
-[sub_resource type="Curve2D" id="Curve2D_bg1uo"]
+[sub_resource type="Curve3D" id="Curve3D_ground4"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -8959, 7496, 0, 0, 0, 0, -6018, 6026, 131, 64.5, -131, -64.5, -6019, 5898, 0, 0, 0, 0, -6783, 5515, 130.813, -63.028, -130.813, 63.028, -7041, 5514, 0, 0, 0, 0, -8448, 6218, 127.961, 65.1028, -127.961, -65.1028, -8705, 6217, 0, 0, 0, 0, -9473, 5835, -124.032, 65.664, 124.032, -65.664, -9474, 5705, 0, 0, 0, 0, -7040, 4487, -132.548, -65.0834, 132.548, 65.0834, -6780, 4489, 0, 0, 0, 0, -5507, 5129, -130.727, 62.2957, 130.727, -62.2957, -5251, 5128, 0, 0, 0, 0, -4483, 4747, 123.957, 64.0975, -123.957, -64.0975, -4478, 4617, 0, 0, 0, 0, -5762, 3975, -124.102, 66.1459, 124.102, -66.1459, -5761, 3849, 0, 0, 0, 0, -3202, 2562)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -49.491951, 0, 82.819885, 0, 0, 0, 0, 0, 0, -33.245068, 0, 66.578522, 0, 0, 0, 0, 0, 0, -33.250591, 0, 65.164307, 0, 0, 0, 0, 0, 0, -37.471134, 0, 60.932716, 0, 0, 0, 0, 0, 0, -38.896397, 0, 60.921669, 0, 0, 0, 0, 0, 0, -46.669048, 0, 68.699844, 0, 0, 0, 0, 0, 0, -48.088787, 0, 68.688797, 0, 0, 0, 0, 0, 0, -52.331429, 0, 64.468254, 0, 0, 0, 0, 0, 0, -52.336952, 0, 63.03194, 0, 0, 0, 0, 0, 0, -38.890873, 0, 49.574814, 0, 0, 0, 0, 0, 0, -37.454563, 0, 49.596912, 0, 0, 0, 0, 0, 0, -30.422165, 0, 56.66798, 0, 0, 0, 0, 0, 0, -29.007952, 0, 56.656933, 0, 0, 0, 0, 0, 0, -24.76531, 0, 52.447437, 0, 0, 0, 0, 0, 0, -24.73769, 0, 51.011127, 0, 0, 0, 0, 0, 0, -31.830854, 0, 43.917961, 0, 0, 0, 0, 0, 0, -31.825331, 0, 42.525845, 0, 0, 0, 0, 0, 0, -17.688719, 0, 28.306368),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 }
 point_count = 18
 
-[sub_resource type="Curve2D" id="Curve2D_6lk1i"]
+[sub_resource type="Curve3D" id="Curve3D_air4"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -8958, 7494, 0, 0, 0, 0, -7933, 6984, 0, 0, 0, 0, -7940, 4935, 0, 0, 0, 0, -4864, 4935, 0, 0, 0, 0, -5252, 3592, 0, 0, 0, 0, -3203, 2561)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -49.486427, 0, 82.797783, 0, 0, 0, 0, 0, 0, -43.824047, 0, 77.163033, 0, 0, 0, 0, 0, 0, -43.862717, 0, 54.524563, 0, 0, 0, 0, 0, 0, -26.870058, 0, 54.524563, 0, 0, 0, 0, 0, 0, -29.013475, 0, 39.686367, 0, 0, 0, 0, 0, 0, -17.694242, 0, 28.295321),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0)
 }
 point_count = 6
 
-[sub_resource type="Curve2D" id="Curve2D_mksiu"]
+[sub_resource type="Curve3D" id="Curve3D_ground5"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -13060, 5441, 0, 0, 0, 0, -10114, 3978, -129.029, -64.8118, 129.029, 64.8118, -9855, 3978, 0, 0, 0, 0, -9087, 4359, 124.102, -61.7361, -124.102, 61.7361, -9088, 4488, 0, 0, 0, 0, -10498, 5192, -124.451, -62.9325, 124.451, 62.9325, -10497, 5321, 0, 0, 0, 0, -9730, 5704, -131.903, 64.0975, 131.903, -64.0975, -9470, 5706, 0, 0, 0, 0, -7040, 4487, 126.595, 63.8929, -126.595, -63.8929, -7043, 4363, 0, 0, 0, 0, -8321, 3721, -127, 67, 127, -67, -8320, 3592, 0, 0, 0, 0, -7552, 3208, -126.5, -63, 126.5, 63, -7297, 3207, 0, 0, 0, 0, -6016, 3849, -125, 62, 125, -62, -5761, 3851, 0, 0, 0, 0, -3201, 2563)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -72.146988, 0, 60.115128, 0, 0, 0, 0, 0, 0, -55.872486, 0, 43.951107, 0, 0, 0, 0, 0, 0, -54.4417, 0, 43.951107, 0, 0, 0, 0, 0, 0, -50.199059, 0, 48.160603, 0, 0, 0, 0, 0, 0, -50.204582, 0, 49.585865, 0, 0, 0, 0, 0, 0, -57.993805, 0, 57.36404, 0, 0, 0, 0, 0, 0, -57.988281, 0, 58.789299, 0, 0, 0, 0, 0, 0, -53.751163, 0, 63.020893, 0, 0, 0, 0, 0, 0, -52.314854, 0, 63.042992, 0, 0, 0, 0, 0, 0, -38.890873, 0, 49.574814, 0, 0, 0, 0, 0, 0, -38.907448, 0, 48.204796, 0, 0, 0, 0, 0, 0, -45.967464, 0, 41.111629, 0, 0, 0, 0, 0, 0, -45.961941, 0, 39.686367, 0, 0, 0, 0, 0, 0, -41.719299, 0, 35.443729, 0, 0, 0, 0, 0, 0, -40.310612, 0, 35.432678, 0, 0, 0, 0, 0, 0, -33.23402, 0, 42.525845, 0, 0, 0, 0, 0, 0, -31.825331, 0, 42.547943, 0, 0, 0, 0, 0, 0, -17.683193, 0, 28.317417),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 }
 point_count = 18
 
-[sub_resource type="Curve2D" id="Curve2D_niioj"]
+[sub_resource type="Curve3D" id="Curve3D_air5"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -13059, 5446, 0, 0, 0, 0, -12033, 4936, 0, 0, 0, 0, -7939, 4934, 0, 0, 0, 0, -7940, 3403, 0, 0, 0, 0, -5252, 3593, 0, 0, 0, 0, -3201, 2565)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -72.141464, 0, 60.170368, 0, 0, 0, 0, 0, 0, -66.473564, 0, 54.53561, 0, 0, 0, 0, 0, 0, -43.857193, 0, 54.513515, 0, 0, 0, 0, 0, 0, -43.862717, 0, 37.598194, 0, 0, 0, 0, 0, 0, -29.013475, 0, 39.697418, 0, 0, 0, 0, 0, 0, -17.683193, 0, 28.339514),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0)
 }
 point_count = 6
 
-[sub_resource type="Curve2D" id="Curve2D_l5rss"]
+[sub_resource type="Curve3D" id="Curve3D_ground6"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -13053, -317, 0, 0, 0, 0, -10110, 1160, -126.277, 64.5416, 126.277, -64.5416, -9858, 1160, 0, 0, 0, 0, -9088, 777, 122.138, 66.0746, -122.138, -66.0746, -9086, 649, 0, 0, 0, 0, -10370, 11, -125.865, 65.0538, 125.865, -65.0538, -10365, -120, 0, 0, 0, 0, -9602, -505, -126.076, -70.984, 126.076, 70.984, -9348, -503, 0, 0, 0, 0, -7039, 647, 112.246, -67.3477, -112.246, 67.3477, -7040, 775, 0, 0, 0, 0, -8322, 1414, -129.18, -59.6902, 129.18, 59.6902, -8320, 1544, 0, 0, 0, 0, -7551, 1928, -125.158, 65.0538, 125.158, -65.0538, -7298, 1929, 0, 0, 0, 0, -6016, 1286, -125.617, -63.2538, 125.617, 63.2538, -5759, 1286, 0, 0, 0, 0, -3201, 2560)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -72.108322, 0, -3.502388, 0, 0, 0, 0, 0, 0, -55.850388, 0, 12.816311, 0, 0, 0, 0, 0, 0, -54.458271, 0, 12.816311, 0, 0, 0, 0, 0, 0, -50.204582, 0, 8.584719, 0, 0, 0, 0, 0, 0, -50.193535, 0, 7.170505, 0, 0, 0, 0, 0, 0, -57.286697, 0, 0.121534, 0, 0, 0, 0, 0, 0, -57.259079, 0, -1.325825, 0, 0, 0, 0, 0, 0, -53.04406, 0, -5.579515, 0, 0, 0, 0, 0, 0, -51.640892, 0, -5.557417, 0, 0, 0, 0, 0, 0, -38.885349, 0, 7.148408, 0, 0, 0, 0, 0, 0, -38.890873, 0, 8.562621, 0, 0, 0, 0, 0, 0, -45.972992, 0, 15.622641, 0, 0, 0, 0, 0, 0, -45.961941, 0, 17.058952, 0, 0, 0, 0, 0, 0, -41.713776, 0, 21.301592, 0, 0, 0, 0, 0, 0, -40.316135, 0, 21.312641, 0, 0, 0, 0, 0, 0, -33.23402, 0, 14.208427, 0, 0, 0, 0, 0, 0, -31.814281, 0, 14.208427, 0, 0, 0, 0, 0, 0, -17.683193, 0, 28.284271),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 }
 point_count = 18
 
-[sub_resource type="Curve2D" id="Curve2D_xs7e3"]
+[sub_resource type="Curve3D" id="Curve3D_air6"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -13054, -312, 0, 0, 0, 0, -12026, 203, 0, 0, 0, 0, -7937, 201, 0, 0, 0, 0, -7933, 1736, 0, 0, 0, 0, -5251, 1546, 0, 0, 0, 0, -3201, 2559)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -72.113846, 0, -3.447146, 0, 0, 0, 0, 0, 0, -66.434891, 0, 2.242854, 0, 0, 0, 0, 0, 0, -43.846146, 0, 2.220757, 0, 0, 0, 0, 0, 0, -43.824047, 0, 19.180271, 0, 0, 0, 0, 0, 0, -29.007952, 0, 17.081049, 0, 0, 0, 0, 0, 0, -17.683193, 0, 28.273224),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0)
 }
 point_count = 6
 
-[sub_resource type="Curve2D" id="Curve2D_8wjuw"]
+[sub_resource type="Curve3D" id="Curve3D_ground7"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -8959, -2358, 0, 0, 0, 0, -6017, -886, 126.572, -60.1041, -126.572, 60.1041, -6020, -762, 0, 0, 0, 0, -6780, -372, 129.784, 65.157, -129.784, -65.157, -7038, -375, 0, 0, 0, 0, -8321, -1014, 132.292, -64.8859, -132.292, 64.8859, -8577, -1014, 0, 0, 0, 0, -9343, -630, -120.11, -61.8388, 120.11, 61.8388, -9346, -503, 0, 0, 0, 0, -7037, 648, -132.292, 64.256, 132.292, -64.256, -6780, 648, 0, 0, 0, 0, -5504, 8, -123.037, -64.3467, 123.037, 64.3467, -5250, 10, 0, 0, 0, 0, -4479, 392, 122.805, -60.7352, -122.805, 60.7352, -4479, 519, 0, 0, 0, 0, -5764, 1161, -116.097, -61.3518, 116.097, 61.3518, -5762, 1285, 0, 0, 0, 0, -3206, 2557)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -49.491951, 0, -26.052465, 0, 0, 0, 0, 0, 0, -33.239544, 0, -9.78901, 0, 0, 0, 0, 0, 0, -33.256115, 0, -8.41899, 0, 0, 0, 0, 0, 0, -37.454563, 0, -4.110058, 0, 0, 0, 0, 0, 0, -38.879826, 0, -4.143204, 0, 0, 0, 0, 0, 0, -45.967464, 0, -11.203223, 0, 0, 0, 0, 0, 0, -47.38168, 0, -11.203223, 0, 0, 0, 0, 0, 0, -51.61327, 0, -6.960583, 0, 0, 0, 0, 0, 0, -51.629845, 0, -5.557417, 0, 0, 0, 0, 0, 0, -38.874302, 0, 7.159456, 0, 0, 0, 0, 0, 0, -37.454563, 0, 7.159456, 0, 0, 0, 0, 0, 0, -30.405592, 0, 0.088388, 0, 0, 0, 0, 0, 0, -29.002426, 0, 0.110485, 0, 0, 0, 0, 0, 0, -24.743214, 0, 4.331029, 0, 0, 0, 0, 0, 0, -24.743214, 0, 5.734194, 0, 0, 0, 0, 0, 0, -31.841904, 0, 12.827359, 0, 0, 0, 0, 0, 0, -31.830854, 0, 14.197378, 0, 0, 0, 0, 0, 0, -17.710815, 0, 28.251125),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 }
 point_count = 18
 
-[sub_resource type="Curve2D" id="Curve2D_sd1kw"]
+[sub_resource type="Curve3D" id="Curve3D_air7"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -8958, -2360, 0, 0, 0, 0, -7936, -1847, 0, 0, 0, 0, -7938, 201, 0, 0, 0, 0, -4863, 199, 0, 0, 0, 0, -5243, 1545, 0, 0, 0, 0, -3205, 2562)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -49.486427, 0, -26.074562, 0, 0, 0, 0, 0, 0, -43.840622, 0, -20.40666, 0, 0, 0, 0, 0, 0, -43.851669, 0, 2.220757, 0, 0, 0, 0, 0, 0, -26.864534, 0, 2.19866, 0, 0, 0, 0, 0, 0, -28.963757, 0, 17.07, 0, 0, 0, 0, 0, 0, -17.705292, 0, 28.306368),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0)
 }
 point_count = 6
+
+[sub_resource type="Environment" id="Environment_world"]
+background_mode = 1
+background_color = Color(0.08, 0.09, 0.1, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.75, 0.78, 0.85, 1)
+ambient_light_energy = 0.6
+tonemap_mode = 2
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_cij5r"]
 shader = ExtResource("23_go3nh")
@@ -144,7 +168,7 @@ script = ExtResource("1_0wd1b")
 _game_menu = NodePath("UI/GameMenu")
 _hud = NodePath("UI/HUD")
 _map_small = NodePath("World/MapSmall")
-_camera = NodePath("World/Camera2D")
+_camera = NodePath("World/Camera3D")
 _camera_controller = NodePath("Gameplay/CameraController")
 _team_container = NodePath("Gameplay/TeamContainer")
 _game_start_timer = NodePath("Gameplay/GameStartTimer")
@@ -193,10 +217,9 @@ script = ExtResource("8_n5fu4")
 _mouse_state = NodePath("../MouseState")
 _game_client = NodePath("../GameClient")
 
-[node name="MoveItem" type="Node" parent="Gameplay" node_paths=PackedStringArray("_mouse_state", "_world", "_game_client")]
+[node name="MoveItem" type="Node" parent="Gameplay" node_paths=PackedStringArray("_mouse_state", "_game_client")]
 script = ExtResource("9_tujdk")
 _mouse_state = NodePath("../MouseState")
-_world = NodePath("../../World")
 _game_client = NodePath("../GameClient")
 
 [node name="BuildTower" type="Node" parent="Gameplay" node_paths=PackedStringArray("_mouse_state", "_build_space", "_tower_preview", "_game_client")]
@@ -239,175 +262,171 @@ script = ExtResource("17_5cvlj")
 
 [node name="CameraController" type="Node" parent="Gameplay" node_paths=PackedStringArray("_camera")]
 script = ExtResource("17_imw8o")
-_camera = NodePath("../../World/Camera2D")
+_camera = NodePath("../../World/Camera3D")
 
 [node name="MissionManager" parent="Gameplay" node_paths=PackedStringArray("_hud") instance=ExtResource("18_ujbrx")]
 _hud = NodePath("../../UI/HUD")
 
-[node name="World" type="Node2D" parent="."]
+[node name="World" type="Node3D" parent="."]
 process_mode = 1
-y_sort_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="World"]
+environment = SubResource("Environment_world")
+
+[node name="Sun" type="DirectionalLight3D" parent="World"]
+transform = Transform3D(0.866025, -0.409576, 0.286788, 0, 0.573576, 0.819152, -0.5, -0.709406, 0.496732, 0, 20, 0)
+light_energy = 1.1
+shadow_enabled = true
+directional_shadow_max_distance = 60.0
 
 [node name="MapSmall" parent="World" instance=ExtResource("17_td8cv")]
 
-[node name="PathContainer" type="Node2D" parent="World"]
-z_index = 999
+[node name="PathContainer" type="Node3D" parent="World"]
 
-[node name="Ground0" type="Path2D" parent="World/PathContainer"]
-curve = SubResource("1")
+[node name="Ground0" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_ground0")
 script = ExtResource("18_m2fcq")
 
-[node name="Air0" type="Path2D" parent="World/PathContainer"]
-curve = SubResource("Curve2D_72x3r")
+[node name="Air0" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_air0")
 script = ExtResource("18_m2fcq")
 is_air = true
 
-[node name="Ground1" type="Path2D" parent="World/PathContainer"]
-modulate = Color(0.52549, 0.329412, 0, 1)
-curve = SubResource("Curve2D_u40fb")
+[node name="Ground1" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_ground1")
 script = ExtResource("18_m2fcq")
 player_id = 1
 
-[node name="Air1" type="Path2D" parent="World/PathContainer"]
-modulate = Color(1, 0, 1, 1)
-curve = SubResource("Curve2D_gtbgo")
+[node name="Air1" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_air1")
 script = ExtResource("18_m2fcq")
 is_air = true
 player_id = 1
 
-[node name="Ground2" type="Path2D" parent="World/PathContainer"]
-curve = SubResource("Curve2D_cq3y7")
+[node name="Ground2" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_ground2")
 script = ExtResource("18_m2fcq")
 player_id = 2
 
-[node name="Air2" type="Path2D" parent="World/PathContainer"]
-curve = SubResource("Curve2D_46yp1")
+[node name="Air2" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_air2")
 script = ExtResource("18_m2fcq")
 is_air = true
 player_id = 2
 
-[node name="Ground3" type="Path2D" parent="World/PathContainer"]
-curve = SubResource("Curve2D_pp4lg")
+[node name="Ground3" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_ground3")
 script = ExtResource("18_m2fcq")
 player_id = 3
 
-[node name="Air3" type="Path2D" parent="World/PathContainer"]
-curve = SubResource("Curve2D_rkhsb")
+[node name="Air3" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_air3")
 script = ExtResource("18_m2fcq")
 is_air = true
 player_id = 3
 
-[node name="Ground4" type="Path2D" parent="World/PathContainer"]
-curve = SubResource("Curve2D_bg1uo")
+[node name="Ground4" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_ground4")
 script = ExtResource("18_m2fcq")
 player_id = 4
 
-[node name="Air4" type="Path2D" parent="World/PathContainer"]
-curve = SubResource("Curve2D_6lk1i")
+[node name="Air4" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_air4")
 script = ExtResource("18_m2fcq")
 is_air = true
 player_id = 4
 
-[node name="Ground5" type="Path2D" parent="World/PathContainer"]
-curve = SubResource("Curve2D_mksiu")
+[node name="Ground5" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_ground5")
 script = ExtResource("18_m2fcq")
 player_id = 5
 
-[node name="Air5" type="Path2D" parent="World/PathContainer"]
-curve = SubResource("Curve2D_niioj")
+[node name="Air5" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_air5")
 script = ExtResource("18_m2fcq")
 is_air = true
 player_id = 5
 
-[node name="Ground6" type="Path2D" parent="World/PathContainer"]
-curve = SubResource("Curve2D_l5rss")
+[node name="Ground6" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_ground6")
 script = ExtResource("18_m2fcq")
 player_id = 6
 
-[node name="Air6" type="Path2D" parent="World/PathContainer"]
-curve = SubResource("Curve2D_xs7e3")
+[node name="Air6" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_air6")
 script = ExtResource("18_m2fcq")
 is_air = true
 player_id = 6
 
-[node name="Ground7" type="Path2D" parent="World/PathContainer"]
-curve = SubResource("Curve2D_8wjuw")
+[node name="Ground7" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_ground7")
 script = ExtResource("18_m2fcq")
 player_id = 7
 
-[node name="Air7" type="Path2D" parent="World/PathContainer"]
-curve = SubResource("Curve2D_sd1kw")
+[node name="Air7" type="Path3D" parent="World/PathContainer"]
+curve = SubResource("Curve3D_air7")
 script = ExtResource("18_m2fcq")
 is_air = true
 player_id = 7
 
-[node name="CameraOriginContainer" type="Node2D" parent="World"]
+[node name="CameraOriginContainer" type="Node3D" parent="World"]
 
 [node name="CameraOrigin0" parent="World/CameraOriginContainer" instance=ExtResource("19_icnp7")]
-position = Vector2(900, -1300)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.971845, 0, -14.363107)
 
 [node name="CameraOrigin1" parent="World/CameraOriginContainer" instance=ExtResource("19_icnp7")]
-position = Vector2(4000, 400)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.097088, 0, 4.419417)
 player_id = 1
 
 [node name="CameraOrigin2" parent="World/CameraOriginContainer" instance=ExtResource("19_icnp7")]
-position = Vector2(3957, 4454)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.859543, 0, 49.210213)
 player_id = 2
 
 [node name="CameraOrigin3" parent="World/CameraOriginContainer" instance=ExtResource("19_icnp7")]
-position = Vector2(817, 5984)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.51333, 0, 66.114487)
 player_id = 3
 
 [node name="CameraOrigin4" parent="World/CameraOriginContainer" instance=ExtResource("19_icnp7")]
-position = Vector2(-7345, 6149)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40.575775, 0, 67.937492)
 player_id = 4
 
 [node name="CameraOrigin5" parent="World/CameraOriginContainer" instance=ExtResource("19_icnp7")]
-position = Vector2(-10235, 4538)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -56.54092, 0, 50.13829)
 player_id = 5
 
 [node name="CameraOrigin6" parent="World/CameraOriginContainer" instance=ExtResource("19_icnp7")]
-position = Vector2(-10061, 638)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -55.5797, 0, 7.048971)
 player_id = 6
 
 [node name="CameraOrigin7" parent="World/CameraOriginContainer" instance=ExtResource("19_icnp7")]
-position = Vector2(-7166, -1087)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -39.586933, 0, -12.009767)
 player_id = 7
 
-[node name="ObjectContainer" type="Node2D" parent="World"]
-y_sort_enabled = true
+[node name="ObjectContainer" type="Node3D" parent="World"]
 
-[node name="EffectsContainer" type="Node2D" parent="World"]
+[node name="EffectsContainer" type="Node3D" parent="World"]
 script = ExtResource("20_rnpn6")
 
 [node name="VampiricAura" parent="World/EffectsContainer" instance=ExtResource("21_5ytv3")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 3, -17.67767, 0, 28.284271)
 modulate = Color(0.341176, 0.72549, 0.992157, 0.901961)
-z_index = 9
-position = Vector2(-3200, 2560)
-scale = Vector2(6, 3)
-autoplay = "default"
-frame_progress = 0.0
+autoplay = true
 
-[node name="FloatingTextContainer" type="Node2D" parent="World"]
-z_index = 1000
+[node name="FloatingTextContainer" type="Node3D" parent="World"]
 
-[node name="Camera2D" type="Camera2D" parent="World"]
-z_index = 1000
-position = Vector2(2.08165e-12, 2.08165e-12)
-scale = Vector2(0.31481, 0.5)
-limit_smoothed = true
-editor_draw_limits = true
-editor_draw_drag_margin = true
+[node name="Camera3D" type="Camera3D" parent="World"]
+transform = Transform3D(1, 0, 0, 0, 0.573576, 0.819152, 0, -0.819152, 0.573576, 0, 20, 14)
+current = true
+fov = 40.0
+near = 0.5
+far = 400.0
 
 [node name="TowerPreview" parent="World" node_paths=PackedStringArray("_build_space") instance=ExtResource("22_53ta1")]
 visible = false
-z_index = 100
 _build_space = NodePath("../../Gameplay/BuildSpace")
 
 [node name="RangeChecker" parent="World" node_paths=PackedStringArray("_build_space") instance=ExtResource("22_53ta1")]
 visible = false
-modulate = Color(1, 1, 1, 0.784314)
-z_index = 100
 _build_space = NodePath("../../Gameplay/BuildSpace")
 
 [node name="UI" type="CanvasLayer" parent="."]

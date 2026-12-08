@@ -82,9 +82,9 @@ func set_occupied_by_tower(tower: Tower, value: bool):
 # Returns an array of 4 bools, one per quarter tile. True if
 # the quarter is buildable tile and is not occupied by a
 # tower. Order: [up, right, down, left]
-func get_build_info_for_pos(player: Player, pos_canvas: Vector2) -> Array:
+func get_build_info_for_pos(player: Player, pos_wc3_2d: Vector2) -> Array:
 	var player_id: int = player.get_id()
-	var pos_map: Vector2i = _convert_pos_canvas_to_map(pos_canvas)
+	var pos_map: Vector2i = _convert_pos_wc3_to_map(pos_wc3_2d)
 	var quarter_list: Array[Vector2i] = []
 
 	for offset in QUARTER_OFFSET_LIST_NORMAL:
@@ -127,9 +127,9 @@ func can_build_at_pos(player: Player, global_pos: Vector2) -> bool:
 	return can_build
 
 
-func can_transform_at_pos(pos_mouse: Vector2) -> bool:
+func can_transform_at_pos(pos_wc3_2d: Vector2) -> bool:
 	var transform_is_allowed: bool = Globals.game_mode_allows_transform()
-	var tower_under_mouse: Tower = Utils.get_tower_at_canvas_pos(pos_mouse)
+	var tower_under_mouse: Tower = Utils.get_tower_at_wc3_pos(pos_wc3_2d)
 	var belongs_to_local_player: bool = tower_under_mouse != null && tower_under_mouse.belongs_to_local_player()
 	var attempting_to_transform: bool = tower_under_mouse != null
 	var can_transform: bool = attempting_to_transform && transform_is_allowed && belongs_to_local_player
@@ -149,21 +149,18 @@ func buildable_cell_exists_at_pos(player: Player, pos_map: Vector2i) -> bool:
 ###      Private      ###
 #########################
 
-func _convert_pos_canvas_to_map(pos_canvas: Vector2) -> Vector2i:
-	var pos_top_down: Vector2 = VectorUtils.canvas_to_top_down(pos_canvas)
-	var pos_top_down_rotated: Vector2 = pos_top_down.rotated(deg_to_rad(-45))
-	var pos_top_down_rotated_snapped: Vector2 = pos_top_down_rotated.snapped(Vector2(Constants.TILE_SIZE_PIXELS_HALF, Constants.TILE_SIZE_PIXELS_HALF))
-	var pos_map_float: Vector2 = (pos_top_down_rotated_snapped / Constants.TILE_SIZE_PIXELS_HALF).round()
-	var pos_map: Vector2i = Vector2i(pos_map_float)
+func _convert_pos_wc3_to_map(pos_wc3_2d: Vector2) -> Vector2i:
+	var pos_grid: Vector2 = VectorUtils.wc3_2d_to_buildable_grid(pos_wc3_2d)
+	var pos_map: Vector2i = Vector2i(pos_grid.round())
 
 	return pos_map
 
 
 func _get_positions_occupied_by_tower(tower: Tower) -> Array[Vector2i]:
-	var pos_canvas: Vector2 = tower.get_visual_position()
+	var pos_wc3_2d: Vector2 = tower.get_position_wc3_2d()
 	var player: Player = tower.get_player()
 	var builder: Builder = player.get_builder()
-	var pos_map: Vector2i = _convert_pos_canvas_to_map(pos_canvas)
+	var pos_map: Vector2i = _convert_pos_wc3_to_map(pos_wc3_2d)
 	
 	var pos_list: Array[Vector2i] = []
 	for offset in _get_quarter_offset_list(builder):

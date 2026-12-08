@@ -13,7 +13,7 @@ class_name ItemDrop extends Unit
 # signal that something went wrong.
 
 
-@export var _visual: Node2D
+@export var _visual: Node3D
 
 
 #########################
@@ -24,11 +24,6 @@ func _ready():
 	super()
 
 	_set_visual_node(_visual)
-
-# 	NOTE: use 100 so that item drops is drawn in front of
-# 	all units. Not important because ItemDrops are almost
-# 	never visible.
-	z_index = 100
 
 
 #########################

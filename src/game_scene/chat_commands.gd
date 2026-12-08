@@ -421,7 +421,7 @@ func _command_spawn_challenge(player: Player, args: Array):
 	var difficulty: Difficulty.enm = Globals.get_difficulty()
 	var creep_health: float = Wave._calculate_base_hp(creep_level, difficulty, armor_type)
 	var creep_armor: float = Wave._calculate_base_armor(creep_level, difficulty)
-	var creep_path: Path2D = Utils.find_creep_path(player, false)
+	var creep_path: Path3D = Utils.find_creep_path(player, false)
 
 	var creep_scene: PackedScene = Preloads.creep_scenes["ChallengeBoss"]
 	var creep: Creep = creep_scene.instantiate()

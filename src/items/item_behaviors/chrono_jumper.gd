@@ -34,10 +34,6 @@ func item_init():
 	jumper_bt.add_event_on_cleanup(jumper_bt_on_cleanup)
 
 
-# NOTE: there are convoluted conversions between wc3 and
-# canvas positions because some API's accept only canvas
-# positions. Be careful if you decide to fix this by adding
-# API's for wc3 positions, it's easy to make a mistake.
 func on_autocast(event: Event):
 	var tower: Tower = item.get_carrier()
 	var player: Player = tower.get_player()
@@ -54,32 +50,28 @@ func on_autocast(event: Event):
 	var original_pos_3d: Vector3 = tower.get_position_wc3()
 	var autocast: Autocast = event.get_autocast_type()
 	var target_pos_wc3: Vector2 = autocast.get_target_pos()
-	var target_pos_canvas: Vector2 = VectorUtils.wc3_2d_to_canvas(target_pos_wc3)
-	var target_pos_canvas_snapped: Vector2 = VectorUtils.snap_canvas_pos_to_buildable_pos(target_pos_canvas)
-	
+	var target_pos_snapped: Vector2 = VectorUtils.snap_wc3_to_buildable_pos(target_pos_wc3)
+
 	var game_scene: GameScene = get_tree().get_root().get_node("GameScene")
 	var build_space: BuildSpace = game_scene.get_build_space()
-	var can_build_at_pos: bool = build_space.can_build_at_pos(player, target_pos_canvas_snapped)
+	var can_build_at_pos: bool = build_space.can_build_at_pos(player, target_pos_snapped)
 
-	var dest_pos_canvas: Vector2
+	var dest_pos_wc3: Vector2
 
 	if can_build_at_pos:
-		dest_pos_canvas = target_pos_canvas_snapped
+		dest_pos_wc3 = target_pos_snapped
 	else:
 		var nearby_buildable_pos: Vector2 = find_nearby_buildable_pos(player, target_pos_wc3)
 		var found_buildable_pos: bool = nearby_buildable_pos != Vector2.INF
 
 		if found_buildable_pos:
-			dest_pos_canvas = nearby_buildable_pos
+			dest_pos_wc3 = nearby_buildable_pos
 		else:
 			var cannot_jump_to_position_text: String = tr("FJ63")
 			player.display_floating_text_at_pos(cannot_jump_to_position_text, target_pos_wc3, Color.PURPLE)
-			
+
 			return
 
-	dest_pos_canvas.y += Constants.TILE_SIZE.y
-	var dest_pos_wc3: Vector2 = VectorUtils.canvas_to_wc3_2d(dest_pos_canvas)
-	
 	Effect.create_simple_at_unit("res://src/effects/mass_teleport_caster.tscn", tower)
 	SFX.sfx_at_unit(SfxPaths.WARP, tower)
 	tower.set_position_wc3_2d(dest_pos_wc3)
@@ -135,7 +127,7 @@ func jumper_bt_on_cleanup(_event: Event):
 
 	if !Utils.unit_is_valid(tower):
 		return
-	
+
 	Effect.create_simple_at_unit("res://src/effects/mass_teleport_caster.tscn", tower)
 	SFX.sfx_at_unit(SfxPaths.WARP, tower)
 	tower.set_position_wc3_2d(original_pos)
@@ -145,7 +137,7 @@ func jumper_bt_on_cleanup(_event: Event):
 	tower.set_transform_is_allowed(true)
 
 
-func find_nearby_buildable_pos(player: Player, target_pos: Vector2):
+func find_nearby_buildable_pos(player: Player, target_pos: Vector2) -> Vector2:
 	var game_scene: GameScene = get_tree().get_root().get_node("GameScene")
 	var build_space: BuildSpace = game_scene.get_build_space()
 
@@ -167,15 +159,13 @@ func find_nearby_buildable_pos(player: Player, target_pos: Vector2):
 			var dist_b: float = target_pos.distance_squared_to(b)
 
 			return dist_a < dist_b
-			)
+	)
 
 	for neighbor in neighbor_list:
-		var neighbor_canvas: Vector2 = VectorUtils.wc3_2d_to_canvas(neighbor)
-		var can_build_at_neighbor: bool = build_space.can_build_at_pos(player, neighbor_canvas)
+		var neighbor_snapped: Vector2 = VectorUtils.snap_wc3_to_buildable_pos(neighbor)
+		var can_build_at_neighbor: bool = build_space.can_build_at_pos(player, neighbor_snapped)
 
 		if can_build_at_neighbor:
-			return neighbor_canvas
+			return neighbor_snapped
 
-	var value_if_not_found: Vector2 = Vector2.INF
-
-	return value_if_not_found
+	return Vector2.INF

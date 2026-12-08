@@ -1,12 +1,13 @@
 [gd_scene load_steps=3 format=3 uid="uid://cfe0qy7nfmr8t"]
 
-[ext_resource type="Texture2D" uid="uid://w6nfohk2lg1s" path="res://assets/tower_sprites/ice_common.png" id="1_5i367"]
+[sub_resource type="SphereMesh" id="SphereMesh_main"]
+radius = 0.28
+height = 0.56
 
-[sub_resource type="AtlasTexture" id="1"]
-atlas = ExtResource("1_5i367")
-region = Rect2(811, 50, 172, 175)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+albedo_color = Color(0.55, 0.8, 1, 1)
 
-[node name="Sprite2D" type="Sprite2D"]
-scale = Vector2(0.6, 0.6)
-texture = SubResource("1")
-offset = Vector2(0, -60)
+[node name="TowerModel" type="MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28, 0)
+mesh = SubResource("SphereMesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

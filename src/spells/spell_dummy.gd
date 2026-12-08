@@ -10,8 +10,8 @@ var _target_position: Vector2 = Vector2.ZERO
 var _lifetime: float = 0.0
 
 
-@export var _debug_sprite: Sprite2D
-@export var _debug_sprite_target: Sprite2D
+@export var _debug_sprite: Node3D
+@export var _debug_sprite_target: Node3D
 @export var _lifetime_timer: ManualTimer
 
 
@@ -25,8 +25,8 @@ func _ready():
 	_debug_sprite.visible = Config.visible_spell_dummys_enabled()
 	_debug_sprite_target.visible = Config.visible_spell_dummys_enabled()
 	
-	var debug_sprite_pos_canvas: Vector2 = VectorUtils.wc3_to_canvas(Vector3(_target_position.x, _target_position.y, 0))
-	_debug_sprite_target.global_position = debug_sprite_pos_canvas
+	var debug_sprite_pos_world: Vector3 = VectorUtils.wc3_to_world(Vector3(_target_position.x, _target_position.y, 0))
+	_debug_sprite_target.global_position = debug_sprite_pos_world
 
 	_lifetime_timer.start(_lifetime)
 

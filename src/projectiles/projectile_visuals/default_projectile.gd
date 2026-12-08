@@ -1,5 +1,7 @@
-extends Node2D
+extends Node3D
 
-# Rotate projectile so it looks more dynamic
-func _process(delta):
-	rotate(20.0 * delta)
+
+# Spins the placeholder projectile mesh.
+
+func _process(delta: float):
+	rotate_y(delta * 8.0)

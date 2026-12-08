@@ -2,7 +2,7 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dejolx201xt4l"
+uid="uid://cf3x4q1pf0b6f"
 path="res://.godot/imported/fly_SE.png-b26775c7b649a7069b2ce8e69bd4441d.ctex"
 metadata={
 "vram_texture": false
@@ -15,9 +15,9 @@ dest_files=["res://.godot/imported/fly_SE.png-b26775c7b649a7069b2ce8e69bd4441d.c
 
 [params]
 
-compress/mode=4
+compress/mode=0
 compress/high_quality=false
-compress/lossy_quality=0.8
+compress/lossy_quality=0.7
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0

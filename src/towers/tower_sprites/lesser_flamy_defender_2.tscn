@@ -1,12 +1,13 @@
 [gd_scene load_steps=3 format=3 uid="uid://cm1nxaj2wlrwq"]
 
-[ext_resource type="Texture2D" uid="uid://dcfvp18syyxci" path="res://assets/tower_sprites/iron_common.png" id="1_geqci"]
+[sub_resource type="SphereMesh" id="SphereMesh_main"]
+radius = 0.33
+height = 0.66
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_ujwyh"]
-atlas = ExtResource("1_geqci")
-region = Rect2(833, 815, 140, 195)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+albedo_color = Color(1, 0.35, 0.15, 1)
 
-[node name="Sprite2D" type="Sprite2D"]
-scale = Vector2(0.7, 0.7)
-texture = SubResource("AtlasTexture_ujwyh")
-offset = Vector2(0, -50)
+[node name="TowerModel" type="MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.33, 0)
+mesh = SubResource("SphereMesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

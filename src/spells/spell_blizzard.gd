@@ -8,7 +8,7 @@ var _wave_count: int = 0
 
 var _completed_wave_count: int = 0
 
-@export var _particles: CPUParticles2D
+@export var _particles: CPUParticles3D
 @export var _wave_timer: ManualTimer
 
 
@@ -23,8 +23,8 @@ func _ready():
 
 #	Move particles emitter so that they are above target position
 	var particles_pos_wc3: Vector3 = Vector3(_target_position.x, _target_position.y, Constants.TILE_SIZE_WC3 * 6)
-	var particles_pos_canvas: Vector2 = VectorUtils.wc3_to_canvas(particles_pos_wc3)
-	_particles.global_position = particles_pos_canvas
+	var particles_pos_world: Vector3 = VectorUtils.wc3_to_world(particles_pos_wc3)
+	_particles.global_position = particles_pos_world
 
 
 func _on_wave_timer_timeout():

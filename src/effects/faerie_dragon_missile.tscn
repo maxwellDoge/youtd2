@@ -1,99 +1,22 @@
-[gd_scene load_steps=15 format=3 uid="uid://ckc75bhlxyjjd"]
+[gd_scene load_steps=4 format=3 uid="uid://ckc75bhlxyjjd"]
 
-[ext_resource type="Texture2D" uid="uid://cuavhpswhvx4s" path="res://assets/effects/bdragon/faerie_dragon_missile_482.png" id="1_ipone"]
+[ext_resource type="Script" path="res://src/effects/placeholder_effect_3d.gd" id="1_script"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_fv4pb"]
-atlas = ExtResource("1_ipone")
-region = Rect2(0, 256, 64, 64)
+[sub_resource type="SphereMesh" id="Mesh_main"]
+radius = 0.12
+height = 0.24
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_rypq6"]
-atlas = ExtResource("1_ipone")
-region = Rect2(64, 256, 64, 64)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+transparency = 1
+albedo_color = Color(0.85, 0.85, 0.9, 0.9)
+emission_enabled = true
+emission = Color(0.85, 0.85, 0.9, 1)
+emission_energy_multiplier = 1.4
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_nrcw2"]
-atlas = ExtResource("1_ipone")
-region = Rect2(128, 256, 64, 64)
+[node name="FaerieDragonMissile" type="Node3D"]
+script = ExtResource("1_script")
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_tpyjc"]
-atlas = ExtResource("1_ipone")
-region = Rect2(192, 256, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_q7efe"]
-atlas = ExtResource("1_ipone")
-region = Rect2(256, 256, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_rauqc"]
-atlas = ExtResource("1_ipone")
-region = Rect2(320, 256, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ti8vg"]
-atlas = ExtResource("1_ipone")
-region = Rect2(384, 256, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_oflan"]
-atlas = ExtResource("1_ipone")
-region = Rect2(448, 256, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_vvcc0"]
-atlas = ExtResource("1_ipone")
-region = Rect2(512, 256, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_aw8qb"]
-atlas = ExtResource("1_ipone")
-region = Rect2(576, 256, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_haipm"]
-atlas = ExtResource("1_ipone")
-region = Rect2(640, 256, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_qi1ll"]
-atlas = ExtResource("1_ipone")
-region = Rect2(704, 256, 64, 64)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_vxulq"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_fv4pb")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_rypq6")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_nrcw2")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_tpyjc")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_q7efe")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_rauqc")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ti8vg")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_oflan")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_vvcc0")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_aw8qb")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_haipm")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_qi1ll")
-}],
-"loop": true,
-"name": &"default",
-"speed": 20.0
-}]
-
-[node name="FaerieDragonMissile" type="AnimatedSprite2D"]
-scale = Vector2(3, 3)
-sprite_frames = SubResource("SpriteFrames_vxulq")
+[node name="Mesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 0)
+mesh = SubResource("Mesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

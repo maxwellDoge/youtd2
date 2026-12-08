@@ -15,11 +15,9 @@ const _cast_cursor: Texture2D = preload("res://assets/misc/cast_cursor.png")
 ###       Public      ###
 #########################
 
-func finish(map: Map):
+func finish(_map: Map):
 	if !_in_progress():
 		return
-
-	var target_pos_canvas: Vector2 = map.get_local_mouse_position()
 
 	var can_cast: bool = _autocast.can_cast()
 	if !can_cast:
@@ -27,7 +25,7 @@ func finish(map: Map):
 
 		return
 
-	var target_pos: Vector2 = VectorUtils.canvas_to_wc3_2d(target_pos_canvas)
+	var target_pos: Vector2 = VectorUtils.get_mouse_pos_wc3_2d()
 	var in_range: bool = _autocast.target_pos_is_in_range(target_pos)
 	if !in_range:
 		Utils.add_ui_error(PlayerManager.get_local_player(), tr("MESSAGE_OUT_OF_RANGE"))

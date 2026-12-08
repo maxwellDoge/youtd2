@@ -1,4 +1,4 @@
-extends Node2D
+extends Node3D
 
 
 # Stores effects as children and also maps them to id's. Use
@@ -21,37 +21,36 @@ var _free_id_list: Array = []
 ###       Public      ###
 #########################
 
-# NOTE: effect must be an AnimatedSprite2D scene
-func create_animated(effect_path: String, effect_pos: Vector3, _facing: float) -> int:
+func create_animated(effect_path: String, effect_pos: Vector3, facing: float) -> int:
 	var id: int = _create_internal(effect_path)
-	var effect: Node2D = _effect_map[id]
-	var pos_canvas: Vector2 = VectorUtils.wc3_to_canvas(effect_pos)
-	effect.position = pos_canvas
+	var effect: Node3D = _effect_map[id]
+	effect.position = VectorUtils.wc3_to_world(effect_pos)
+	effect.rotation_degrees.y = facing
 	add_child(effect)
-	effect.play()
+	_play_effect(effect)
 
 	return id
 
 
 func create_simple_at_unit_attached(effect_path: String, unit: Unit, body_part: Unit.BodyPart, z_offset: float) -> int:
 	var id: int = _create_internal(effect_path)
-	var effect: Node2D = _effect_map[id]
+	var effect: Node3D = _effect_map[id]
 
-	var body_part_offset: Vector2 = unit.get_body_part_offset(body_part)
-	body_part_offset.y -= z_offset
-	effect.offset += body_part_offset / effect.scale.y
+	var attach_position: Vector3 = unit.get_body_part_offset(body_part)
+	attach_position.y += VectorUtils.wc3_distance_to_world(z_offset)
+	effect.position = attach_position
 
-	var unit_visual: Node2D = unit.get_visual_node()
+	var unit_visual: Node3D = unit.get_visual_node()
 	if unit_visual != null:
 		unit_visual.add_child(effect)
-		effect.play()
+		_play_effect(effect)
 	else:
 		push_error("Couldn't add effect to unit because unit_visual is null. Make sure that Unit._set_visual_node() is called before any possible effects.")
 
 	return id
 
 
-func get_effect(effect_id: int) -> Node2D:
+func get_effect(effect_id: int) -> Node3D:
 	if !_effect_map.has(effect_id):
 		return null
 
@@ -64,18 +63,18 @@ func get_effect(effect_id: int) -> Node2D:
 
 		return null
 
-	var effect: Node2D = _effect_map[effect_id]
+	var effect: Node3D = _effect_map[effect_id]
 
 	return effect
 
 
-func get_effect_original_scale(effect_id: int) -> Vector2:
+func get_effect_original_scale(effect_id: int) -> Vector3:
 	if !_effect_original_scale_map.has(effect_id):
 		push_error("get_effect_original_scale() failed to find original effect scale")
 
-		return Vector2.ONE
+		return Vector3.ONE
 
-	var original_scale: Vector2 = _effect_original_scale_map[effect_id]
+	var original_scale: Vector3 = _effect_original_scale_map[effect_id]
 
 	return original_scale
 
@@ -95,13 +94,17 @@ func _create_internal(effect_path: String) -> int:
 
 		push_error("Invalid effect path:", effect_path, ". Using placeholder effect.")
 
-	var effect: Node2D = effect_scene.instantiate()
+	var effect: Node = effect_scene.instantiate()
 
-	if !effect is AnimatedSprite2D:
-		print_debug("Effect scene must be AnimatedSprite2D. Effect path with problem:", effect_path, ". Using placeholder effect.")
+	if !(effect is Node3D):
+		print_debug("Effect scene root must be Node3D. Effect path with problem:", effect_path, ". Using placeholder effect.")
 
 		effect.queue_free()
 		effect = Preloads.placeholder_effect_scene.instantiate()
+
+		if !(effect is Node3D):
+			effect.queue_free()
+			effect = PlaceholderEffect3D.new()
 
 #	Silence SFX children of effect node, if SFX are disabled
 #	in settings
@@ -110,17 +113,23 @@ func _create_internal(effect_path: String) -> int:
 		var effect_child_list: Array[Node] = effect.get_children()
 
 		for effect_child in effect_child_list:
-			if effect_child is AudioStreamPlayer2D || effect_child is AudioStreamPlayer:
+			if effect_child is AudioStreamPlayer3D || effect_child is AudioStreamPlayer:
 				effect_child.autoplay = false
 
 	var enable_vfx: bool = Settings.get_bool_setting(Settings.ENABLE_VFX)
 	effect.visible = enable_vfx
 
+	var effect_3d: Node3D = effect as Node3D
 	var id: int = _make_effect_id()
-	_effect_map[id] = effect
-	_effect_original_scale_map[id] = effect.scale
+	_effect_map[id] = effect_3d
+	_effect_original_scale_map[id] = effect_3d.scale
 
 	return id
+
+
+func _play_effect(effect: Node3D):
+	if effect.has_method("play"):
+		effect.play()
 
 
 func _make_effect_id() -> int:

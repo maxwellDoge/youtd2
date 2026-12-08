@@ -3,7 +3,7 @@
 [ext_resource type="Script" path="res://src/buffs/aura.gd" id="1_p7wag"]
 [ext_resource type="Script" path="res://src/game_scene/manual_timer.gd" id="2_gacuv"]
 
-[node name="Aura" type="Node2D"]
+[node name="Aura" type="Node"]
 script = ExtResource("1_p7wag")
 
 [node name="ManualTimer" type="Node" parent="."]

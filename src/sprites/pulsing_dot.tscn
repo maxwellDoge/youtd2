@@ -1,6 +1,16 @@
-[gd_scene load_steps=2 format=3 uid="uid://wrlhhkubvcp"]
+[gd_scene load_steps=3 format=3 uid="uid://wrlhhkubvcp"]
 
-[ext_resource type="Texture2D" uid="uid://yn18gvcjmrkp" path="res://resources/misc/pulsing_dot.tres" id="1"]
+[sub_resource type="SphereMesh" id="SphereMesh_dot"]
+radius = 0.08
+height = 0.16
 
-[node name="AnimatedSprite2D" type="Sprite2D"]
-texture = ExtResource("1")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dot"]
+shading_mode = 0
+albedo_color = Color(1, 1, 1, 0.85)
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 1.5
+
+[node name="PulsingDot" type="MeshInstance3D"]
+mesh = SubResource("SphereMesh_dot")
+surface_material_override/0 = SubResource("StandardMaterial3D_dot")

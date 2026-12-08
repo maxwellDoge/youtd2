@@ -1,65 +1,21 @@
-[gd_scene load_steps=10 format=3 uid="uid://diaf51cff1x17"]
+[gd_scene load_steps=4 format=3 uid="uid://diaf51cff1x17"]
 
-[ext_resource type="Texture2D" uid="uid://cyyax4tkjt7au" path="res://assets/effects/bdragon/projectile_explosion_299.png" id="1_bkwaa"]
+[ext_resource type="Script" path="res://src/effects/placeholder_effect_3d.gd" id="1_script"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_qk7er"]
-atlas = ExtResource("1_bkwaa")
-region = Rect2(0, 320, 64, 64)
+[sub_resource type="BoxMesh" id="Mesh_main"]
+size = Vector3(0.25, 0.25, 0.25)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_mnxim"]
-atlas = ExtResource("1_bkwaa")
-region = Rect2(64, 320, 64, 64)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+transparency = 1
+albedo_color = Color(0.95, 0.9, 0.25, 0.9)
+emission_enabled = true
+emission = Color(0.95, 0.9, 0.25, 1)
+emission_energy_multiplier = 1.4
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_v4get"]
-atlas = ExtResource("1_bkwaa")
-region = Rect2(128, 320, 64, 64)
+[node name="ProjectileExplosionStorm" type="Node3D"]
+script = ExtResource("1_script")
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_p6oje"]
-atlas = ExtResource("1_bkwaa")
-region = Rect2(192, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_88umi"]
-atlas = ExtResource("1_bkwaa")
-region = Rect2(256, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_gknre"]
-atlas = ExtResource("1_bkwaa")
-region = Rect2(320, 320, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_vu37c"]
-atlas = ExtResource("1_bkwaa")
-region = Rect2(384, 320, 64, 64)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_n0cl7"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_qk7er")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_mnxim")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_v4get")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_p6oje")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_88umi")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_gknre")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_vu37c")
-}],
-"loop": true,
-"name": &"default",
-"speed": 15.0
-}]
-
-[node name="ProjectileExplosionStorm" type="AnimatedSprite2D"]
-modulate = Color(1, 1, 1, 0.784314)
-scale = Vector2(2, 2)
-sprite_frames = SubResource("SpriteFrames_n0cl7")
+[node name="Mesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.125, 0)
+mesh = SubResource("Mesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

@@ -85,8 +85,8 @@ func get_carrier_is_on_corner() -> bool:
 	var build_space: BuildSpace = game_scene.get_build_space()
 
 	var carrier: Tower = item.get_carrier()
-	var carrier_pos_canvas: Vector2 = carrier.get_visual_position()
-	var carrier_pos_map: Vector2i = build_space._convert_pos_canvas_to_map(carrier_pos_canvas)
+	var carrier_pos_wc3_2d: Vector2 = carrier.get_position_wc3_2d()
+	var carrier_pos_map: Vector2i = Vector2i(VectorUtils.wc3_2d_to_buildable_grid(carrier_pos_wc3_2d).round())
 	var player: Player = carrier.get_player()
 	
 	var offset_list: Array[Vector2i] = [

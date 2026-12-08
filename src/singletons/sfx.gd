@@ -4,8 +4,14 @@ extends Node
 # Functions for playing sound effects.
 
 
+# NOTE: controls how fast positional sfx get quieter with
+# distance from camera. Camera is usually ~16m away from
+# the ground.
+const SFX_UNIT_SIZE: float = 20.0
+
+
 var _loaded_sfx_map: Dictionary = {}
-var _2d_sfx_player_list: Array = []
+var _3d_sfx_player_list: Array = []
 var _sfx_player_list: Array = []
 
 
@@ -55,11 +61,12 @@ func play_sfx(sfx_path: String, volume_db: float = 0.0, pitch_scale: float = 1.0
 	sfx_player.play()
 
 
-func sfx_at_pos(sfx_path: String, sfx_position: Vector2, volume_db: float = 0.0, pitch_scale: float = 1.0):
+# NOTE: sfx_position is in world coordinates
+func sfx_at_pos(sfx_path: String, sfx_position: Vector3, volume_db: float = 0.0, pitch_scale: float = 1.0):
 	if !Settings.get_bool_setting(Settings.ENABLE_SFX):
 		return
 
-	var sfx_player: AudioStreamPlayer2D = _get_2d_sfx_player()
+	var sfx_player: AudioStreamPlayer3D = _get_3d_sfx_player()
 	sfx_player.pitch_scale = pitch_scale
 	sfx_player.volume_db = volume_db
 	var sfx_stream: AudioStream = _get_sfx(sfx_path)
@@ -85,7 +92,7 @@ func sfx_at_unit(sfx_path: String, unit: Unit, volume_db: float = 0.0, pitch_sca
 		
 		return
 
-	var sfx_position: Vector2 = unit.get_visual_position()
+	var sfx_position: Vector3 = unit.get_visual_position()
 	sfx_at_pos(sfx_path, sfx_position, volume_db, pitch_scale)
 
 
@@ -146,11 +153,11 @@ func _get_sfx_player() -> AudioStreamPlayer:
 	return new_player
 
 
-# Same as _get_sfx_player() but for AudioStreamPlayer2D
-func _get_2d_sfx_player() -> AudioStreamPlayer2D:
-	var idle_player: AudioStreamPlayer2D = null
+# Same as _get_sfx_player() but for AudioStreamPlayer3D
+func _get_3d_sfx_player() -> AudioStreamPlayer3D:
+	var idle_player: AudioStreamPlayer3D = null
 
-	for sfx_player in _2d_sfx_player_list:
+	for sfx_player in _3d_sfx_player_list:
 		if !sfx_player.playing:
 			idle_player = sfx_player
 
@@ -159,8 +166,9 @@ func _get_2d_sfx_player() -> AudioStreamPlayer2D:
 	if idle_player != null:
 		return idle_player
 
-	var new_player: AudioStreamPlayer2D = AudioStreamPlayer2D.new()
-	_2d_sfx_player_list.append(new_player)
+	var new_player: AudioStreamPlayer3D = AudioStreamPlayer3D.new()
+	new_player.unit_size = SFX_UNIT_SIZE
+	_3d_sfx_player_list.append(new_player)
 	add_child(new_player)
 
 	return new_player

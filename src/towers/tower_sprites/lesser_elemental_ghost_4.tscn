@@ -1,12 +1,13 @@
 [gd_scene load_steps=3 format=3 uid="uid://bbt4l8nhmtojt"]
 
-[ext_resource type="Texture2D" uid="uid://d17ej65dobacn" path="res://assets/tower_sprites/fire_uncommon.png" id="1_jh2ni"]
+[sub_resource type="SphereMesh" id="SphereMesh_main"]
+radius = 0.43
+height = 0.86
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_lrt4k"]
-atlas = ExtResource("1_jh2ni")
-region = Rect2(554, 274, 162, 218)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+albedo_color = Color(1, 0.35, 0.15, 1)
 
-[node name="Sprite2D" type="Sprite2D"]
-scale = Vector2(0.75, 0.75)
-texture = SubResource("AtlasTexture_lrt4k")
-offset = Vector2(-30, -60)
+[node name="TowerModel" type="MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0)
+mesh = SubResource("SphereMesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

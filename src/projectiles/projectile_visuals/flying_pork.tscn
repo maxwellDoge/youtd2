@@ -1,9 +1,15 @@
-[gd_scene load_steps=2 format=3 uid="uid://250046jfagk3"]
+[gd_scene load_steps=3 format=3 uid="uid://250046jfagk3"]
 
-[ext_resource type="Texture2D" uid="uid://bvgyvbj1s7jc7" path="res://resources/icons/food/pork_without_plate.tres" id="1_kkgpb"]
+[sub_resource type="SphereMesh" id="SphereMesh_main"]
+radius = 0.16
+height = 0.32
 
-[node name="flying_pork" type="Node2D"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+albedo_color = Color(0.9, 0.5, 0.55, 1)
+emission_enabled = true
+emission = Color(0.9, 0.5, 0.55, 1)
+emission_energy_multiplier = 1.2
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
-scale = Vector2(0.6, 0.6)
-texture = ExtResource("1_kkgpb")
+[node name="FlyingPork" type="MeshInstance3D"]
+mesh = SubResource("SphereMesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

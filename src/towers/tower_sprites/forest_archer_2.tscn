@@ -1,12 +1,13 @@
 [gd_scene load_steps=3 format=3 uid="uid://cy754u5xfvfun"]
 
-[ext_resource type="Texture2D" uid="uid://c2ipgujbe63mi" path="res://assets/tower_sprites/nature_rare.png" id="1_1utga"]
+[sub_resource type="SphereMesh" id="SphereMesh_main"]
+radius = 0.33
+height = 0.66
 
-[sub_resource type="AtlasTexture" id="2"]
-atlas = ExtResource("1_1utga")
-region = Rect2(289, 780, 163, 217)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+albedo_color = Color(0.35, 0.8, 0.35, 1)
 
-[node name="Sprite2D" type="Sprite2D"]
-scale = Vector2(0.75, 0.75)
-texture = SubResource("2")
-offset = Vector2(-20, -80)
+[node name="TowerModel" type="MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.33, 0)
+mesh = SubResource("SphereMesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

@@ -3,7 +3,7 @@
 [ext_resource type="Script" path="res://src/buffs/buff_range_area.gd" id="1"]
 [ext_resource type="Script" path="res://src/game_scene/manual_timer.gd" id="2_4yswb"]
 
-[node name="buff_range_area" type="Node2D"]
+[node name="buff_range_area" type="Node"]
 script = ExtResource("1")
 
 [node name="ManualTimer" type="Node" parent="."]

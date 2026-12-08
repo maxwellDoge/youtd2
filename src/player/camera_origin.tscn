@@ -1,9 +1,17 @@
-[gd_scene load_steps=3 format=3 uid="uid://ccrjj36jwy707"]
+[gd_scene load_steps=4 format=3 uid="uid://ccrjj36jwy707"]
 
-[ext_resource type="Texture2D" uid="uid://bte5c4ua8te4k" path="res://assets/misc/icon.png" id="1_kf6ae"]
 [ext_resource type="Script" path="res://src/player/camera_origin.gd" id="2_uigp7"]
 
-[node name="CameraOrigin" type="Sprite2D"]
-z_index = 100
-texture = ExtResource("1_kf6ae")
+[sub_resource type="SphereMesh" id="SphereMesh_marker"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_marker"]
+albedo_color = Color(1, 0.2, 0.2, 1)
+
+[node name="CameraOrigin" type="Node3D"]
 script = ExtResource("2_uigp7")
+
+[node name="Marker" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_marker")
+surface_material_override/0 = SubResource("StandardMaterial3D_marker")

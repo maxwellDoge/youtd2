@@ -1,15 +1,24 @@
-[gd_scene load_steps=3 format=3 uid="uid://dby8dpgvxybfr"]
+[gd_scene load_steps=4 format=3 uid="uid://dby8dpgvxybfr"]
 
 [ext_resource type="Script" path="res://src/items/item_drop.gd" id="1_id1fy"]
-[ext_resource type="Texture2D" uid="uid://itq2i72y2h0w" path="res://resources/misc/barrel.tres" id="2_0jryt"]
 
-[node name="ItemDrop" type="Node2D" node_paths=PackedStringArray("_visual")]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_barrel"]
+albedo_color = Color(0.55, 0.35, 0.15, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_barrel"]
+material = SubResource("StandardMaterial3D_barrel")
+top_radius = 0.15
+bottom_radius = 0.15
+height = 0.35
+
+[node name="ItemDrop" type="Node3D" node_paths=PackedStringArray("_visual")]
 script = ExtResource("1_id1fy")
 _visual = NodePath("Visual")
 
-[node name="Visual" type="Node2D" parent="."]
+[node name="Visual" type="Node3D" parent="."]
 
-[node name="Sprite2D" type="Sprite2D" parent="Visual"]
-texture = ExtResource("2_0jryt")
+[node name="Barrel" type="MeshInstance3D" parent="Visual"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.175, 0)
+mesh = SubResource("CylinderMesh_barrel")
 
 [connection signal="selected_changed" from="." to="." method="_on_selected_changed"]

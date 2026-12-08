@@ -1,12 +1,13 @@
 [gd_scene load_steps=3 format=3 uid="uid://jl0rkln7f5tj"]
 
-[ext_resource type="Texture2D" uid="uid://bm1dfh8a2haq1" path="res://assets/tower_sprites/nature_uncommon.png" id="1_mqbas"]
+[sub_resource type="SphereMesh" id="SphereMesh_main"]
+radius = 0.38
+height = 0.76
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_lrt4k"]
-atlas = ExtResource("1_mqbas")
-region = Rect2(540, 793, 191, 214)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+albedo_color = Color(0.35, 0.8, 0.35, 1)
 
-[node name="Sprite2D" type="Sprite2D"]
-scale = Vector2(0.75, 0.75)
-texture = SubResource("AtlasTexture_lrt4k")
-offset = Vector2(0, -60)
+[node name="TowerModel" type="MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0)
+mesh = SubResource("SphereMesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

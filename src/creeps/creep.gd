@@ -16,7 +16,7 @@ const fly_animations: Array[String] = ["fly_E", "fly_SE", "fly_S", "fly_SW", "fl
 const death_animations: Array[String] = ["death_E", "death_S", "death_W", "death_N"]
 
 
-var _path: Path2D
+var _path: Path3D
 var _size: CreepSize.enm
 var _category: CreepCategory.enm
 var _armor_type: ArmorType.enm
@@ -32,11 +32,11 @@ var _portal_damage_multiplier: float = 1.0
 # NOTE: need to use @onready for these variables instead of
 # @export because export vars cause null errors in HTML5
 # build, for some reason.
-@onready var _visual = $Visual
-@onready var _sprite: AnimatedSprite2D = $Visual/SpriteParent/Sprite
-@onready var _health_bar = $Visual/HealthBar
-@onready var _selection_area: Area2D = $Visual/SelectionArea
-@onready var _sprite_parent: Node2D = $Visual/SpriteParent
+@onready var _visual: Node3D = $Visual
+@onready var _sprite: CreepModel3D = $Visual/SpriteParent/Sprite
+@onready var _health_bar: Bar3D = $Visual/HealthBar
+@onready var _selection_area: Area3D = $Visual/SelectionArea
+@onready var _sprite_parent: Node3D = $Visual/SpriteParent
 
 
 #########################
@@ -65,17 +65,17 @@ func _ready():
 	var outline_thickness: float = _get_outline_thickness()
 	_setup_unit_sprite(_sprite, _sprite_parent, outline_thickness)
 
-	var animation_for_dimensions: String
-	if _size == CreepSize.enm.AIR:
-		animation_for_dimensions = fly_animations[0]
-	else:
-		animation_for_dimensions = slow_run_animations[0]
-
-	var sprite_dimensions: Vector2 = Utils.get_animated_sprite_dimensions(_sprite, animation_for_dimensions)
+	var sprite_dimensions: Vector2 = Utils.get_model_dimensions(_sprite_parent)
 	_set_unit_dimensions(sprite_dimensions)
 
-	var selection_size: float = min(sprite_dimensions.x, MAX_SELECTION_VISUAL_SIZE)
+#	NOTE: selection size is in isometric pixels, same as in
+#	2D version
+	var selection_size: float = min(sprite_dimensions.x * Constants.WC3_DISTANCE_TO_PIXELS * 0.6, MAX_SELECTION_VISUAL_SIZE)
 	_set_selection_size(selection_size)
+
+#	Place health bar above the model
+	var model_height_world: float = VectorUtils.wc3_distance_to_world(sprite_dimensions.y)
+	_health_bar.position.y = model_height_world + 0.15
 
 	death.connect(_on_death)
 
@@ -86,17 +86,12 @@ func update(delta: float):
 	if !is_stunned():
 		_move(delta)
 
-#	NOTE: need to also play animation for outline, so it
-#	matches sprite
 	var creep_animation: String = _get_creep_animation()
 	_sprite.play(creep_animation)
-	var selection_outline: Node2D = get_selection_outline()
-	selection_outline.play(creep_animation)
 
 	var creep_move_speed: float = get_current_movespeed()
 	var move_speed_ratio: float = creep_move_speed / Constants.DEFAULT_MOVE_SPEED
 	_sprite.set_speed_scale(move_speed_ratio)
-	selection_outline.set_speed_scale(move_speed_ratio)
 
 	var current_z: float = get_z()
 
@@ -111,15 +106,13 @@ func update(delta: float):
 
 		set_z(new_z)
 
-	z_index = _calculate_current_z_index()
-
 
 #########################
 ###       Public      ###
 #########################
 
 # NOTE: should be called once when creating the creep
-func set_properties(path: Path2D, player: Player, size: CreepSize.enm, armor_type: ArmorType.enm, race, health: float, armor: float, level: int):
+func set_properties(path: Path3D, player: Player, size: CreepSize.enm, armor_type: ArmorType.enm, race, health: float, armor: float, level: int):
 	set_player(player)
 	_path = path
 	_size = size
@@ -210,7 +203,7 @@ func get_damage_to_portal() -> float:
 # Creep moves to a point on path, which is closest to given
 # point.
 func move_to_point(point: Vector2):
-	var curve: Curve2D = _path.curve
+	var curve: Curve3D = _path.curve
 
 	var min_distance: float = 10000.0
 	var min_index: int = -1
@@ -303,17 +296,6 @@ func drop_item_by_id(caster: Tower, use_creep_player: bool, item_id: int):
 ###      Private      ###
 #########################
 
-# NOTE: see explanation of z_index setup in map.gd
-func _calculate_current_z_index() -> int:
-	if get_z() > 1.5 * Constants.TILE_SIZE_WC3:
-		if get_size() == CreepSize.enm.AIR:
-			return 21
-		else:
-			return 20
-	else:
-		return 10
-
-
 func _move(delta):
 	var path_is_over: bool = _current_path_index >= _path.get_curve().get_point_count()
 	if path_is_over:
@@ -377,7 +359,7 @@ func _deal_damage_to_portal():
 
 # Returns current movement angle, top down and in degrees
 func _get_current_movement_angle() -> float:
-	var path_curve: Curve2D = _path.get_curve()
+	var path_curve: Curve3D = _path.get_curve()
 
 	if _current_path_index >= path_curve.point_count:
 		return _facing_angle
@@ -463,7 +445,7 @@ func _on_death(_event: Event):
 
 # 	Death visual
 	var effect_id: int = Effect.create_simple_at_unit("res://src/effects/death_explode.tscn", self)
-	var effect_scale: float = max(_sprite_dimensions.x, _sprite_dimensions.y) / Constants.DEATH_EXPLODE_EFFECT_SIZE
+	var effect_scale: float = max(_sprite_dimensions.x, _sprite_dimensions.y) * Constants.WC3_DISTANCE_TO_PIXELS / Constants.DEATH_EXPLODE_EFFECT_SIZE
 	Effect.set_scale(effect_id, effect_scale)
 
 # 	Add corpse object
@@ -474,8 +456,8 @@ func _on_death(_event: Event):
 		corpse.set_position_wc3(corpse_pos)
 		Utils.add_object_to_world(corpse)
 
-		var blood_pool: Node2D = Preloads.blood_pool_scene.instantiate()
-		blood_pool.position = position
+		var blood_pool: Node3D = Preloads.blood_pool_scene.instantiate()
+		blood_pool.position = VectorUtils.wc3_to_world(corpse_pos)
 		Utils.add_object_to_world(blood_pool)
 
 
@@ -528,8 +510,8 @@ func set_unit_facing(angle: float):
 	var animation: String = _get_creep_animation()
 	if animation != "":
 		_sprite.play(animation)
-		var selection_outline: Node2D = get_selection_outline()
-		selection_outline.play(animation)
+
+	_sprite.set_facing_angle(_facing_angle)
 
 
 # NOTE: angle is top down
@@ -563,7 +545,7 @@ func get_display_name() -> String:
 	return tr("CREEP_GENERIC_NAME")
 
 
-func get_move_path() -> Path2D:
+func get_move_path() -> Path3D:
 	return _path
 
 

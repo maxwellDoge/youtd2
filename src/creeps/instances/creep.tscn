@@ -1,43 +1,50 @@
-[gd_scene load_steps=7 format=3 uid="uid://cmcahg14hpv5j"]
+[gd_scene load_steps=6 format=3 uid="uid://cmcahg14hpv5j"]
 
 [ext_resource type="Script" path="res://src/creeps/creep.gd" id="1_pofyw"]
-[ext_resource type="Script" path="res://src/creeps/creep_sprite.gd" id="2_412am"]
-[ext_resource type="Script" path="res://src/creeps/health_bar.gd" id="3_bsm61"]
-[ext_resource type="StyleBox" uid="uid://b5iupqqmqci6d" path="res://resources/theme/health_bar_background.tres" id="3_inlld"]
-[ext_resource type="StyleBox" uid="uid://b3ycwn0t4rl5u" path="res://resources/theme/health_bar_fill.tres" id="4_csbf1"]
+[ext_resource type="Script" path="res://src/creeps/creep_model_3d.gd" id="2_412am"]
+[ext_resource type="Script" path="res://src/unit/bar_3d.gd" id="3_bsm61"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_xfndm"]
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_select"]
+height = 0.9
+radius = 0.3
 
-[node name="Creep" type="Node2D"]
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_body"]
+radius = 0.28
+height = 0.9
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_body"]
+albedo_color = Color(0.35, 0.65, 0.3, 1)
+
+[node name="Creep" type="Node3D"]
 script = ExtResource("1_pofyw")
 
-[node name="Visual" type="Node2D" parent="."]
+[node name="Visual" type="Node3D" parent="."]
 
-[node name="SpriteParent" type="Node2D" parent="Visual"]
+[node name="SpriteParent" type="Node3D" parent="Visual"]
 
-[node name="Sprite" type="AnimatedSprite2D" parent="Visual/SpriteParent"]
-sprite_frames = SubResource("SpriteFrames_xfndm")
+[node name="Sprite" type="Node3D" parent="Visual/SpriteParent"]
 script = ExtResource("2_412am")
 
-[node name="HealthBar" type="ProgressBar" parent="Visual"]
-offset_left = -50.0
-offset_right = 50.0
-offset_bottom = 9.0
-mouse_filter = 2
-theme_override_styles/background = ExtResource("3_inlld")
-theme_override_styles/fill = ExtResource("4_csbf1")
-value = 100.0
-show_percentage = false
+[node name="Body" type="MeshInstance3D" parent="Visual/SpriteParent/Sprite"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+mesh = SubResource("CapsuleMesh_body")
+surface_material_override/0 = SubResource("StandardMaterial3D_body")
+
+[node name="HealthBar" type="Node3D" parent="Visual"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, 0)
 script = ExtResource("3_bsm61")
+bar_size = Vector2(0.6, 0.06)
+use_gradient = true
 color3 = Color(0.176471, 0.960784, 0, 1)
 color2 = Color(1, 0.635294, 0.0745098, 1)
 color1 = Color(0.698039, 0, 0, 1)
 
-[node name="SelectionArea" type="Area2D" parent="Visual"]
+[node name="SelectionArea" type="Area3D" parent="Visual"]
+collision_layer = 2
+collision_mask = 0
+input_ray_pickable = false
 monitoring = false
-monitorable = false
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Visual/SelectionArea"]
-polygon = PackedVector2Array(-30, -40, 30, -40, 30, 40, -30, 40)
-
-[connection signal="value_changed" from="Visual/HealthBar" to="Visual/HealthBar" method="_on_value_changed"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Visual/SelectionArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+shape = SubResource("CylinderShape3D_select")

@@ -1,44 +1,21 @@
-[gd_scene load_steps=7 format=3 uid="uid://cwy7ctjsapvwn"]
+[gd_scene load_steps=3 format=3 uid="uid://cwy7ctjsapvwn"]
 
-[ext_resource type="Texture2D" uid="uid://dyle0v7ow0gxp" path="res://assets/effects/lightning_long.png" id="1_55au2"]
+[sub_resource type="CylinderMesh" id="CylinderMesh_main"]
+top_radius = 0.04
+bottom_radius = 0.04
+height = 1.0
+radial_segments = 8
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_pj7nq"]
-atlas = ExtResource("1_55au2")
-region = Rect2(0, 0, 128, 32)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+shading_mode = 0
+albedo_color = Color(0.7, 0.85, 1, 0.9)
+emission_enabled = true
+emission = Color(0.7, 0.85, 1, 1)
+emission_energy_multiplier = 2.5
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_hdaqw"]
-atlas = ExtResource("1_55au2")
-region = Rect2(0, 32, 128, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_blrc7"]
-atlas = ExtResource("1_55au2")
-region = Rect2(0, 64, 128, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_am0oy"]
-atlas = ExtResource("1_55au2")
-region = Rect2(0, 96, 128, 32)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_6f1bs"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_pj7nq")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_hdaqw")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_blrc7")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_am0oy")
-}],
-"loop": true,
-"name": &"default",
-"speed": 15.0
-}]
-
-[node name="LightningAnimation" type="AnimatedSprite2D"]
-sprite_frames = SubResource("SpriteFrames_6f1bs")
-autoplay = "default"
-frame_progress = 0.398624
+[node name="Lightning" type="MeshInstance3D"]
+# Cylinder is Y-up; InterpolatedSprite stretches along local -Z after look_at,
+# so rotate cylinder to align with local Z.
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+mesh = SubResource("CylinderMesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

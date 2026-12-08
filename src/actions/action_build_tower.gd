@@ -39,11 +39,7 @@ static func execute(action: Dictionary, player: Player, build_space: BuildSpace)
 
 	print_verbose("[desync-debug] built tower id=%d uid=%d (Unit uid_max now %d)" % [tower_id, new_tower.get_uid(), unit_uid_max])
 
-#	NOTE: need to add tile height to position because towers
-#	are built at ground floor
-	var build_position_canvas: Vector2 = VectorUtils.snap_canvas_pos_to_buildable_pos(mouse_pos)
-	build_position_canvas.y += Constants.TILE_SIZE.y
-	var build_position: Vector2 = VectorUtils.canvas_to_wc3_2d(build_position_canvas)
+	var build_position: Vector2 = VectorUtils.snap_wc3_to_buildable_pos(mouse_pos)
 	new_tower.set_position_wc3_2d(build_position)
 
 	Utils.add_object_to_world(new_tower)

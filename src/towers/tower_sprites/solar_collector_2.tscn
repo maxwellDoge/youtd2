@@ -1,12 +1,13 @@
 [gd_scene load_steps=3 format=3 uid="uid://birsf3cu32nnf"]
 
-[ext_resource type="Texture2D" uid="uid://drd4dnffccck2" path="res://assets/tower_sprites/iron_rare.png" id="1_8ylgy"]
+[sub_resource type="SphereMesh" id="SphereMesh_main"]
+radius = 0.33
+height = 0.66
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_lrt4k"]
-atlas = ExtResource("1_8ylgy")
-region = Rect2(830, 8, 135, 237)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_main"]
+albedo_color = Color(0.7, 0.7, 0.75, 1)
 
-[node name="Sprite2D" type="Sprite2D"]
-scale = Vector2(0.85, 0.85)
-texture = SubResource("AtlasTexture_lrt4k")
-offset = Vector2(10, -80)
+[node name="TowerModel" type="MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.33, 0)
+mesh = SubResource("SphereMesh_main")
+surface_material_override/0 = SubResource("StandardMaterial3D_main")

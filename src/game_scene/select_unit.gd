@@ -68,9 +68,18 @@ func update_hovered_unit():
 		old_hovered_unit.set_hovered(false)
 		_hovered_unit = null
 
-#	NOTE: sort list by y position so that if units overlap,
-#	the one in the front (higher y) gets picked
-	_units_under_mouse_list.sort_custom(func(a, b): return a.get_position_canvas().y > b.get_position_canvas().y)
+#	NOTE: sort by distance to camera so the visually closer
+#	unit wins when units overlap
+	var camera: Camera3D = VectorUtils.get_camera()
+	_units_under_mouse_list.sort_custom(func(a, b) -> bool:
+		if camera == null:
+			return false
+
+		var dist_a: float = a.get_visual_position().distance_squared_to(camera.global_position)
+		var dist_b: float = b.get_visual_position().distance_squared_to(camera.global_position)
+
+		return dist_a < dist_b
+	)
 
 	if _units_under_mouse_list.size() > 0:
 		var new_hovered_unit = _units_under_mouse_list[0]

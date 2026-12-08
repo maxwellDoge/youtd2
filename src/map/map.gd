@@ -1,84 +1,36 @@
-class_name Map extends Node2D
+class_name Map extends Node3D
 
-# Map contains TileMaps which are drawn in the world. Note
-# that some tiles are background while other tiles may be
-# drawn in front of units depending on their position. Map
-# also contains extra non-visual map nodes which are used
-# for gameplay purposes.
+# Map contains GridMaps which are drawn in the world and
+# extra non-visual map data which is used for gameplay
+# purposes.
 # 
-# MainTileMap is for tiles which are aligned with the tile
-# grid (256x128). Contains things like floors and walls.
+# MainGridMap is for tiles which are aligned with the tile
+# grid (1 tile = 1 world meter = 128 wc3 units). Contains
+# floors, platforms and walls. The grid is rotated by 45
+# degrees around the vertical axis because map tiles are
+# diagonal relative to wc3 axes. MainGridMap also provides
+# collision on the MAP collision layer which is used for
+# mouse raycasts.
 # 
-# DecorationTileMap is for tiles which need to have more
-# free positioning. This TileMap has a smaller grid size
-# (64x32). Contains things like vegetation, barrels, etc.
-
+# DecorationGridMap is for decorations which need to have
+# more free positioning. Uses a smaller cell size.
+# 
 # There are two variants of the map: small and big. Small
 # contains 2 lanes and is used for singleplayer. Big
-# contains 8 lanes and is used for multiplayer. Small
-# variant is used to get the best performance on browser
-# build. Swapping is done in GameScene._ready().
-
-# NOTE: explanation of z_index values for tilemap layers and units:
-# - 0 = lvl1-flat tilemap layer, this is for floor tiles on
-#   lvl1 elevation
-# - 10 = lvl1-tall tilemap layer, this is for tall tiles
-#   (walls) on lvl1 elevation
-# - 10 = lvl2-flat tilemap layer, this is for floor tiles on
-#   lvl2 elevation
-# - 20 = lvl2-tall tilemap layer, this is for tall tiles
-#   (walls) on lvl2 elevation
-#
-# Buildable area tiles have z_index of 12, so that they are:
-# - above lvl2 flat tiles
-# - above lvl2 flat decoration tiles
-# - below lvl2 units and tall tiles
-#
-# Note that lvl2-flat layer has same z_index as lvl1-tall
-# but it has y-sort origin of 192. This effectively makes
-# the floor tiles placed on lvl2-flat act the same as
-# lvl1-tall tiles. Imagine it as a transparent cube with a
-# floor tile on top. Making lvl2-flat have z_index of 20
-# would not work because lvl2 floor tiles would draw
-# over tall decorations like trees, placed on lvl1.
+# contains 8 lanes and is used for multiplayer. Swapping is
+# done in GameScene._ready().
 # 
-# For decoration tilemap, the z_indexes is similar, but for
-# flat layers, the z_index is +1 greater than tilemap flat
-# layers. This is so that flat decorations like vines are
-# always drawn above tilemap flat tiles. For example:
-# - 0 = lvl1-flat tilemap layer
-# - 1 = lvl1-flat decoration layer
-# 
-# Ground creeps have z_index of 10, so that they are:
-# - above lvl1 flat tiles
-# - y-sorted with lvl1 tall tiles and lvl2 flat tiles
-# - below lvl2 tall tiles
-# 
-# Ground creeps can be temporarily elevated with tower
-# abilities. In such cases, their z_index gains a +10 and
-# becomes 20. Elevated creeps are:
-# - above all lvl1 tiles
-# - above lvl2 flat tiles
-# - y-sorted with lvl2 tall tiles
-# 
-# Air creeps have z_index of 21, so that they are:
-# - above all tilemap and decoration tiles
-# - above temporarily elevated creeps
-# - above towers
-# 
-# Towers have z_index of 20, so that they are:
-# - above lvl2 flat tiles
-# - y-sorted with lvl2 tall tiles
-# - below air creeps
-# 
-# Corpses have z_index of 10, so that they are:
-# - above lvl1 flat tiles
-# - above lvl1 decoration flat tiles
-# - y-sorted with lvl1 tall tiles
+# Heights: lvl1 floor top is at world y = 0, lvl2 floor
+# (where towers are built) top is at world y = 1.
 
 
-@export var _camera_limits: Polygon2D
-@export var _ground_indicator_map: TileMap
+# Camera limits in wc3 coordinates
+@export var _camera_limits_wc3: Rect2
+# Main grid cells which are on the ground level (lvl1). Used
+# to check whether a position is on the ground.
+@export var _ground_cells: Array[Vector2i] = []
+
+var _ground_cell_map: Dictionary = {}
 
 
 #########################
@@ -86,6 +38,9 @@ class_name Map extends Node2D
 #########################
 
 func _ready():
+	for cell in _ground_cells:
+		_ground_cell_map[cell] = true
+
 	EventBus.player_started_build_process.connect(_on_player_started_build_process)
 	EventBus.player_stopped_build_process.connect(_on_player_stopped_build_process)
 
@@ -94,8 +49,8 @@ func _ready():
 ###       Public      ###
 #########################
 
-func get_camera_limits() -> Polygon2D:
-	return _camera_limits
+func get_camera_limits() -> Rect2:
+	return _camera_limits_wc3
 
 
 func get_buildable_cells(player: Player) -> Array[Vector2i]:
@@ -105,12 +60,19 @@ func get_buildable_cells(player: Player) -> Array[Vector2i]:
 	return buildable_cells
 
 
-func pos_is_on_ground(pos: Vector2) -> bool:
-	var map_pos = _ground_indicator_map.local_to_map(pos)
-	var tile_data_at_pos: TileData = _ground_indicator_map.get_cell_tile_data(0, map_pos)
-	var tile_exists: bool = tile_data_at_pos != null
+func pos_is_on_ground(pos_wc3_2d: Vector2) -> bool:
+	var cell: Vector2i = Map.wc3_2d_to_main_cell(pos_wc3_2d)
+	var tile_exists: bool = _ground_cell_map.has(cell)
 
 	return tile_exists
+
+
+# Converts wc3 position to a cell index of main grid
+static func wc3_2d_to_main_cell(pos_wc3_2d: Vector2) -> Vector2i:
+	var pos_rotated: Vector2 = pos_wc3_2d.rotated(deg_to_rad(-45)) / Constants.TILE_SIZE_WC3
+	var cell: Vector2i = Vector2i(pos_rotated.round())
+
+	return cell
 
 
 # NOTE: if "allow_shared_build_space" option is enabled,

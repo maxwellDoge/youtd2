@@ -1,0 +1,4160 @@
+{
+	"res://src/towers/tower_sprites/abandoned_pit_1.tscn": {
+		"size": [
+			107.25,
+			99.75
+		]
+	},
+	"res://src/towers/tower_sprites/abandoned_pit_2.tscn": {
+		"size": [
+			114.400001525879,
+			106.400001525879
+		]
+	},
+	"res://src/towers/tower_sprites/abandoned_pit_3.tscn": {
+		"size": [
+			140,
+			129.5
+		]
+	},
+	"res://src/towers/tower_sprites/abandoned_pit_4.tscn": {
+		"size": [
+			150,
+			138.75
+		]
+	},
+	"res://src/towers/tower_sprites/abandoned_pit_5.tscn": {
+		"size": [
+			166.400009155273,
+			150.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/abominable_snowman_1.tscn": {
+		"size": [
+			83.0500030517578,
+			102.300003051758
+		]
+	},
+	"res://src/towers/tower_sprites/abominable_snowman_2.tscn": {
+		"size": [
+			90.6000061035156,
+			111.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/abominable_snowman_3.tscn": {
+		"size": [
+			97.2000045776367,
+			133.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/abominable_snowman_4.tscn": {
+		"size": [
+			113.400001525879,
+			156.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/abominable_snowman_5.tscn": {
+		"size": [
+			166.400009155273,
+			170.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/afflicted_obelisk_1.tscn": {
+		"size": [
+			91,
+			128.049987792969
+		]
+	},
+	"res://src/towers/tower_sprites/afflicted_obelisk_2.tscn": {
+		"size": [
+			105,
+			147.75
+		]
+	},
+	"res://src/towers/tower_sprites/afflicted_obelisk_3.tscn": {
+		"size": [
+			126,
+			161.25
+		]
+	},
+	"res://src/towers/tower_sprites/afflicted_obelisk_4.tscn": {
+		"size": [
+			134.400009155273,
+			172
+		]
+	},
+	"res://src/towers/tower_sprites/ancient_energy_converter_1.tscn": {
+		"size": [
+			159.300003051758,
+			135.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/annoyed_tree_1.tscn": {
+		"size": [
+			105.000007629395,
+			124.200004577637
+		]
+	},
+	"res://src/towers/tower_sprites/annoyed_tree_2.tscn": {
+		"size": [
+			113.749992370605,
+			134.549987792969
+		]
+	},
+	"res://src/towers/tower_sprites/annoyed_tree_3.tscn": {
+		"size": [
+			135,
+			159.75
+		]
+	},
+	"res://src/towers/tower_sprites/annoyed_tree_4.tscn": {
+		"size": [
+			144,
+			170.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/arcane_storm_1.tscn": {
+		"size": [
+			164.800003051758,
+			180
+		]
+	},
+	"res://src/towers/tower_sprites/area_roaster_1.tscn": {
+		"size": [
+			114.399993896484,
+			137.799987792969
+		]
+	},
+	"res://src/towers/tower_sprites/area_roaster_2.tscn": {
+		"size": [
+			123.199996948242,
+			148.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/area_roaster_3.tscn": {
+		"size": [
+			120.800003051758,
+			186.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/ash_geyser_1.tscn": {
+		"size": [
+			98.7999954223633,
+			140.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/ash_geyser_2.tscn": {
+		"size": [
+			106.400001525879,
+			151.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/ash_geyser_3.tscn": {
+		"size": [
+			104.800003051758,
+			168.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/ash_geyser_4.tscn": {
+		"size": [
+			111.350006103516,
+			179.350006103516
+		]
+	},
+	"res://src/towers/tower_sprites/ash_geyser_5.tscn": {
+		"size": [
+			135.199996948242,
+			183.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/astral_lantern_1.tscn": {
+		"size": [
+			96.8499984741211,
+			137.149993896484
+		]
+	},
+	"res://src/towers/tower_sprites/astral_lantern_2.tscn": {
+		"size": [
+			104.299995422363,
+			147.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/astral_lantern_3.tscn": {
+		"size": [
+			118.299995422363,
+			154
+		]
+	},
+	"res://src/towers/tower_sprites/astral_lantern_4.tscn": {
+		"size": [
+			135.199996948242,
+			176
+		]
+	},
+	"res://src/towers/tower_sprites/astral_rift_1.tscn": {
+		"size": [
+			157.5,
+			119.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/baby_plant_1.tscn": {
+		"size": [
+			116.999992370605,
+			105.299995422363
+		]
+	},
+	"res://src/towers/tower_sprites/baby_plant_2.tscn": {
+		"size": [
+			126,
+			113.400001525879
+		]
+	},
+	"res://src/towers/tower_sprites/baby_plant_3.tscn": {
+		"size": [
+			126.600006103516,
+			117.000007629395
+		]
+	},
+	"res://src/towers/tower_sprites/baby_plant_4.tscn": {
+		"size": [
+			137.149993896484,
+			126.749992370605
+		]
+	},
+	"res://src/towers/tower_sprites/baby_plant_5.tscn": {
+		"size": [
+			149.25,
+			149.25
+		]
+	},
+	"res://src/towers/tower_sprites/baby_plant_6.tscn": {
+		"size": [
+			159.199996948242,
+			159.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/baby_tuskin_1.tscn": {
+		"size": [
+			126,
+			156.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/baby_tuskin_2.tscn": {
+		"size": [
+			153,
+			189.550003051758
+		]
+	},
+	"res://src/towers/tower_sprites/baby_tuskin_3.tscn": {
+		"size": [
+			193.5,
+			211.5
+		]
+	},
+	"res://src/towers/tower_sprites/ball_lightning_accelerator_1.tscn": {
+		"size": [
+			152,
+			140.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/ball_lightning_accelerator_2.tscn": {
+		"size": [
+			171,
+			158.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/basic_knowledge_1.tscn": {
+		"size": [
+			129,
+			100.5
+		]
+	},
+	"res://src/towers/tower_sprites/basic_knowledge_2.tscn": {
+		"size": [
+			137.600006103516,
+			107.200004577637
+		]
+	},
+	"res://src/towers/tower_sprites/basic_knowledge_3.tscn": {
+		"size": [
+			144.299987792969,
+			133.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/basic_knowledge_4.tscn": {
+		"size": [
+			155.399993896484,
+			144.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/basic_knowledge_5.tscn": {
+		"size": [
+			161.600006103516,
+			137.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/black_dragon_roost_1.tscn": {
+		"size": [
+			224,
+			194
+		]
+	},
+	"res://src/towers/tower_sprites/black_rock_totem_1.tscn": {
+		"size": [
+			125.599998474121,
+			184
+		]
+	},
+	"res://src/towers/tower_sprites/bomb_turret_1.tscn": {
+		"size": [
+			121.099998474121,
+			158.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/bomb_turret_2.tscn": {
+		"size": [
+			138.400009155273,
+			181.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/bone_shrine_1.tscn": {
+		"size": [
+			136.5,
+			146.25
+		]
+	},
+	"res://src/towers/tower_sprites/bone_shrine_2.tscn": {
+		"size": [
+			157.5,
+			168.75
+		]
+	},
+	"res://src/towers/tower_sprites/bone_shrine_3.tscn": {
+		"size": [
+			156.800003051758,
+			189.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/bonk_the_living_mountain_1.tscn": {
+		"size": [
+			100,
+			115
+		]
+	},
+	"res://src/towers/tower_sprites/broken_cage_1.tscn": {
+		"size": [
+			89.6999969482422,
+			127.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/broken_cage_2.tscn": {
+		"size": [
+			96.5999984741211,
+			137.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/broken_cage_3.tscn": {
+		"size": [
+			120.400001525879,
+			151.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/broken_cage_4.tscn": {
+		"size": [
+			129,
+			162.75
+		]
+	},
+	"res://src/towers/tower_sprites/broken_cage_5.tscn": {
+		"size": [
+			155.199996948242,
+			174.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/broken_circle_of_wind_1.tscn": {
+		"size": [
+			93.75,
+			114.75
+		]
+	},
+	"res://src/towers/tower_sprites/broken_circle_of_wind_2.tscn": {
+		"size": [
+			100,
+			122.400001525879
+		]
+	},
+	"res://src/towers/tower_sprites/broken_circle_of_wind_3.tscn": {
+		"size": [
+			120.249992370605,
+			120.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/broken_circle_of_wind_4.tscn": {
+		"size": [
+			129.5,
+			130.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/broken_circle_of_wind_5.tscn": {
+		"size": [
+			141.600006103516,
+			138.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/broken_fire_pit_1.tscn": {
+		"size": [
+			106.5,
+			87
+		]
+	},
+	"res://src/towers/tower_sprites/broken_fire_pit_2.tscn": {
+		"size": [
+			113.599998474121,
+			92.8000030517578
+		]
+	},
+	"res://src/towers/tower_sprites/broken_fire_pit_3.tscn": {
+		"size": [
+			125.299995422363,
+			115.5
+		]
+	},
+	"res://src/towers/tower_sprites/broken_fire_pit_4.tscn": {
+		"size": [
+			134.25,
+			123.75
+		]
+	},
+	"res://src/towers/tower_sprites/broken_fire_pit_5.tscn": {
+		"size": [
+			156,
+			134.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/broken_lightning_rod_1.tscn": {
+		"size": [
+			85.7999954223633,
+			113.749992370605
+		]
+	},
+	"res://src/towers/tower_sprites/broken_lightning_rod_2.tscn": {
+		"size": [
+			92.4000015258789,
+			122.5
+		]
+	},
+	"res://src/towers/tower_sprites/broken_lightning_rod_3.tscn": {
+		"size": [
+			91.5,
+			148.5
+		]
+	},
+	"res://src/towers/tower_sprites/broken_lightning_rod_4.tscn": {
+		"size": [
+			97.5999984741211,
+			158.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/broken_lightning_rod_5.tscn": {
+		"size": [
+			136.800003051758,
+			160
+		]
+	},
+	"res://src/towers/tower_sprites/bronze_dragon_roost_1.tscn": {
+		"size": [
+			171.899993896484,
+			204.299987792969
+		]
+	},
+	"res://src/towers/tower_sprites/buried_soul_1.tscn": {
+		"size": [
+			114.000007629395,
+			117.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/buried_soul_2.tscn": {
+		"size": [
+			123.499992370605,
+			127.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/buried_soul_3.tscn": {
+		"size": [
+			141.75,
+			157.5
+		]
+	},
+	"res://src/towers/tower_sprites/buried_soul_4.tscn": {
+		"size": [
+			151.199996948242,
+			168
+		]
+	},
+	"res://src/towers/tower_sprites/burning_watchtower_1.tscn": {
+		"size": [
+			74.1999969482422,
+			143.5
+		]
+	},
+	"res://src/towers/tower_sprites/burning_watchtower_2.tscn": {
+		"size": [
+			79.5,
+			153.75
+		]
+	},
+	"res://src/towers/tower_sprites/burning_watchtower_3.tscn": {
+		"size": [
+			96,
+			164.25
+		]
+	},
+	"res://src/towers/tower_sprites/burning_watchtower_4.tscn": {
+		"size": [
+			102.400001525879,
+			175.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/burrow_1.tscn": {
+		"size": [
+			119.200004577637,
+			128.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/burrow_2.tscn": {
+		"size": [
+			134.099990844727,
+			144.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/burrow_3.tscn": {
+		"size": [
+			147,
+			173.25
+		]
+	},
+	"res://src/towers/tower_sprites/burrow_4.tscn": {
+		"size": [
+			156.800003051758,
+			184.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/caged_fire_1.tscn": {
+		"size": [
+			128.099990844727,
+			149.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/caged_fire_2.tscn": {
+		"size": [
+			146.400009155273,
+			171.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/cenarion_1.tscn": {
+		"size": [
+			156,
+			186.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/chaining_storm_1.tscn": {
+		"size": [
+			155,
+			178
+		]
+	},
+	"res://src/towers/tower_sprites/chaos_warlock_1.tscn": {
+		"size": [
+			192,
+			188
+		]
+	},
+	"res://src/towers/tower_sprites/chaos_warlock_2.tscn": {
+		"size": [
+			240,
+			235
+		]
+	},
+	"res://src/towers/tower_sprites/charged_obelisk_1.tscn": {
+		"size": [
+			185,
+			118
+		]
+	},
+	"res://src/towers/tower_sprites/chilled_spire_1.tscn": {
+		"size": [
+			121.549995422363,
+			162.5
+		]
+	},
+	"res://src/towers/tower_sprites/chilled_spire_2.tscn": {
+		"size": [
+			134.400009155273,
+			179.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/cloud_warrior_1.tscn": {
+		"size": [
+			109.199996948242,
+			116.900001525879
+		]
+	},
+	"res://src/towers/tower_sprites/cloud_warrior_2.tscn": {
+		"size": [
+			117,
+			125.25
+		]
+	},
+	"res://src/towers/tower_sprites/cloud_warrior_3.tscn": {
+		"size": [
+			114.799995422363,
+			150.5
+		]
+	},
+	"res://src/towers/tower_sprites/cloud_warrior_4.tscn": {
+		"size": [
+			123,
+			161.25
+		]
+	},
+	"res://src/towers/tower_sprites/cloud_warrior_5.tscn": {
+		"size": [
+			176,
+			172
+		]
+	},
+	"res://src/towers/tower_sprites/cloudy_temple_of_absorption_1.tscn": {
+		"size": [
+			185.399993896484,
+			190.799987792969
+		]
+	},
+	"res://src/towers/tower_sprites/coconut_sapling_1.tscn": {
+		"size": [
+			129.5,
+			160.300003051758
+		]
+	},
+	"res://src/towers/tower_sprites/coconut_sapling_2.tscn": {
+		"size": [
+			157.25,
+			194.650009155273
+		]
+	},
+	"res://src/towers/tower_sprites/coin_machine_1.tscn": {
+		"size": [
+			98.6999969482422,
+			137.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/coin_machine_2.tscn": {
+		"size": [
+			119.850006103516,
+			166.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/cold_obelisk_1.tscn": {
+		"size": [
+			97.8000030517578,
+			121.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/cold_obelisk_2.tscn": {
+		"size": [
+			114.099998474121,
+			142.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/cold_obelisk_3.tscn": {
+		"size": [
+			152,
+			191.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/cold_troll_1.tscn": {
+		"size": [
+			93.5999984741211,
+			124.149993896484
+		]
+	},
+	"res://src/towers/tower_sprites/cold_troll_2.tscn": {
+		"size": [
+			108,
+			143.25
+		]
+	},
+	"res://src/towers/tower_sprites/cold_troll_3.tscn": {
+		"size": [
+			126,
+			168.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/cold_troll_4.tscn": {
+		"size": [
+			144,
+			192.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/contraption_1.tscn": {
+		"size": [
+			121.200004577637,
+			132
+		]
+	},
+	"res://src/towers/tower_sprites/contraption_2.tscn": {
+		"size": [
+			131.299987792969,
+			143
+		]
+	},
+	"res://src/towers/tower_sprites/contraption_3.tscn": {
+		"size": [
+			141.399993896484,
+			154
+		]
+	},
+	"res://src/towers/tower_sprites/contraption_4.tscn": {
+		"size": [
+			161.600006103516,
+			176
+		]
+	},
+	"res://src/towers/tower_sprites/crimson_wyrm_1.tscn": {
+		"size": [
+			219.599990844727,
+			196.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/cruel_fire_1.tscn": {
+		"size": [
+			124.599998474121,
+			105
+		]
+	},
+	"res://src/towers/tower_sprites/cruel_fire_2.tscn": {
+		"size": [
+			160.199996948242,
+			135
+		]
+	},
+	"res://src/towers/tower_sprites/cruel_fire_3.tscn": {
+		"size": [
+			154.400009155273,
+			157.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/cursed_grounds_1.tscn": {
+		"size": [
+			113.400001525879,
+			139.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/cursed_grounds_2.tscn": {
+		"size": [
+			132.300003051758,
+			163.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/cursed_grounds_3.tscn": {
+		"size": [
+			144,
+			182.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/cute_small_spider_1.tscn": {
+		"size": [
+			119.400001525879,
+			120.000007629395
+		]
+	},
+	"res://src/towers/tower_sprites/cute_small_spider_2.tscn": {
+		"size": [
+			129.349990844727,
+			130
+		]
+	},
+	"res://src/towers/tower_sprites/cute_small_spider_3.tscn": {
+		"size": [
+			159.75,
+			146.25
+		]
+	},
+	"res://src/towers/tower_sprites/cute_small_spider_4.tscn": {
+		"size": [
+			170.400009155273,
+			156
+		]
+	},
+	"res://src/towers/tower_sprites/dark_battery_1.tscn": {
+		"size": [
+			103.950004577637,
+			99
+		]
+	},
+	"res://src/towers/tower_sprites/dark_battery_2.tscn": {
+		"size": [
+			122.849998474121,
+			116.999992370605
+		]
+	},
+	"res://src/towers/tower_sprites/dark_battery_3.tscn": {
+		"size": [
+			139.300003051758,
+			133.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/dark_fire_pit_1.tscn": {
+		"size": [
+			113.599998474121,
+			92.8000030517578
+		]
+	},
+	"res://src/towers/tower_sprites/dark_fire_pit_2.tscn": {
+		"size": [
+			127.799995422363,
+			104.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/dark_fire_pit_3.tscn": {
+		"size": [
+			143.199996948242,
+			132
+		]
+	},
+	"res://src/towers/tower_sprites/dark_fire_pit_4.tscn": {
+		"size": [
+			161.099990844727,
+			148.5
+		]
+	},
+	"res://src/towers/tower_sprites/dark_fire_pit_5.tscn": {
+		"size": [
+			175.199996948242,
+			151.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/death_knight_1.tscn": {
+		"size": [
+			196,
+			242
+		]
+	},
+	"res://src/towers/tower_sprites/dimensional_flux_collector_1.tscn": {
+		"size": [
+			146.400009155273,
+			163.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/dragon_sorcerer_1.tscn": {
+		"size": [
+			158.400009155273,
+			173.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/drake_whisperer_1.tscn": {
+		"size": [
+			237,
+			189
+		]
+	},
+	"res://src/towers/tower_sprites/dreadlord_1.tscn": {
+		"size": [
+			223.199996948242,
+			177.299987792969
+		]
+	},
+	"res://src/towers/tower_sprites/dutchmans_grave_1.tscn": {
+		"size": [
+			198.899993896484,
+			192.599990844727
+		]
+	},
+	"res://src/towers/tower_sprites/dwarven_forgery_1.tscn": {
+		"size": [
+			168,
+			160
+		]
+	},
+	"res://src/towers/tower_sprites/ebonfrost_crystal_1.tscn": {
+		"size": [
+			136.800003051758,
+			228.599990844727
+		]
+	},
+	"res://src/towers/tower_sprites/embershell_turtle_hatchling_1.tscn": {
+		"size": [
+			122.5,
+			106.400001525879
+		]
+	},
+	"res://src/towers/tower_sprites/embershell_turtle_hatchling_2.tscn": {
+		"size": [
+			131.25,
+			114
+		]
+	},
+	"res://src/towers/tower_sprites/embershell_turtle_hatchling_3.tscn": {
+		"size": [
+			138.599990844727,
+			121.799995422363
+		]
+	},
+	"res://src/towers/tower_sprites/embershell_turtle_hatchling_4.tscn": {
+		"size": [
+			148.5,
+			130.5
+		]
+	},
+	"res://src/towers/tower_sprites/embershell_turtle_hatchling_5.tscn": {
+		"size": [
+			172,
+			144
+		]
+	},
+	"res://src/towers/tower_sprites/energy_junction_1.tscn": {
+		"size": [
+			102.900001525879,
+			137.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/energy_junction_2.tscn": {
+		"size": [
+			117.599998474121,
+			156.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/energy_junction_3.tscn": {
+		"size": [
+			140,
+			165.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/essence_of_fury_1.tscn": {
+		"size": [
+			126.600006103516,
+			124.200004577637
+		]
+	},
+	"res://src/towers/tower_sprites/essence_of_fury_2.tscn": {
+		"size": [
+			137.149993896484,
+			134.549987792969
+		]
+	},
+	"res://src/towers/tower_sprites/essence_of_fury_3.tscn": {
+		"size": [
+			112.449996948242,
+			142.349990844727
+		]
+	},
+	"res://src/towers/tower_sprites/essence_of_fury_4.tscn": {
+		"size": [
+			121.099998474121,
+			153.300003051758
+		]
+	},
+	"res://src/towers/tower_sprites/essence_of_fury_5.tscn": {
+		"size": [
+			165.600006103516,
+			169.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/felweed_1.tscn": {
+		"size": [
+			82.5499954223633,
+			117.649993896484
+		]
+	},
+	"res://src/towers/tower_sprites/felweed_2.tscn": {
+		"size": [
+			95.25,
+			135.75
+		]
+	},
+	"res://src/towers/tower_sprites/felweed_3.tscn": {
+		"size": [
+			139.75,
+			146.25
+		]
+	},
+	"res://src/towers/tower_sprites/felweed_4.tscn": {
+		"size": [
+			150.5,
+			157.5
+		]
+	},
+	"res://src/towers/tower_sprites/felweed_5.tscn": {
+		"size": [
+			152.25,
+			159
+		]
+	},
+	"res://src/towers/tower_sprites/felweed_6.tscn": {
+		"size": [
+			162.400009155273,
+			169.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/fenced_flames_1.tscn": {
+		"size": [
+			87.75,
+			131.299987792969
+		]
+	},
+	"res://src/towers/tower_sprites/fenced_flames_2.tscn": {
+		"size": [
+			94.5,
+			141.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/fenced_flames_3.tscn": {
+		"size": [
+			110.25,
+			155.25
+		]
+	},
+	"res://src/towers/tower_sprites/fenced_flames_4.tscn": {
+		"size": [
+			117.599998474121,
+			165.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/fiery_dog_1.tscn": {
+		"size": [
+			131.949996948242,
+			115.049995422363
+		]
+	},
+	"res://src/towers/tower_sprites/fiery_dog_2.tscn": {
+		"size": [
+			142.099990844727,
+			123.900001525879
+		]
+	},
+	"res://src/towers/tower_sprites/fiery_dog_3.tscn": {
+		"size": [
+			159.599990844727,
+			115.5
+		]
+	},
+	"res://src/towers/tower_sprites/fiery_dog_4.tscn": {
+		"size": [
+			171,
+			123.75
+		]
+	},
+	"res://src/towers/tower_sprites/fiery_dog_5.tscn": {
+		"size": [
+			163.199996948242,
+			160
+		]
+	},
+	"res://src/towers/tower_sprites/fiery_pebble_1.tscn": {
+		"size": [
+			103.599998474121,
+			112.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/fiery_pebble_2.tscn": {
+		"size": [
+			118.400001525879,
+			128.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/fiery_pebble_3.tscn": {
+		"size": [
+			129.75,
+			141
+		]
+	},
+	"res://src/towers/tower_sprites/fiery_pebble_4.tscn": {
+		"size": [
+			138.400009155273,
+			150.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/fiery_pebble_5.tscn": {
+		"size": [
+			162.75,
+			157.5
+		]
+	},
+	"res://src/towers/tower_sprites/fiery_pebble_6.tscn": {
+		"size": [
+			173.600006103516,
+			168
+		]
+	},
+	"res://src/towers/tower_sprites/fire_battery_1.tscn": {
+		"size": [
+			96.1999969482422,
+			99.4499969482422
+		]
+	},
+	"res://src/towers/tower_sprites/fire_battery_2.tscn": {
+		"size": [
+			111,
+			114.75
+		]
+	},
+	"res://src/towers/tower_sprites/fire_battery_3.tscn": {
+		"size": [
+			133,
+			130.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/fire_star_1.tscn": {
+		"size": [
+			177.600006103516,
+			168
+		]
+	},
+	"res://src/towers/tower_sprites/firestorm_cell_1.tscn": {
+		"size": [
+			102.600006103516,
+			127.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/firestorm_cell_2.tscn": {
+		"size": [
+			111.149993896484,
+			138.449996948242
+		]
+	},
+	"res://src/towers/tower_sprites/firestorm_cell_3.tscn": {
+		"size": [
+			144.199996948242,
+			163.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/firestorm_cell_4.tscn": {
+		"size": [
+			164.800003051758,
+			187.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/fisherman_1.tscn": {
+		"size": [
+			228,
+			193
+		]
+	},
+	"res://src/towers/tower_sprites/forest_archer_1.tscn": {
+		"size": [
+			105.949996948242,
+			141.049987792969
+		]
+	},
+	"res://src/towers/tower_sprites/forest_archer_2.tscn": {
+		"size": [
+			122.25,
+			162.75
+		]
+	},
+	"res://src/towers/tower_sprites/forest_archer_3.tscn": {
+		"size": [
+			140,
+			176
+		]
+	},
+	"res://src/towers/tower_sprites/forest_protectress_1.tscn": {
+		"size": [
+			144.5,
+			201.450012207031
+		]
+	},
+	"res://src/towers/tower_sprites/forest_troll_1.tscn": {
+		"size": [
+			132.599990844727,
+			140.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/forest_troll_2.tscn": {
+		"size": [
+			153,
+			162
+		]
+	},
+	"res://src/towers/tower_sprites/forest_troll_3.tscn": {
+		"size": [
+			166.400009155273,
+			184.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/frost_root_1.tscn": {
+		"size": [
+			105.050003051758,
+			116.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/frost_root_2.tscn": {
+		"size": [
+			114.600006103516,
+			127.200004577637
+		]
+	},
+	"res://src/towers/tower_sprites/frost_root_3.tscn": {
+		"size": [
+			133.200012207031,
+			139.200012207031
+		]
+	},
+	"res://src/towers/tower_sprites/frost_root_4.tscn": {
+		"size": [
+			155.399993896484,
+			162.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/frost_root_5.tscn": {
+		"size": [
+			150.75,
+			171.75
+		]
+	},
+	"res://src/towers/tower_sprites/frost_root_6.tscn": {
+		"size": [
+			160.800003051758,
+			183.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/frosty_rock_1.tscn": {
+		"size": [
+			73.8000030517578,
+			118.200004577637
+		]
+	},
+	"res://src/towers/tower_sprites/frosty_rock_2.tscn": {
+		"size": [
+			86.0999984741211,
+			137.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/frosty_rock_3.tscn": {
+		"size": [
+			104.299995422363,
+			165.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/frosty_rock_4.tscn": {
+		"size": [
+			119.200004577637,
+			189.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/frozen_well_1.tscn": {
+		"size": [
+			160.199996948242,
+			143.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/garden_of_eden_1.tscn": {
+		"size": [
+			180,
+			203.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/gatling_gun_1.tscn": {
+		"size": [
+			204.299987792969,
+			204.299987792969
+		]
+	},
+	"res://src/towers/tower_sprites/genis_sage_1.tscn": {
+		"size": [
+			176.399993896484,
+			220.5
+		]
+	},
+	"res://src/towers/tower_sprites/geothermal_extractor_1.tscn": {
+		"size": [
+			146.300003051758,
+			118.299995422363
+		]
+	},
+	"res://src/towers/tower_sprites/geothermal_extractor_2.tscn": {
+		"size": [
+			167.199996948242,
+			135.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/glaive_master_1.tscn": {
+		"size": [
+			180.800003051758,
+			164.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/glowing_solar_orb_1.tscn": {
+		"size": [
+			91,
+			86.0999984741211
+		]
+	},
+	"res://src/towers/tower_sprites/glowing_solar_orb_2.tscn": {
+		"size": [
+			104,
+			98.4000015258789
+		]
+	},
+	"res://src/towers/tower_sprites/glowing_solar_orb_3.tscn": {
+		"size": [
+			114.799995422363,
+			114.799995422363
+		]
+	},
+	"res://src/towers/tower_sprites/glowing_solar_orb_4.tscn": {
+		"size": [
+			131.199996948242,
+			131.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/glowing_solar_orb_5.tscn": {
+		"size": [
+			162.400009155273,
+			152
+		]
+	},
+	"res://src/towers/tower_sprites/gnoll_thunder_mage_1.tscn": {
+		"size": [
+			98.1499938964844,
+			140.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/gnoll_thunder_mage_2.tscn": {
+		"size": [
+			105.699996948242,
+			151.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/gnoll_thunder_mage_3.tscn": {
+		"size": [
+			128,
+			164
+		]
+	},
+	"res://src/towers/tower_sprites/goblin_stronghold_1.tscn": {
+		"size": [
+			179.099990844727,
+			171.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/grab-o-bot_1.tscn": {
+		"size": [
+			193.5,
+			182.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/green_dragon_roost_1.tscn": {
+		"size": [
+			118.400001525879,
+			168.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/green_lightning_1.tscn": {
+		"size": [
+			114.399993896484,
+			148.849990844727
+		]
+	},
+	"res://src/towers/tower_sprites/green_lightning_2.tscn": {
+		"size": [
+			132,
+			171.75
+		]
+	},
+	"res://src/towers/tower_sprites/green_lightning_3.tscn": {
+		"size": [
+			156,
+			173.25
+		]
+	},
+	"res://src/towers/tower_sprites/green_lightning_4.tscn": {
+		"size": [
+			166.400009155273,
+			184.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/greyfang_1.tscn": {
+		"size": [
+			182.699996948242,
+			159.300003051758
+		]
+	},
+	"res://src/towers/tower_sprites/gryphon_rider_1.tscn": {
+		"size": [
+			201,
+			193
+		]
+	},
+	"res://src/towers/tower_sprites/hall_of_souls_1.tscn": {
+		"size": [
+			157.5,
+			135.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/hall_of_souls_2.tscn": {
+		"size": [
+			180,
+			154.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/hall_of_souls_3.tscn": {
+		"size": [
+			189.600006103516,
+			184.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/harby_1.tscn": {
+		"size": [
+			200,
+			234
+		]
+	},
+	"res://src/towers/tower_sprites/harpy_witch_1.tscn": {
+		"size": [
+			111.299995422363,
+			140
+		]
+	},
+	"res://src/towers/tower_sprites/harpy_witch_2.tscn": {
+		"size": [
+			136.740005493164,
+			172
+		]
+	},
+	"res://src/towers/tower_sprites/haunted_rubble_1.tscn": {
+		"size": [
+			105.699996948242,
+			116.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/haunted_rubble_2.tscn": {
+		"size": [
+			120.800003051758,
+			132.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/haunted_rubble_3.tscn": {
+		"size": [
+			127.399993896484,
+			149.5
+		]
+	},
+	"res://src/towers/tower_sprites/haunted_rubble_4.tscn": {
+		"size": [
+			137.199996948242,
+			161
+		]
+	},
+	"res://src/towers/tower_sprites/haunted_rubble_5.tscn": {
+		"size": [
+			162.400009155273,
+			177.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/healing_obelisk_1.tscn": {
+		"size": [
+			84.5,
+			133.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/healing_obelisk_2.tscn": {
+		"size": [
+			97.5,
+			154.5
+		]
+	},
+	"res://src/towers/tower_sprites/healing_obelisk_3.tscn": {
+		"size": [
+			148.5,
+			173.25
+		]
+	},
+	"res://src/towers/tower_sprites/healing_obelisk_4.tscn": {
+		"size": [
+			158.400009155273,
+			184.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/helicopter_zone_1.tscn": {
+		"size": [
+			175.5,
+			138.599990844727
+		]
+	},
+	"res://src/towers/tower_sprites/hell_bat_1.tscn": {
+		"size": [
+			100,
+			100
+		]
+	},
+	"res://src/towers/tower_sprites/hell_bat_2.tscn": {
+		"size": [
+			100,
+			100
+		]
+	},
+	"res://src/towers/tower_sprites/hell_bat_3.tscn": {
+		"size": [
+			100,
+			100
+		]
+	},
+	"res://src/towers/tower_sprites/holy_energy_1.tscn": {
+		"size": [
+			146.400009155273,
+			159.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/ice_battery_1.tscn": {
+		"size": [
+			96.8000030517578,
+			97.3499984741211
+		]
+	},
+	"res://src/towers/tower_sprites/ice_battery_2.tscn": {
+		"size": [
+			114.399993896484,
+			115.049995422363
+		]
+	},
+	"res://src/towers/tower_sprites/ice_battery_3.tscn": {
+		"size": [
+			134.399993896484,
+			139.300003051758
+		]
+	},
+	"res://src/towers/tower_sprites/icy_core_1.tscn": {
+		"size": [
+			133.899993896484,
+			148.849990844727
+		]
+	},
+	"res://src/towers/tower_sprites/icy_core_2.tscn": {
+		"size": [
+			164.800003051758,
+			183.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/icy_skulls_1.tscn": {
+		"size": [
+			103.200004577637,
+			105.000007629395
+		]
+	},
+	"res://src/towers/tower_sprites/icy_skulls_2.tscn": {
+		"size": [
+			120.400001525879,
+			122.5
+		]
+	},
+	"res://src/towers/tower_sprites/icy_skulls_3.tscn": {
+		"size": [
+			133.699996948242,
+			142.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/icy_skulls_4.tscn": {
+		"size": [
+			152.800003051758,
+			163.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/icy_spirit_1.tscn": {
+		"size": [
+			109.199996948242,
+			147.549987792969
+		]
+	},
+	"res://src/towers/tower_sprites/icy_spirit_2.tscn": {
+		"size": [
+			134.400009155273,
+			181.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/icy_spirit_3.tscn": {
+		"size": [
+			166.400009155273,
+			180.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/igloo_1.tscn": {
+		"size": [
+			129.600006103516,
+			111.000007629395
+		]
+	},
+	"res://src/towers/tower_sprites/igloo_2.tscn": {
+		"size": [
+			151.199996948242,
+			129.5
+		]
+	},
+	"res://src/towers/tower_sprites/igloo_3.tscn": {
+		"size": [
+			180.800003051758,
+			185.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/inexperienced_huntress_1.tscn": {
+		"size": [
+			140.399993896484,
+			130.649993896484
+		]
+	},
+	"res://src/towers/tower_sprites/inexperienced_huntress_2.tscn": {
+		"size": [
+			151.199996948242,
+			140.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/inexperienced_huntress_3.tscn": {
+		"size": [
+			116.25,
+			156
+		]
+	},
+	"res://src/towers/tower_sprites/inflamed_stone_1.tscn": {
+		"size": [
+			111.000007629395,
+			126.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/inflamed_stone_2.tscn": {
+		"size": [
+			129.5,
+			147.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/inflamed_stone_3.tscn": {
+		"size": [
+			153.600006103516,
+			160
+		]
+	},
+	"res://src/towers/tower_sprites/initiate_elementalist_1.tscn": {
+		"size": [
+			111.149993896484,
+			128.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/initiate_elementalist_2.tscn": {
+		"size": [
+			119.699996948242,
+			138.599990844727
+		]
+	},
+	"res://src/towers/tower_sprites/initiate_elementalist_3.tscn": {
+		"size": [
+			140,
+			156.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/initiate_elementalist_4.tscn": {
+		"size": [
+			160,
+			178.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/it_1.tscn": {
+		"size": [
+			130.800003051758,
+			138.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/jungle_stalker_1.tscn": {
+		"size": [
+			134.549987792969,
+			143.649993896484
+		]
+	},
+	"res://src/towers/tower_sprites/jungle_stalker_2.tscn": {
+		"size": [
+			155.25,
+			165.75
+		]
+	},
+	"res://src/towers/tower_sprites/jungle_stalker_3.tscn": {
+		"size": [
+			162.400009155273,
+			180
+		]
+	},
+	"res://src/towers/tower_sprites/kraken_1.tscn": {
+		"size": [
+			221.399993896484,
+			200.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_astral_defender_1.tscn": {
+		"size": [
+			91,
+			126.749992370605
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_astral_defender_2.tscn": {
+		"size": [
+			98,
+			136.5
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_astral_defender_3.tscn": {
+		"size": [
+			93.75,
+			159.75
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_astral_defender_4.tscn": {
+		"size": [
+			100,
+			170.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_astral_defender_5.tscn": {
+		"size": [
+			117.599998474121,
+			177.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_dark_defender_1.tscn": {
+		"size": [
+			91,
+			126.749992370605
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_dark_defender_2.tscn": {
+		"size": [
+			98,
+			136.5
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_dark_defender_3.tscn": {
+		"size": [
+			93.75,
+			159.75
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_dark_defender_4.tscn": {
+		"size": [
+			100,
+			170.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_dark_defender_5.tscn": {
+		"size": [
+			117.599998474121,
+			177.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_elemental_ghost_1.tscn": {
+		"size": [
+			95.9000015258789,
+			130.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_elemental_ghost_2.tscn": {
+		"size": [
+			102.75,
+			140.25
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_elemental_ghost_3.tscn": {
+		"size": [
+			113.400001525879,
+			152.599990844727
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_elemental_ghost_4.tscn": {
+		"size": [
+			121.5,
+			163.5
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_elemental_ghost_5.tscn": {
+		"size": [
+			159.199996948242,
+			159.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_flamy_defender_1.tscn": {
+		"size": [
+			91,
+			126.749992370605
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_flamy_defender_2.tscn": {
+		"size": [
+			98,
+			136.5
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_flamy_defender_3.tscn": {
+		"size": [
+			93.75,
+			159.75
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_flamy_defender_4.tscn": {
+		"size": [
+			100,
+			170.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_flamy_defender_5.tscn": {
+		"size": [
+			117.599998474121,
+			177.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_ice_defender_1.tscn": {
+		"size": [
+			91,
+			126.749992370605
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_ice_defender_2.tscn": {
+		"size": [
+			98,
+			136.5
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_ice_defender_3.tscn": {
+		"size": [
+			93.75,
+			159.75
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_ice_defender_4.tscn": {
+		"size": [
+			100,
+			170.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_ice_defender_5.tscn": {
+		"size": [
+			117.599998474121,
+			177.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_iron_defender_1.tscn": {
+		"size": [
+			91,
+			126.749992370605
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_iron_defender_2.tscn": {
+		"size": [
+			98,
+			136.5
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_iron_defender_3.tscn": {
+		"size": [
+			93.75,
+			159.75
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_iron_defender_4.tscn": {
+		"size": [
+			100,
+			170.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_iron_defender_5.tscn": {
+		"size": [
+			117.599998474121,
+			177.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_natural_defender_1.tscn": {
+		"size": [
+			91,
+			126.749992370605
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_natural_defender_2.tscn": {
+		"size": [
+			98,
+			136.5
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_natural_defender_3.tscn": {
+		"size": [
+			93.75,
+			159.75
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_natural_defender_4.tscn": {
+		"size": [
+			100,
+			170.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_natural_defender_5.tscn": {
+		"size": [
+			117.599998474121,
+			177.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_priest_1.tscn": {
+		"size": [
+			72.7999954223633,
+			131.949996948242
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_priest_2.tscn": {
+		"size": [
+			78.4000015258789,
+			142.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_priest_3.tscn": {
+		"size": [
+			100.099998474121,
+			146.25
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_priest_4.tscn": {
+		"size": [
+			107.799995422363,
+			157.5
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_priest_5.tscn": {
+		"size": [
+			139.199996948242,
+			176.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_skeletal_mage_1.tscn": {
+		"size": [
+			102.000007629395,
+			121.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_skeletal_mage_2.tscn": {
+		"size": [
+			110.499992370605,
+			131.949996948242
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_skeletal_mage_3.tscn": {
+		"size": [
+			163.5,
+			164.25
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_skeletal_mage_4.tscn": {
+		"size": [
+			174.400009155273,
+			175.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_storm_defender_1.tscn": {
+		"size": [
+			91,
+			126.749992370605
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_storm_defender_2.tscn": {
+		"size": [
+			98,
+			136.5
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_storm_defender_3.tscn": {
+		"size": [
+			93.75,
+			159.75
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_storm_defender_4.tscn": {
+		"size": [
+			100,
+			170.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_storm_defender_5.tscn": {
+		"size": [
+			117.599998474121,
+			177.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_wolves_den_1.tscn": {
+		"size": [
+			107.249992370605,
+			133.25
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_wolves_den_2.tscn": {
+		"size": [
+			115.5,
+			143.5
+		]
+	},
+	"res://src/towers/tower_sprites/lesser_wolves_den_3.tscn": {
+		"size": [
+			138.400009155273,
+			172.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/library_of_alexandria_1.tscn": {
+		"size": [
+			231,
+			184
+		]
+	},
+	"res://src/towers/tower_sprites/lich_king_1.tscn": {
+		"size": [
+			148.5,
+			207.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/lightning_eye_1.tscn": {
+		"size": [
+			130.899993896484,
+			118.299995422363
+		]
+	},
+	"res://src/towers/tower_sprites/lightning_generator_1.tscn": {
+		"size": [
+			110.499992370605,
+			110.499992370605
+		]
+	},
+	"res://src/towers/tower_sprites/lightning_generator_2.tscn": {
+		"size": [
+			127.5,
+			127.5
+		]
+	},
+	"res://src/towers/tower_sprites/lightning_generator_3.tscn": {
+		"size": [
+			134.25,
+			152.25
+		]
+	},
+	"res://src/towers/tower_sprites/lightning_generator_4.tscn": {
+		"size": [
+			143.199996948242,
+			162.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/lightning_totem_1.tscn": {
+		"size": [
+			120.600006103516,
+			128.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/lightning_totem_2.tscn": {
+		"size": [
+			140.699996948242,
+			149.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/lightning_totem_3.tscn": {
+		"size": [
+			163.199996948242,
+			178.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/little_phoenix_1.tscn": {
+		"size": [
+			141.049987792969,
+			131.299987792969
+		]
+	},
+	"res://src/towers/tower_sprites/little_phoenix_2.tscn": {
+		"size": [
+			162.75,
+			151.5
+		]
+	},
+	"res://src/towers/tower_sprites/little_phoenix_3.tscn": {
+		"size": [
+			204.299987792969,
+			182.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/living_volcano_1.tscn": {
+		"size": [
+			176.399993896484,
+			180.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/lunar_emitter_1.tscn": {
+		"size": [
+			85.1499938964844,
+			133.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/lunar_emitter_2.tscn": {
+		"size": [
+			104.800003051758,
+			164.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/lunar_sentinel_1.tscn": {
+		"size": [
+			124.599998474121,
+			114.799995422363
+		]
+	},
+	"res://src/towers/tower_sprites/lunar_sentinel_2.tscn": {
+		"size": [
+			142.400009155273,
+			131.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/lunar_sentinel_3.tscn": {
+		"size": [
+			151.199996948242,
+			140
+		]
+	},
+	"res://src/towers/tower_sprites/lunar_sentinel_4.tscn": {
+		"size": [
+			172.800003051758,
+			160
+		]
+	},
+	"res://src/towers/tower_sprites/magic_battery_1.tscn": {
+		"size": [
+			105,
+			103.599998474121
+		]
+	},
+	"res://src/towers/tower_sprites/magic_battery_2.tscn": {
+		"size": [
+			120,
+			118.400001525879
+		]
+	},
+	"res://src/towers/tower_sprites/magic_battery_3.tscn": {
+		"size": [
+			138,
+			129
+		]
+	},
+	"res://src/towers/tower_sprites/magic_mushroom_1.tscn": {
+		"size": [
+			111.600006103516,
+			133.200012207031
+		]
+	},
+	"res://src/towers/tower_sprites/magna_warrior_1.tscn": {
+		"size": [
+			133.699996948242,
+			123.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/magna_warrior_2.tscn": {
+		"size": [
+			143.25,
+			132
+		]
+	},
+	"res://src/towers/tower_sprites/magna_warrior_3.tscn": {
+		"size": [
+			169.5,
+			155.25
+		]
+	},
+	"res://src/towers/tower_sprites/magna_warrior_4.tscn": {
+		"size": [
+			180.800003051758,
+			165.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/magna_warrior_5.tscn": {
+		"size": [
+			190.400009155273,
+			172
+		]
+	},
+	"res://src/towers/tower_sprites/mana-touched_drake_1.tscn": {
+		"size": [
+			137.799987792969,
+			127.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/mana-touched_drake_2.tscn": {
+		"size": [
+			148.399993896484,
+			137.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/mana-touched_drake_3.tscn": {
+		"size": [
+			153.75,
+			177.75
+		]
+	},
+	"res://src/towers/tower_sprites/mana-touched_drake_4.tscn": {
+		"size": [
+			164,
+			189.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/marine_1.tscn": {
+		"size": [
+			134.399993896484,
+			148.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/marine_2.tscn": {
+		"size": [
+			153.600006103516,
+			169.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/meteor_totem_1.tscn": {
+		"size": [
+			161.099990844727,
+			210.599990844727
+		]
+	},
+	"res://src/towers/tower_sprites/militia_watchtower_1.tscn": {
+		"size": [
+			89.5999984741211,
+			147.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/militia_watchtower_2.tscn": {
+		"size": [
+			96,
+			158.25
+		]
+	},
+	"res://src/towers/tower_sprites/militia_watchtower_3.tscn": {
+		"size": [
+			119.25,
+			180.75
+		]
+	},
+	"res://src/towers/tower_sprites/militia_watchtower_4.tscn": {
+		"size": [
+			127.200004577637,
+			192.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/miner_1.tscn": {
+		"size": [
+			109.849998474121,
+			142.349990844727
+		]
+	},
+	"res://src/towers/tower_sprites/miner_2.tscn": {
+		"size": [
+			118.299995422363,
+			153.300003051758
+		]
+	},
+	"res://src/towers/tower_sprites/miner_3.tscn": {
+		"size": [
+			164,
+			175.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/minor_magic_ruin_1.tscn": {
+		"size": [
+			100.099998474121,
+			147
+		]
+	},
+	"res://src/towers/tower_sprites/minor_magic_ruin_2.tscn": {
+		"size": [
+			107.25,
+			157.5
+		]
+	},
+	"res://src/towers/tower_sprites/minor_magic_ruin_3.tscn": {
+		"size": [
+			106.400001525879,
+			154.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/minor_magic_ruin_4.tscn": {
+		"size": [
+			114,
+			165.75
+		]
+	},
+	"res://src/towers/tower_sprites/minor_magic_ruin_5.tscn": {
+		"size": [
+			142.5,
+			168.75
+		]
+	},
+	"res://src/towers/tower_sprites/minor_magic_ruin_6.tscn": {
+		"size": [
+			152,
+			180
+		]
+	},
+	"res://src/towers/tower_sprites/mister_fireflies_1.tscn": {
+		"size": [
+			134.549987792969,
+			133.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/mister_fireflies_2.tscn": {
+		"size": [
+			144.899993896484,
+			144.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/mister_fireflies_3.tscn": {
+		"size": [
+			155.25,
+			154.5
+		]
+	},
+	"res://src/towers/tower_sprites/monolith_of_chaos_1.tscn": {
+		"size": [
+			140.699996948242,
+			149.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/morphling_1.tscn": {
+		"size": [
+			176,
+			156
+		]
+	},
+	"res://src/towers/tower_sprites/mossy_acid_sprayer_1.tscn": {
+		"size": [
+			95.2000045776367,
+			104
+		]
+	},
+	"res://src/towers/tower_sprites/mossy_acid_sprayer_2.tscn": {
+		"size": [
+			107.099998474121,
+			117
+		]
+	},
+	"res://src/towers/tower_sprites/mossy_acid_sprayer_3.tscn": {
+		"size": [
+			112.449996948242,
+			139.75
+		]
+	},
+	"res://src/towers/tower_sprites/mossy_acid_sprayer_4.tscn": {
+		"size": [
+			121.099998474121,
+			150.5
+		]
+	},
+	"res://src/towers/tower_sprites/mossy_acid_sprayer_5.tscn": {
+		"size": [
+			114.400001525879,
+			168.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/mud_golem_1.tscn": {
+		"size": [
+			163.800003051758,
+			203.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/nature_sprites_1.tscn": {
+		"size": [
+			139.75,
+			136.5
+		]
+	},
+	"res://src/towers/tower_sprites/nature_sprites_2.tscn": {
+		"size": [
+			150.5,
+			147
+		]
+	},
+	"res://src/towers/tower_sprites/nature_sprites_3.tscn": {
+		"size": [
+			132.800003051758,
+			176
+		]
+	},
+	"res://src/towers/tower_sprites/necromantic_altar_1.tscn": {
+		"size": [
+			112.200004577637,
+			109.200004577637
+		]
+	},
+	"res://src/towers/tower_sprites/necromantic_altar_2.tscn": {
+		"size": [
+			130.899993896484,
+			127.400001525879
+		]
+	},
+	"res://src/towers/tower_sprites/necromantic_altar_3.tscn": {
+		"size": [
+			121.099998474121,
+			154
+		]
+	},
+	"res://src/towers/tower_sprites/necromantic_altar_4.tscn": {
+		"size": [
+			138.400009155273,
+			176
+		]
+	},
+	"res://src/towers/tower_sprites/nortrom_the_silencer_1.tscn": {
+		"size": [
+			110.400001525879,
+			172
+		]
+	},
+	"res://src/towers/tower_sprites/nuclear_missile_launcher_1.tscn": {
+		"size": [
+			182.400009155273,
+			278.400024414063
+		]
+	},
+	"res://src/towers/tower_sprites/obelisk_of_fortuity_1.tscn": {
+		"size": [
+			70.1999969482422,
+			122.849998474121
+		]
+	},
+	"res://src/towers/tower_sprites/obelisk_of_fortuity_2.tscn": {
+		"size": [
+			75.5999984741211,
+			132.300003051758
+		]
+	},
+	"res://src/towers/tower_sprites/obelisk_of_fortuity_3.tscn": {
+		"size": [
+			96.5999984741211,
+			146.300003051758
+		]
+	},
+	"res://src/towers/tower_sprites/obelisk_of_fortuity_4.tscn": {
+		"size": [
+			103.5,
+			156.75
+		]
+	},
+	"res://src/towers/tower_sprites/obelisk_of_fortuity_5.tscn": {
+		"size": [
+			105.599998474121,
+			172.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/owl_of_wisdom_1.tscn": {
+		"size": [
+			143.649993896484,
+			138.449996948242
+		]
+	},
+	"res://src/towers/tower_sprites/owl_of_wisdom_2.tscn": {
+		"size": [
+			176.800003051758,
+			170.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/particle_accelerator_1.tscn": {
+		"size": [
+			108.549995422363,
+			140.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/particle_accelerator_2.tscn": {
+		"size": [
+			116.900001525879,
+			151.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/particle_accelerator_3.tscn": {
+		"size": [
+			131.199996948242,
+			175.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/phantom_1.tscn": {
+		"size": [
+			70.8499984741211,
+			116.999992370605
+		]
+	},
+	"res://src/towers/tower_sprites/phantom_2.tscn": {
+		"size": [
+			76.2999954223633,
+			126
+		]
+	},
+	"res://src/towers/tower_sprites/phantom_3.tscn": {
+		"size": [
+			92.4000015258789,
+			118.25
+		]
+	},
+	"res://src/towers/tower_sprites/phantom_4.tscn": {
+		"size": [
+			100.800003051758,
+			129
+		]
+	},
+	"res://src/towers/tower_sprites/phantom_5.tscn": {
+		"size": [
+			119,
+			140
+		]
+	},
+	"res://src/towers/tower_sprites/plagued_crypt_1.tscn": {
+		"size": [
+			180.800003051758,
+			186.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/planar_gate_1.tscn": {
+		"size": [
+			189.899993896484,
+			183.599990844727
+		]
+	},
+	"res://src/towers/tower_sprites/poison_battery_1.tscn": {
+		"size": [
+			114.399993896484,
+			116.349998474121
+		]
+	},
+	"res://src/towers/tower_sprites/poison_battery_2.tscn": {
+		"size": [
+			132,
+			134.25
+		]
+	},
+	"res://src/towers/tower_sprites/poison_battery_3.tscn": {
+		"size": [
+			168,
+			150.5
+		]
+	},
+	"res://src/towers/tower_sprites/polar_bear_cub_1.tscn": {
+		"size": [
+			114.099998474121,
+			130.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/polar_bear_cub_2.tscn": {
+		"size": [
+			138.550003051758,
+			158.949996948242
+		]
+	},
+	"res://src/towers/tower_sprites/polar_bear_cub_3.tscn": {
+		"size": [
+			167.199996948242,
+			192.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/portal_to_swine_purgatory_1.tscn": {
+		"size": [
+			100,
+			122.400001525879
+		]
+	},
+	"res://src/towers/tower_sprites/portal_to_swine_purgatory_2.tscn": {
+		"size": [
+			112.5,
+			137.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/portal_to_swine_purgatory_3.tscn": {
+		"size": [
+			141.600006103516,
+			138.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/prince_of_lightning_1.tscn": {
+		"size": [
+			149.099990844727,
+			165.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/prince_of_lightning_2.tscn": {
+		"size": [
+			170.400009155273,
+			188.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/princess_of_light_1.tscn": {
+		"size": [
+			127.399993896484,
+			139.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/princess_of_light_2.tscn": {
+		"size": [
+			156.800003051758,
+			171.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/razorboar_thornweaver_1.tscn": {
+		"size": [
+			129.5,
+			119.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/razorboar_thornweaver_2.tscn": {
+		"size": [
+			148,
+			136.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/razorboar_thornweaver_3.tscn": {
+		"size": [
+			178.400009155273,
+			161.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/red_ball_lightning_1.tscn": {
+		"size": [
+			104.649993896484,
+			131.949996948242
+		]
+	},
+	"res://src/towers/tower_sprites/red_ball_lightning_2.tscn": {
+		"size": [
+			128.800003051758,
+			162.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/regenerating_well_1.tscn": {
+		"size": [
+			114.399993896484,
+			131.299987792969
+		]
+	},
+	"res://src/towers/tower_sprites/regenerating_well_2.tscn": {
+		"size": [
+			132,
+			151.5
+		]
+	},
+	"res://src/towers/tower_sprites/regenerating_well_3.tscn": {
+		"size": [
+			156,
+			156.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/rooted_chasm_1.tscn": {
+		"size": [
+			130,
+			127.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/rooted_chasm_2.tscn": {
+		"size": [
+			140,
+			137.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/rooted_chasm_3.tscn": {
+		"size": [
+			143.25,
+			160.5
+		]
+	},
+	"res://src/towers/tower_sprites/rooted_chasm_4.tscn": {
+		"size": [
+			152.800003051758,
+			171.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/rotted_flashing_grave_1.tscn": {
+		"size": [
+			86.7999954223633,
+			120.400001525879
+		]
+	},
+	"res://src/towers/tower_sprites/rotted_flashing_grave_2.tscn": {
+		"size": [
+			93,
+			129
+		]
+	},
+	"res://src/towers/tower_sprites/rotted_flashing_grave_3.tscn": {
+		"size": [
+			110.599998474121,
+			144.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/rotted_flashing_grave_4.tscn": {
+		"size": [
+			118.5,
+			155.25
+		]
+	},
+	"res://src/towers/tower_sprites/rotted_flashing_grave_5.tscn": {
+		"size": [
+			117,
+			166.5
+		]
+	},
+	"res://src/towers/tower_sprites/rotted_flashing_grave_6.tscn": {
+		"size": [
+			124.800003051758,
+			177.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/rowing_boat_1.tscn": {
+		"size": [
+			134.400009155273,
+			130.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/rowing_boat_2.tscn": {
+		"size": [
+			142.800003051758,
+			138.550003051758
+		]
+	},
+	"res://src/towers/tower_sprites/rowing_boat_3.tscn": {
+		"size": [
+			174,
+			140.25
+		]
+	},
+	"res://src/towers/tower_sprites/rowing_boat_4.tscn": {
+		"size": [
+			185.600006103516,
+			149.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_monolith_1.tscn": {
+		"size": [
+			93.0999984741211,
+			95.1999969482422
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_monolith_2.tscn": {
+		"size": [
+			106.400001525879,
+			108.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_monolith_3.tscn": {
+		"size": [
+			111.149993896484,
+			126.099998474121
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_monolith_4.tscn": {
+		"size": [
+			119.699996948242,
+			135.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_monolith_5.tscn": {
+		"size": [
+			133.5,
+			158.25
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_monolith_6.tscn": {
+		"size": [
+			142.400009155273,
+			168.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_storm_cap_1.tscn": {
+		"size": [
+			104.649993896484,
+			115.049995422363
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_storm_cap_2.tscn": {
+		"size": [
+			112.699996948242,
+			123.900001525879
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_storm_cap_3.tscn": {
+		"size": [
+			123.600006103516,
+			130.200012207031
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_storm_cap_4.tscn": {
+		"size": [
+			133.899993896484,
+			141.049987792969
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_storm_cap_5.tscn": {
+		"size": [
+			132.75,
+			163.5
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_storm_cap_6.tscn": {
+		"size": [
+			141.600006103516,
+			174.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_sun_pedestal_1.tscn": {
+		"size": [
+			111.75,
+			132
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_sun_pedestal_2.tscn": {
+		"size": [
+			119.200004577637,
+			140.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_sun_pedestal_3.tscn": {
+		"size": [
+			131.25,
+			147
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_sun_pedestal_4.tscn": {
+		"size": [
+			140,
+			156.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_sun_pedestal_5.tscn": {
+		"size": [
+			144,
+			153
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_sun_pedestal_6.tscn": {
+		"size": [
+			153.600006103516,
+			163.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_sun_pedestal_7.tscn": {
+		"size": [
+			125.599998474121,
+			176
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_wind_tower_1.tscn": {
+		"size": [
+			114,
+			109.5
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_wind_tower_2.tscn": {
+		"size": [
+			121.599998474121,
+			116.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_wind_tower_3.tscn": {
+		"size": [
+			146.25,
+			115.5
+		]
+	},
+	"res://src/towers/tower_sprites/ruined_wind_tower_4.tscn": {
+		"size": [
+			156,
+			123.200004577637
+		]
+	},
+	"res://src/towers/tower_sprites/rundown_iron_sentry_1.tscn": {
+		"size": [
+			101.400001525879,
+			124.200004577637
+		]
+	},
+	"res://src/towers/tower_sprites/rundown_iron_sentry_2.tscn": {
+		"size": [
+			109.849998474121,
+			134.549987792969
+		]
+	},
+	"res://src/towers/tower_sprites/rundown_iron_sentry_3.tscn": {
+		"size": [
+			134.400009155273,
+			163.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/sacred_altar_1.tscn": {
+		"size": [
+			172.799987792969,
+			175.5
+		]
+	},
+	"res://src/towers/tower_sprites/sacrificial_lamb_1.tscn": {
+		"size": [
+			122.199996948242,
+			147.549987792969
+		]
+	},
+	"res://src/towers/tower_sprites/sacrificial_lamb_2.tscn": {
+		"size": [
+			150.400009155273,
+			181.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/safirons_cold_grave_1.tscn": {
+		"size": [
+			174,
+			245
+		]
+	},
+	"res://src/towers/tower_sprites/scales_1.tscn": {
+		"size": [
+			178.199996948242,
+			185.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/sea_turtle_1.tscn": {
+		"size": [
+			133.800003051758,
+			109.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/sea_turtle_2.tscn": {
+		"size": [
+			156.099990844727,
+			128.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/sea_turtle_3.tscn": {
+		"size": [
+			188,
+			146.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/servant_of_the_twin_flames_1.tscn": {
+		"size": [
+			91,
+			154.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/servant_of_the_twin_flames_2.tscn": {
+		"size": [
+			104,
+			176.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/sewer_connection_1.tscn": {
+		"size": [
+			105.699996948242,
+			124.599998474121
+		]
+	},
+	"res://src/towers/tower_sprites/sewer_connection_2.tscn": {
+		"size": [
+			113.25,
+			133.5
+		]
+	},
+	"res://src/towers/tower_sprites/sewer_connection_3.tscn": {
+		"size": [
+			156.75,
+			139.5
+		]
+	},
+	"res://src/towers/tower_sprites/sewer_connection_4.tscn": {
+		"size": [
+			167.199996948242,
+			148.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/shadow_1.tscn": {
+		"size": [
+			207.899993896484,
+			184.5
+		]
+	},
+	"res://src/towers/tower_sprites/shaman_1.tscn": {
+		"size": [
+			123.499992370605,
+			150.799987792969
+		]
+	},
+	"res://src/towers/tower_sprites/shaman_2.tscn": {
+		"size": [
+			142.5,
+			174
+		]
+	},
+	"res://src/towers/tower_sprites/shaman_3.tscn": {
+		"size": [
+			163.199996948242,
+			187.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/shard_of_souls_1.tscn": {
+		"size": [
+			101.399993896484,
+			133.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/shard_of_souls_2.tscn": {
+		"size": [
+			124.800003051758,
+			164.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/silver_knight_1.tscn": {
+		"size": [
+			127.400001525879,
+			148.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/silver_knight_2.tscn": {
+		"size": [
+			145.600006103516,
+			169.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/skink_1.tscn": {
+		"size": [
+			107.800003051758,
+			100.650001525879
+		]
+	},
+	"res://src/towers/tower_sprites/skink_2.tscn": {
+		"size": [
+			117.600006103516,
+			109.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/skink_3.tscn": {
+		"size": [
+			108.5,
+			126
+		]
+	},
+	"res://src/towers/tower_sprites/skink_4.tscn": {
+		"size": [
+			116.25,
+			135
+		]
+	},
+	"res://src/towers/tower_sprites/skink_5.tscn": {
+		"size": [
+			142.400009155273,
+			139.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/small_brazier_1.tscn": {
+		"size": [
+			74.75,
+			130
+		]
+	},
+	"res://src/towers/tower_sprites/small_brazier_2.tscn": {
+		"size": [
+			80.5,
+			140
+		]
+	},
+	"res://src/towers/tower_sprites/small_brazier_3.tscn": {
+		"size": [
+			112.5,
+			165
+		]
+	},
+	"res://src/towers/tower_sprites/small_brazier_4.tscn": {
+		"size": [
+			120,
+			176
+		]
+	},
+	"res://src/towers/tower_sprites/small_bug_nest_1.tscn": {
+		"size": [
+			94.8000030517578,
+			122.400001525879
+		]
+	},
+	"res://src/towers/tower_sprites/small_bug_nest_2.tscn": {
+		"size": [
+			110.599998474121,
+			142.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/small_bug_nest_3.tscn": {
+		"size": [
+			117.599998474121,
+			151.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/small_bug_nest_4.tscn": {
+		"size": [
+			134.400009155273,
+			172.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/small_cactus_1.tscn": {
+		"size": [
+			91.6499938964844,
+			109.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/small_cactus_2.tscn": {
+		"size": [
+			105.75,
+			126
+		]
+	},
+	"res://src/towers/tower_sprites/small_cactus_3.tscn": {
+		"size": [
+			130.199996948242,
+			144.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/small_cactus_4.tscn": {
+		"size": [
+			139.5,
+			154.5
+		]
+	},
+	"res://src/towers/tower_sprites/small_cactus_5.tscn": {
+		"size": [
+			162.75,
+			162.75
+		]
+	},
+	"res://src/towers/tower_sprites/small_cactus_6.tscn": {
+		"size": [
+			173.600006103516,
+			173.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/small_fire_sprayer_1.tscn": {
+		"size": [
+			106.400001525879,
+			116.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/small_fire_sprayer_2.tscn": {
+		"size": [
+			121.599998474121,
+			132.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/small_fire_sprayer_3.tscn": {
+		"size": [
+			136.5,
+			142.349990844727
+		]
+	},
+	"res://src/towers/tower_sprites/small_fire_sprayer_4.tscn": {
+		"size": [
+			147,
+			153.300003051758
+		]
+	},
+	"res://src/towers/tower_sprites/small_fire_sprayer_5.tscn": {
+		"size": [
+			142.5,
+			162.75
+		]
+	},
+	"res://src/towers/tower_sprites/small_fire_sprayer_6.tscn": {
+		"size": [
+			152,
+			173.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/small_frost_fire_1.tscn": {
+		"size": [
+			94.25,
+			109.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/small_frost_fire_2.tscn": {
+		"size": [
+			101.5,
+			117.599998474121
+		]
+	},
+	"res://src/towers/tower_sprites/small_frost_fire_3.tscn": {
+		"size": [
+			127.400001525879,
+			149.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/small_frost_fire_4.tscn": {
+		"size": [
+			136.5,
+			159.75
+		]
+	},
+	"res://src/towers/tower_sprites/small_frost_fire_5.tscn": {
+		"size": [
+			156,
+			175.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/small_frozen_mushroom_1.tscn": {
+		"size": [
+			118.299995422363,
+			128.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/small_frozen_mushroom_2.tscn": {
+		"size": [
+			118.299995422363,
+			128.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/small_frozen_mushroom_3.tscn": {
+		"size": [
+			153.300003051758,
+			156.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/small_frozen_mushroom_4.tscn": {
+		"size": [
+			153.300003051758,
+			156.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/small_frozen_mushroom_5.tscn": {
+		"size": [
+			191.199996948242,
+			184.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/small_ice_mine_1.tscn": {
+		"size": [
+			100.800003051758,
+			102.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/small_ice_mine_2.tscn": {
+		"size": [
+			117.599998474121,
+			119.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/small_ice_mine_3.tscn": {
+		"size": [
+			124.599998474121,
+			163.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/small_ice_mine_4.tscn": {
+		"size": [
+			142.400009155273,
+			186.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/small_light_1.tscn": {
+		"size": [
+			79.2000045776367,
+			114.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/small_light_2.tscn": {
+		"size": [
+			92.4000015258789,
+			133.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/small_light_3.tscn": {
+		"size": [
+			110.599998474121,
+			150.5
+		]
+	},
+	"res://src/towers/tower_sprites/small_light_4.tscn": {
+		"size": [
+			126.400001525879,
+			172
+		]
+	},
+	"res://src/towers/tower_sprites/small_light_5.tscn": {
+		"size": [
+			143.199996948242,
+			172
+		]
+	},
+	"res://src/towers/tower_sprites/small_pocket_rocket_1.tscn": {
+		"size": [
+			105.299995422363,
+			117.649993896484
+		]
+	},
+	"res://src/towers/tower_sprites/small_pocket_rocket_2.tscn": {
+		"size": [
+			113.400001525879,
+			126.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/small_pocket_rocket_3.tscn": {
+		"size": [
+			129.349990844727,
+			151.449996948242
+		]
+	},
+	"res://src/towers/tower_sprites/small_pocket_rocket_4.tscn": {
+		"size": [
+			139.300003051758,
+			163.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/small_pocket_rocket_5.tscn": {
+		"size": [
+			148.800003051758,
+			183.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/small_ray_blaster_1.tscn": {
+		"size": [
+			99.4000015258789,
+			119.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/small_ray_blaster_2.tscn": {
+		"size": [
+			106.5,
+			128.25
+		]
+	},
+	"res://src/towers/tower_sprites/small_ray_blaster_3.tscn": {
+		"size": [
+			102.049995422363,
+			143
+		]
+	},
+	"res://src/towers/tower_sprites/small_ray_blaster_4.tscn": {
+		"size": [
+			109.900001525879,
+			154
+		]
+	},
+	"res://src/towers/tower_sprites/small_ray_blaster_5.tscn": {
+		"size": [
+			144.800003051758,
+			169.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/small_serpent_ward_1.tscn": {
+		"size": [
+			92.2999954223633,
+			124.799995422363
+		]
+	},
+	"res://src/towers/tower_sprites/small_serpent_ward_2.tscn": {
+		"size": [
+			106.5,
+			144
+		]
+	},
+	"res://src/towers/tower_sprites/small_serpent_ward_3.tscn": {
+		"size": [
+			141.399993896484,
+			156.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/small_serpent_ward_4.tscn": {
+		"size": [
+			161.600006103516,
+			179.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/small_torch_1.tscn": {
+		"size": [
+			85.7999954223633,
+			134.549987792969
+		]
+	},
+	"res://src/towers/tower_sprites/small_torch_2.tscn": {
+		"size": [
+			92.4000015258789,
+			144.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/small_torch_3.tscn": {
+		"size": [
+			96.5999984741211,
+			150.5
+		]
+	},
+	"res://src/towers/tower_sprites/small_torch_4.tscn": {
+		"size": [
+			103.5,
+			161.25
+		]
+	},
+	"res://src/towers/tower_sprites/small_torch_5.tscn": {
+		"size": [
+			116.800003051758,
+			176.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/sniper_1.tscn": {
+		"size": [
+			116.999992370605,
+			118.949996948242
+		]
+	},
+	"res://src/towers/tower_sprites/sniper_2.tscn": {
+		"size": [
+			144,
+			146.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/sniper_3.tscn": {
+		"size": [
+			143.5,
+			147
+		]
+	},
+	"res://src/towers/tower_sprites/sniper_4.tscn": {
+		"size": [
+			180,
+			181.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/snowy_pebble_1.tscn": {
+		"size": [
+			83.5999984741211,
+			81.4000015258789
+		]
+	},
+	"res://src/towers/tower_sprites/snowy_pebble_2.tscn": {
+		"size": [
+			91.2000045776367,
+			88.8000030517578
+		]
+	},
+	"res://src/towers/tower_sprites/snowy_pebble_3.tscn": {
+		"size": [
+			117.600006103516,
+			124.200004577637
+		]
+	},
+	"res://src/towers/tower_sprites/snowy_pebble_4.tscn": {
+		"size": [
+			137.199996948242,
+			144.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/snowy_pebble_5.tscn": {
+		"size": [
+			150.5,
+			160.300003051758
+		]
+	},
+	"res://src/towers/tower_sprites/snowy_pebble_6.tscn": {
+		"size": [
+			172,
+			183.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/solar_collector_1.tscn": {
+		"size": [
+			94.5,
+			165.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/solar_collector_2.tscn": {
+		"size": [
+			114.75,
+			201.450012207031
+		]
+	},
+	"res://src/towers/tower_sprites/solar_emitter_1.tscn": {
+		"size": [
+			84.5,
+			139.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/solar_emitter_2.tscn": {
+		"size": [
+			104,
+			171.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/sorceress_1.tscn": {
+		"size": [
+			169.600006103516,
+			177.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/soul_vault_1.tscn": {
+		"size": [
+			168,
+			176
+		]
+	},
+	"res://src/towers/tower_sprites/soulflame_device_1.tscn": {
+		"size": [
+			197,
+			174
+		]
+	},
+	"res://src/towers/tower_sprites/spell_collector_1.tscn": {
+		"size": [
+			105.299995422363,
+			135.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/spell_collector_2.tscn": {
+		"size": [
+			129.600006103516,
+			166.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/spider_queen_1.tscn": {
+		"size": [
+			212.399993896484,
+			187.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/star_gazer_1.tscn": {
+		"size": [
+			91.8000030517578,
+			115.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/star_gazer_2.tscn": {
+		"size": [
+			107.099998474121,
+			135.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/star_gazer_3.tscn": {
+		"size": [
+			133,
+			152.599990844727
+		]
+	},
+	"res://src/towers/tower_sprites/star_gazer_4.tscn": {
+		"size": [
+			152,
+			174.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/storm_battery_1.tscn": {
+		"size": [
+			108.000007629395,
+			109.200004577637
+		]
+	},
+	"res://src/towers/tower_sprites/storm_battery_2.tscn": {
+		"size": [
+			116.999992370605,
+			118.299995422363
+		]
+	},
+	"res://src/towers/tower_sprites/storm_battery_3.tscn": {
+		"size": [
+			135.75,
+			134.25
+		]
+	},
+	"res://src/towers/tower_sprites/storm_coil_1.tscn": {
+		"size": [
+			160.199996948242,
+			167.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/storm_focus_1.tscn": {
+		"size": [
+			144.75,
+			146.25
+		]
+	},
+	"res://src/towers/tower_sprites/stormy_dog_1.tscn": {
+		"size": [
+			130,
+			118.299995422363
+		]
+	},
+	"res://src/towers/tower_sprites/stormy_dog_2.tscn": {
+		"size": [
+			140,
+			127.400001525879
+		]
+	},
+	"res://src/towers/tower_sprites/stormy_dog_3.tscn": {
+		"size": [
+			144.299987792969,
+			144.949996948242
+		]
+	},
+	"res://src/towers/tower_sprites/stormy_dog_4.tscn": {
+		"size": [
+			155.399993896484,
+			156.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/stormy_dog_5.tscn": {
+		"size": [
+			171.199996948242,
+			165.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/sun_crusader_1.tscn": {
+		"size": [
+			102.699996948242,
+			152.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/sun_crusader_2.tscn": {
+		"size": [
+			126.400001525879,
+			187.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/taita_the_hermit_1.tscn": {
+		"size": [
+			223.199996948242,
+			204.299987792969
+		]
+	},
+	"res://src/towers/tower_sprites/teacher_1.tscn": {
+		"size": [
+			84.6000061035156,
+			124.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/teacher_2.tscn": {
+		"size": [
+			91.6499938964844,
+			135.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/teacher_3.tscn": {
+		"size": [
+			90.3499984741211,
+			145.599990844727
+		]
+	},
+	"res://src/towers/tower_sprites/teacher_4.tscn": {
+		"size": [
+			97.2999954223633,
+			156.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/teacher_5.tscn": {
+		"size": [
+			112.5,
+			164.25
+		]
+	},
+	"res://src/towers/tower_sprites/teacher_6.tscn": {
+		"size": [
+			120,
+			175.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/tentacle_spawn_1.tscn": {
+		"size": [
+			115.5,
+			118.299995422363
+		]
+	},
+	"res://src/towers/tower_sprites/tentacle_spawn_2.tscn": {
+		"size": [
+			123.75,
+			126.75
+		]
+	},
+	"res://src/towers/tower_sprites/tentacle_spawn_3.tscn": {
+		"size": [
+			165.75,
+			150.75
+		]
+	},
+	"res://src/towers/tower_sprites/tentacle_spawn_4.tscn": {
+		"size": [
+			176.800003051758,
+			160.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/tentacle_spawn_5.tscn": {
+		"size": [
+			179.25,
+			178.5
+		]
+	},
+	"res://src/towers/tower_sprites/tentacle_spawn_6.tscn": {
+		"size": [
+			191.199996948242,
+			190.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/the_conduit_1.tscn": {
+		"size": [
+			211.5,
+			204.299987792969
+		]
+	},
+	"res://src/towers/tower_sprites/the_council_of_demons_1.tscn": {
+		"size": [
+			156,
+			183.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/the_fire_lord_1.tscn": {
+		"size": [
+			185.399993896484,
+			211.5
+		]
+	},
+	"res://src/towers/tower_sprites/the_frozen_wyrm_1.tscn": {
+		"size": [
+			190.799987792969,
+			184.5
+		]
+	},
+	"res://src/towers/tower_sprites/the_furnace_1.tscn": {
+		"size": [
+			214,
+			191
+		]
+	},
+	"res://src/towers/tower_sprites/the_omnislasher_1.tscn": {
+		"size": [
+			174,
+			229
+		]
+	},
+	"res://src/towers/tower_sprites/the_steam_engine_1.tscn": {
+		"size": [
+			176,
+			182.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/thief_apprentice_1.tscn": {
+		"size": [
+			90,
+			108.000007629395
+		]
+	},
+	"res://src/towers/tower_sprites/thief_apprentice_2.tscn": {
+		"size": [
+			97.5,
+			116.999992370605
+		]
+	},
+	"res://src/towers/tower_sprites/thief_apprentice_3.tscn": {
+		"size": [
+			129.5,
+			156.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/thief_apprentice_4.tscn": {
+		"size": [
+			138.75,
+			168
+		]
+	},
+	"res://src/towers/tower_sprites/thief_apprentice_5.tscn": {
+		"size": [
+			134.400009155273,
+			189.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/tidewater_stream_1.tscn": {
+		"size": [
+			178.199996948242,
+			175.5
+		]
+	},
+	"res://src/towers/tower_sprites/time_manipulator_1.tscn": {
+		"size": [
+			179.199996948242,
+			188
+		]
+	},
+	"res://src/towers/tower_sprites/timevault_1.tscn": {
+		"size": [
+			175.5,
+			203.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/tiny_shrub_1.tscn": {
+		"size": [
+			119,
+			110.599998474121
+		]
+	},
+	"res://src/towers/tower_sprites/tiny_shrub_2.tscn": {
+		"size": [
+			127.5,
+			118.5
+		]
+	},
+	"res://src/towers/tower_sprites/tiny_shrub_3.tscn": {
+		"size": [
+			134.549987792969,
+			152.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/tiny_shrub_4.tscn": {
+		"size": [
+			144.899993896484,
+			163.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/tiny_shrub_5.tscn": {
+		"size": [
+			149.25,
+			171
+		]
+	},
+	"res://src/towers/tower_sprites/tiny_shrub_6.tscn": {
+		"size": [
+			159.199996948242,
+			182.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/tiny_storm_lantern_1.tscn": {
+		"size": [
+			87.75,
+			131.299987792969
+		]
+	},
+	"res://src/towers/tower_sprites/tiny_storm_lantern_2.tscn": {
+		"size": [
+			94.5,
+			141.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/tiny_storm_lantern_3.tscn": {
+		"size": [
+			110.25,
+			155.25
+		]
+	},
+	"res://src/towers/tower_sprites/tiny_storm_lantern_4.tscn": {
+		"size": [
+			117.599998474121,
+			165.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/tombstone_1.tscn": {
+		"size": [
+			104.400001525879,
+			115.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/tombstone_2.tscn": {
+		"size": [
+			113.099998474121,
+			125.449996948242
+		]
+	},
+	"res://src/towers/tower_sprites/tombstone_3.tscn": {
+		"size": [
+			104.649993896484,
+			134.549987792969
+		]
+	},
+	"res://src/towers/tower_sprites/tombstone_4.tscn": {
+		"size": [
+			112.699996948242,
+			144.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/tombstone_5.tscn": {
+		"size": [
+			158.25,
+			174
+		]
+	},
+	"res://src/towers/tower_sprites/tombstone_6.tscn": {
+		"size": [
+			168.800003051758,
+			185.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/trash_heap_1.tscn": {
+		"size": [
+			105,
+			93
+		]
+	},
+	"res://src/towers/tower_sprites/trash_heap_2.tscn": {
+		"size": [
+			112,
+			99.2000045776367
+		]
+	},
+	"res://src/towers/tower_sprites/trash_heap_3.tscn": {
+		"size": [
+			136.5,
+			137.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/trash_heap_4.tscn": {
+		"size": [
+			146.25,
+			147.75
+		]
+	},
+	"res://src/towers/tower_sprites/trash_heap_5.tscn": {
+		"size": [
+			169.5,
+			154.5
+		]
+	},
+	"res://src/towers/tower_sprites/trash_heap_6.tscn": {
+		"size": [
+			180.800003051758,
+			164.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/tree_stump_1.tscn": {
+		"size": [
+			99.4499969482422,
+			111.799995422363
+		]
+	},
+	"res://src/towers/tower_sprites/tree_stump_2.tscn": {
+		"size": [
+			107.099998474121,
+			120.400001525879
+		]
+	},
+	"res://src/towers/tower_sprites/tree_stump_3.tscn": {
+		"size": [
+			118.299995422363,
+			137.149993896484
+		]
+	},
+	"res://src/towers/tower_sprites/tree_stump_4.tscn": {
+		"size": [
+			127.400001525879,
+			147.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/tree_stump_5.tscn": {
+		"size": [
+			138.400009155273,
+			172
+		]
+	},
+	"res://src/towers/tower_sprites/tundra_stalker_1.tscn": {
+		"size": [
+			124.200004577637,
+			132.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/tundra_stalker_2.tscn": {
+		"size": [
+			144.899993896484,
+			154.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/tundra_stalker_3.tscn": {
+		"size": [
+			165.600006103516,
+			176.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/tundra_stalker_4.tscn": {
+		"size": [
+			157.5,
+			175
+		]
+	},
+	"res://src/towers/tower_sprites/tundra_stalker_5.tscn": {
+		"size": [
+			180,
+			200
+		]
+	},
+	"res://src/towers/tower_sprites/undisturbed_crypt_1.tscn": {
+		"size": [
+			125.449996948242,
+			103.349998474121
+		]
+	},
+	"res://src/towers/tower_sprites/undisturbed_crypt_2.tscn": {
+		"size": [
+			135.099990844727,
+			111.299995422363
+		]
+	},
+	"res://src/towers/tower_sprites/undisturbed_crypt_3.tscn": {
+		"size": [
+			147,
+			137.25
+		]
+	},
+	"res://src/towers/tower_sprites/undisturbed_crypt_4.tscn": {
+		"size": [
+			156.800003051758,
+			146.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/valor_1.tscn": {
+		"size": [
+			175.199996948242,
+			183.199996948242
+		]
+	},
+	"res://src/towers/tower_sprites/village_witch_1.tscn": {
+		"size": [
+			106.599998474121,
+			128.699996948242
+		]
+	},
+	"res://src/towers/tower_sprites/village_witch_2.tscn": {
+		"size": [
+			114.799995422363,
+			138.599990844727
+		]
+	},
+	"res://src/towers/tower_sprites/village_witch_3.tscn": {
+		"size": [
+			154.5,
+			170.25
+		]
+	},
+	"res://src/towers/tower_sprites/village_witch_4.tscn": {
+		"size": [
+			164.800003051758,
+			181.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/void_drake_1.tscn": {
+		"size": [
+			134.549987792969,
+			144.949996948242
+		]
+	},
+	"res://src/towers/tower_sprites/void_drake_2.tscn": {
+		"size": [
+			165.600006103516,
+			178.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/vulshok_the_berserker_1.tscn": {
+		"size": [
+			163.800003051758,
+			192.599990844727
+		]
+	},
+	"res://src/towers/tower_sprites/warrior_of_light_1.tscn": {
+		"size": [
+			100.200004577637,
+			121.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/warrior_of_light_2.tscn": {
+		"size": [
+			116.900001525879,
+			142.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/warrior_of_light_3.tscn": {
+		"size": [
+			156,
+			173.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/wild_warbeast_1.tscn": {
+		"size": [
+			212.399993896484,
+			167.399993896484
+		]
+	},
+	"res://src/towers/tower_sprites/witch_doctor_1.tscn": {
+		"size": [
+			150.400009155273,
+			184.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/wooden_trap_1.tscn": {
+		"size": [
+			118.949996948242,
+			106.599998474121
+		]
+	},
+	"res://src/towers/tower_sprites/wooden_trap_2.tscn": {
+		"size": [
+			128.099990844727,
+			114.799995422363
+		]
+	},
+	"res://src/towers/tower_sprites/wooden_trap_3.tscn": {
+		"size": [
+			136.5,
+			132.599990844727
+		]
+	},
+	"res://src/towers/tower_sprites/wooden_trap_4.tscn": {
+		"size": [
+			147,
+			142.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/wooden_trap_5.tscn": {
+		"size": [
+			162.400009155273,
+			154.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/xeno_research_facility_1.tscn": {
+		"size": [
+			182.699996948242,
+			170.099990844727
+		]
+	},
+	"res://src/towers/tower_sprites/ymir_1.tscn": {
+		"size": [
+			217.799987792969,
+			222.299987792969
+		]
+	},
+	"res://src/towers/tower_sprites/young_northern_troll_1.tscn": {
+		"size": [
+			132,
+			130.800003051758
+		]
+	},
+	"res://src/towers/tower_sprites/young_northern_troll_2.tscn": {
+		"size": [
+			154,
+			152.599990844727
+		]
+	},
+	"res://src/towers/tower_sprites/young_northern_troll_3.tscn": {
+		"size": [
+			190.400009155273,
+			181.600006103516
+		]
+	},
+	"res://src/towers/tower_sprites/zealot_1.tscn": {
+		"size": [
+			113.099998474121,
+			134.549987792969
+		]
+	},
+	"res://src/towers/tower_sprites/zealot_2.tscn": {
+		"size": [
+			121.799995422363,
+			144.899993896484
+		]
+	},
+	"res://src/towers/tower_sprites/zealot_3.tscn": {
+		"size": [
+			165,
+			137.25
+		]
+	},
+	"res://src/towers/tower_sprites/zealot_4.tscn": {
+		"size": [
+			176,
+			146.400009155273
+		]
+	},
+	"res://src/towers/tower_sprites/zeus_1.tscn": {
+		"size": [
+			205,
+			231
+		]
+	}
+}

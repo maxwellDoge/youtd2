@@ -66,7 +66,7 @@ func on_death(event: Event):
 
 	var adult_pos: Vector2 = adult.get_position_wc3_2d()
 	var adult_scene_path: String = adult.get_scene_file_path()
-	var adult_path: Path2D = adult.get_move_path()
+	var adult_path: Path3D = adult.get_move_path()
 	var player: Player = adult.get_player()
 	var adult_armor_type: ArmorType.enm = adult.get_armor_type()
 	var adult_race: CreepCategory.enm = adult.get_category()

@@ -1,4 +1,4 @@
-class_name WavePath extends Path2D
+class_name WavePath extends Path3D
 
 
 @export var is_air: bool

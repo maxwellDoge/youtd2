@@ -1,9 +1,7 @@
-class_name InterpolatedSprite extends Node2D
+class_name InterpolatedSprite extends Node3D
 
 
-# Draws an AnimatedSprite2D between two units, or two
-# points. You can pass your own custom AnimatedSprite2D to
-# create() function.
+# Draws a visual between two units, or two points.
 
 # NOTE: this is the analog of Lightning class in JASS
 # Lightning.createFromUnitToUnit() in JASS
@@ -15,15 +13,23 @@ class_name InterpolatedSprite extends Node2D
 
 
 const LIGHTNING: String = "res://src/sprites/lightning_animation.tscn"
+const DEFAULT_BASE_LENGTH: float = 1.0
+
 
 var _sprite_scene_path: String
 var _start_unit: Unit
 var _end_unit: Unit
-var _last_start_pos: Vector2 = Vector2.ZERO
-var _last_end_pos: Vector2 = Vector2.ZERO
-var _sprite: AnimatedSprite2D
-var _sprite_width: float
+var _last_start_pos: Vector3 = Vector3.ZERO
+var _last_end_pos: Vector3 = Vector3.ZERO
+var _visual_root: Node3D
+var _base_length: float = DEFAULT_BASE_LENGTH
 var _lifetime_timer: ManualTimer
+
+# Emulates CanvasItem.modulate from the 2D version.
+var modulate: Color = Color.WHITE:
+	set(value):
+		modulate = value
+		Tint3D.apply(self, value)
 
 
 #########################
@@ -32,18 +38,18 @@ var _lifetime_timer: ManualTimer
 
 func _ready():
 	var sprite_scene: PackedScene = load(_sprite_scene_path)
-	var sprite = sprite_scene.instantiate()
+	var sprite: Node = sprite_scene.instantiate()
 
-	if !sprite is AnimatedSprite2D:
-		push_error("InterpolatedSprite must receive a scene for AnimatedSprite2D type. Invalid scene: ", _sprite_scene_path)
-		_sprite = null
+	if !(sprite is Node3D):
+		push_error("InterpolatedSprite must receive a scene with Node3D root. Invalid scene: ", _sprite_scene_path)
+		_visual_root = null
 
 		return
 
-	_sprite = sprite as AnimatedSprite2D
-	add_child(_sprite)
+	_visual_root = sprite as Node3D
+	add_child(_visual_root)
 
-	_sprite_width = _get_sprite_width()
+	_base_length = _get_base_length()
 
 	_lifetime_timer = ManualTimer.new()
 	_lifetime_timer.timeout.connect(_on_lifetime_timer_timeout)
@@ -61,7 +67,7 @@ func _process(_delta: float):
 #########################
 
 func _update_transform():
-	if _sprite == null:
+	if _visual_root == null:
 		return
 
 # 	NOTE: if either of the units becomes invalid, use last
@@ -69,49 +75,63 @@ func _update_transform():
 # 	NOTE: use is_instance_valid() instead of
 # 	Utils.unit_is_valid() because we also want to keep track
 # 	of positions of dead units
-	var start_pos: Vector2
+	var start_pos: Vector3
 	if is_instance_valid(_start_unit):
 		start_pos = _start_unit.get_visual_position()
 		_last_start_pos = start_pos
 	else:
 		start_pos = _last_start_pos
 
-	var end_pos: Vector2
+	var end_pos: Vector3
 	if is_instance_valid(_end_unit):
 		end_pos = _end_unit.get_visual_position()
 		_last_end_pos = end_pos
 	else:
 		end_pos = _last_end_pos
 	
-	var diff_vector: Vector2 = end_pos - start_pos
-	var middle: Vector2 = start_pos + diff_vector / 2
-	
-	var sprite_target_width: float = diff_vector.length()
-	var sprite_scale: float = sprite_target_width / _sprite_width
-	scale.x = sprite_scale
-#	NOTE: make the line a bit wider if it's very long
-	scale.y = max(1.0, sqrt(sprite_scale))
-	
-	position = middle
-	rotation = diff_vector.angle()
+	var diff_vector: Vector3 = end_pos - start_pos
+	var middle: Vector3 = start_pos + diff_vector / 2.0
+	var distance: float = diff_vector.length()
 
-func _get_sprite_width() -> float:
-	var sprite_frames: SpriteFrames = _sprite.sprite_frames
-	var animation_list: Array = sprite_frames.get_animation_names()
-	
-	if animation_list.is_empty():
-		return 0
-	
-	var animation: String = animation_list[0]
-	var frame_count: int = sprite_frames.get_frame_count(animation)
-	
-	if frame_count == 0:
-		return 0
-	
-	var texture: Texture2D = sprite_frames.get_frame_texture(animation, 0)
-	var texture_width: float = texture.get_size().x
-	
-	return texture_width
+	if distance < 0.0001:
+		global_position = middle
+
+		return
+
+	var length_scale: float = distance / _base_length
+	var thickness: float = maxf(1.0, sqrt(length_scale))
+
+	global_position = middle
+	look_at(end_pos, Vector3.UP)
+	scale = Vector3(thickness, thickness, length_scale)
+
+
+func _get_base_length() -> float:
+	if _visual_root == null:
+		return DEFAULT_BASE_LENGTH
+
+	var mesh_instance: MeshInstance3D = _find_mesh_instance(_visual_root)
+	if mesh_instance != null && mesh_instance.mesh != null:
+		var mesh_aabb: AABB = mesh_instance.get_aabb()
+		var depth: float = mesh_aabb.size.z
+
+		if depth > 0.0001:
+			return depth
+
+	return DEFAULT_BASE_LENGTH
+
+
+func _find_mesh_instance(node: Node) -> MeshInstance3D:
+	if node is MeshInstance3D:
+		return node as MeshInstance3D
+
+	for child in node.get_children():
+		var found: MeshInstance3D = _find_mesh_instance(child)
+
+		if found != null:
+			return found
+
+	return null
 
 
 #########################
@@ -160,8 +180,8 @@ static func create_from_point_to_unit(sprite_scene_path: String, start_pos: Vect
 
 
 static func _create_internal(sprite_scene_path: String, start_unit: Unit, end_unit: Unit, start_pos_3d: Vector3, end_pos_3d: Vector3) -> InterpolatedSprite:
-	var start_pos: Vector2 = VectorUtils.wc3_to_canvas(start_pos_3d)
-	var end_pos: Vector2 = VectorUtils.wc3_to_canvas(end_pos_3d)
+	var start_pos: Vector3 = VectorUtils.wc3_to_world(start_pos_3d)
+	var end_pos: Vector3 = VectorUtils.wc3_to_world(end_pos_3d)
 
 	var interpolated_sprite: InterpolatedSprite = InterpolatedSprite.new()
 	interpolated_sprite._sprite_scene_path = sprite_scene_path
@@ -169,7 +189,6 @@ static func _create_internal(sprite_scene_path: String, start_unit: Unit, end_un
 	interpolated_sprite._end_unit = end_unit
 	interpolated_sprite._last_start_pos = start_pos
 	interpolated_sprite._last_end_pos = end_pos
-	interpolated_sprite.z_index = 1000
 
 	Utils.add_object_to_world(interpolated_sprite)
 

@@ -271,10 +271,10 @@ func convert_bytes_to_dict(bytes: PackedByteArray) -> Dictionary:
 		return {}
 
 
-func get_path_point_wc3(path: Path2D, index: int) -> Vector2:
-	var curve: Curve2D = path.get_curve()
-	var point_canvas: Vector2 = curve.get_point_position(index)
-	var point_wc3: Vector2 = VectorUtils.canvas_to_wc3_2d(point_canvas)
+func get_path_point_wc3(path: Path3D, index: int) -> Vector2:
+	var curve: Curve3D = path.get_curve()
+	var point_world: Vector3 = path.global_transform * curve.get_point_position(index)
+	var point_wc3: Vector2 = VectorUtils.world_to_wc3_2d(point_world)
 
 	return point_wc3
 
@@ -387,11 +387,11 @@ func create_manual_timer(duration: float, parent: Node) -> ManualTimer:
 	return timer
 
 
-func get_tower_at_canvas_pos(pos_canvas_2nd_floor: Vector2) -> Tower:
-	var pos_canvas_2nd_floor_snapped: Vector2 = VectorUtils.snap_canvas_pos_to_buildable_pos(pos_canvas_2nd_floor)
-	var pos_canvas: Vector2 = pos_canvas_2nd_floor_snapped + Vector2(0, Constants.TILE_SIZE.y)
-	var pos_wc3: Vector2 = VectorUtils.canvas_to_wc3_2d(pos_canvas)
-	var tower: Tower = Utils.get_tower_at_position(pos_wc3)
+# Returns tower which occupies the buildable position closest
+# to given position (on build floor).
+func get_tower_at_wc3_pos(pos_wc3_2d: Vector2) -> Tower:
+	var pos_snapped: Vector2 = VectorUtils.snap_wc3_to_buildable_pos(pos_wc3_2d)
+	var tower: Tower = Utils.get_tower_at_position(pos_snapped)
 
 	return tower
 
@@ -494,7 +494,7 @@ func make_rich_text_tooltip(for_text: String) -> RichTextLabel:
 	return label
 
 
-func find_creep_path(player: Player, for_air_creeps: bool) -> Path2D:
+func find_creep_path(player: Player, for_air_creeps: bool) -> Path3D:
 	var wave_path_list: Array = get_tree().get_nodes_in_group("wave_paths")
 
 	for path in wave_path_list:
@@ -508,31 +508,32 @@ func find_creep_path(player: Player, for_air_creeps: bool) -> Path2D:
 
 
 func is_point_on_creep_path(point_wc3: Vector2, player: Player) -> bool:
-	var point_wc3_3d: Vector3 = Vector3(point_wc3.x, point_wc3.y, 0)
-	var point: Vector2 = VectorUtils.wc3_to_canvas(point_wc3_3d)
-	var creep_path_ground: Path2D = Utils.find_creep_path(player, false)
+	var creep_path_ground: Path3D = Utils.find_creep_path(player, false)
 
 	if creep_path_ground == null:
 		push_error("Failed to find creep path.")
 
 		return false
 
-	var curve: Curve2D = creep_path_ground.curve
+	var curve: Curve3D = creep_path_ground.curve
 
-	var min_distance: float = 10000.0
-	var prev: Vector2 = curve.get_point_position(0)
+#	NOTE: threshold is in wc3 units and is equivalent to
+#	the threshold of 100 isometric pixels used originally
+	var threshold: float = 100.0 / Constants.WC3_DISTANCE_TO_PIXELS
+	var min_distance: float = 1000000.0
+	var prev: Vector2 = get_path_point_wc3(creep_path_ground, 0)
 
 	for i in range(1, curve.point_count):
-		var curr: Vector2 = curve.get_point_position(i)
+		var curr: Vector2 = get_path_point_wc3(creep_path_ground, i)
 
-		var closest_point: Vector2 = Geometry2D.get_closest_point_to_segment(point, prev, curr)
-		var distance: float = closest_point.distance_to(point)
+		var closest_point: Vector2 = Geometry2D.get_closest_point_to_segment(point_wc3, prev, curr)
+		var distance: float = closest_point.distance_to(point_wc3)
 
 		min_distance = min(min_distance, distance)
 
 		prev = curr
 
-	return min_distance < 100
+	return min_distance < threshold
 
 
 # Returns a list of lines, each line is a list of strings.
@@ -602,24 +603,61 @@ static func load_csv_line(csv_line) -> Dictionary:
 	return out
 
 
-# NOTE: can't use get_used_rect() here because creep atlases
-# are compressed.
-func get_sprite_dimensions(sprite: Sprite2D) -> Vector2:
-	var texture: Texture2D = sprite.texture
-	var texture_size: Vector2 = texture.get_size()
-	var sprite_dimensions: Vector2 = texture_size * sprite.scale
+# Returns combined AABB of all visual instances inside node,
+# in the local space of node.
+func get_model_aabb(node: Node3D) -> AABB:
+	var result: AABB = AABB()
+	var found_any: bool = false
 
-	return sprite_dimensions
+	var visual_list: Array[Node] = node.find_children("*", "VisualInstance3D", true, false)
+	if node is VisualInstance3D:
+		visual_list.append(node)
+
+	var node_inverse: Transform3D = node.global_transform.affine_inverse() if node.is_inside_tree() else Transform3D.IDENTITY
+
+	for child in visual_list:
+		var visual: VisualInstance3D = child as VisualInstance3D
+		var child_transform: Transform3D
+		if node.is_inside_tree() && visual.is_inside_tree():
+			child_transform = node_inverse * visual.global_transform
+		else:
+			child_transform = _get_relative_transform(node, visual)
+
+		var child_aabb: AABB = child_transform * visual.get_aabb()
+
+		if found_any:
+			result = result.merge(child_aabb)
+		else:
+			result = child_aabb
+			found_any = true
+
+	return result
 
 
-# NOTE: can't use get_used_rect() here because creep atlases
-# are compressed.
-func get_animated_sprite_dimensions(sprite: AnimatedSprite2D, animation_name: String) -> Vector2:
-	var sprite_frames: SpriteFrames = sprite.sprite_frames
-	var texture: Texture2D = sprite_frames.get_frame_texture(animation_name, 0)
-	var sprite_dimensions: Vector2 = texture.get_size()
+func _get_relative_transform(ancestor: Node3D, descendant: Node3D) -> Transform3D:
+	var result: Transform3D = Transform3D.IDENTITY
+	var current: Node = descendant
 
-	return sprite_dimensions
+	while current != null && current != ancestor:
+		if current is Node3D:
+			result = (current as Node3D).transform * result
+		current = current.get_parent()
+
+	if ancestor != descendant:
+		result = ancestor.transform * result
+
+	return result
+
+
+# Returns dimensions of a 3D model in wc3 units. x = width,
+# y = height.
+func get_model_dimensions(node: Node3D) -> Vector2:
+	var aabb: AABB = get_model_aabb(node)
+	var width: float = max(aabb.size.x, aabb.size.z) * Constants.WORLD_UNIT
+	var height: float = aabb.size.y * Constants.WORLD_UNIT
+	var dimensions: Vector2 = Vector2(width, height)
+
+	return dimensions
 
 
 # NOTE: Game.getMaxLevel() in JASS
@@ -965,7 +1003,7 @@ func get_creep_list() -> Array[Creep]:
 # Setup range indicators for tower attack, auras and extra
 # abilities.
 # NOTE: tower stats must be initialized before calling this
-func setup_range_indicators(range_data_list: Array[RangeData], parent: Node2D, player: Player) -> Array[RangeIndicator]:
+func setup_range_indicators(range_data_list: Array[RangeData], parent: Node3D, player: Player) -> Array[RangeIndicator]:
 	var indicator_list: Array[RangeIndicator] = []
 
 	var occupied_radius_list: Array = []
@@ -1011,14 +1049,14 @@ func setup_range_indicators(range_data_list: Array[RangeData], parent: Node2D, p
 #		 
 #		Range indicators which affect creeps will be drawn
 #		one level lower, so that the indicator is "on the
-#		ground".
-		var y_offset: float
+#		ground". Offset is a wc3 height offset.
+		var height_offset: float
 		if range_data.targets_creeps:
-			y_offset = Constants.TILE_SIZE.y
+			height_offset = -Constants.BUILD_FLOOR_HEIGHT_WC3
 		else:
-			y_offset = 0
+			height_offset = 0
 
-		range_indicator.y_offset = y_offset
+		range_indicator.y_offset = height_offset
 
 		parent.add_child(range_indicator)
 		indicator_list.append(range_indicator)

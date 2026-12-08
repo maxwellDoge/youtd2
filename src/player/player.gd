@@ -421,12 +421,12 @@ func display_floating_text_at_pos(text: String, pos_wc3: Vector2, color: Color):
 	if self != PlayerManager.get_local_player():
 		return
 
-	var pos_canvas: Vector2 = VectorUtils.wc3_to_canvas(Vector3(pos_wc3.x, pos_wc3.y, 0))
+	var pos_world: Vector3 = VectorUtils.wc3_to_world(Vector3(pos_wc3.x, pos_wc3.y, 0))
 
 	var floating_text = Preloads.floating_text_scene.instantiate()
 	floating_text.text = text
 	floating_text.color = color
-	floating_text.position = pos_canvas
+	floating_text.position = pos_world
 	_floating_text_container.add_child(floating_text)
 
 
